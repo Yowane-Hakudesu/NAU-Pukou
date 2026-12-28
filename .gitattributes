@@ -1,0 +1,9 @@
+* text=auto
+*.lua text eol=lf
+*.py text eol=lf
+*.gd text eol=lf
+*.npz binary
+*.gz binary
+*.jpg binary
+*.png binary
+*.vmf text eol=lf
