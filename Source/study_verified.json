@@ -1,0 +1,249 @@
+{
+ "file": "Deyi_Study.blend",
+ "blender": "5.3.1",
+ "engine": "CYCLES",
+ "units": "METRIC",
+ "scale": 1.0,
+ "objects": 4587,
+ "materials": 117,
+ "meshes": 237,
+ "instance_count": 6311,
+ "images": 56,
+ "missing": [],
+ "absolute": [],
+ "outside": [],
+ "lights": 153,
+ "colliders": 4188,
+ "labels": 68,
+ "frames": 10,
+ "cameras": [
+  {
+   "frame": 1,
+   "title": "得一楼 · 1F 剖视",
+   "position": [
+    -189.1148224,
+    -100.4377136,
+    316.1187439
+   ],
+   "target": [
+    -12.0,
+    14.0,
+    7.8
+   ],
+   "lens_mm": 37.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    1.0,
+    15000.0
+   ],
+   "exposure": 0.32,
+   "projection": "ORTHO",
+   "width": 158.14909
+  },
+  {
+   "frame": 2,
+   "title": "得一楼 · 2F 剖视",
+   "position": [
+    -189.2335663,
+    -100.5245438,
+    320.2485657
+   ],
+   "target": [
+    -12.0,
+    14.0,
+    12.12
+   ],
+   "lens_mm": 37.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    1.0,
+    15000.0
+   ],
+   "exposure": 0.32,
+   "projection": "ORTHO",
+   "width": 158.10315
+  },
+  {
+   "frame": 3,
+   "title": "得一楼 · 3F 剖视",
+   "position": [
+    -189.3525543,
+    -100.6114655,
+    324.5480957
+   ],
+   "target": [
+    -12.0,
+    14.0,
+    16.44
+   ],
+   "lens_mm": 37.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    1.0,
+    15000.0
+   ],
+   "exposure": 0.32,
+   "projection": "ORTHO",
+   "width": 158.05707
+  },
+  {
+   "frame": 4,
+   "title": "得一楼 · 4F 剖视",
+   "position": [
+    -174.780777,
+    -120.7956924,
+    328.9473877
+   ],
+   "target": [
+    -12.0,
+    14.0,
+    20.76
+   ],
+   "lens_mm": 37.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    1.0,
+    15000.0
+   ],
+   "exposure": 0.32,
+   "projection": "ORTHO",
+   "width": 158.01089
+  },
+  {
+   "frame": 5,
+   "title": "得一楼 · 5F 剖视",
+   "position": [
+    -171.0106049,
+    -116.7719803,
+    333.3965759
+   ],
+   "target": [
+    -12.0,
+    14.0,
+    25.08
+   ],
+   "lens_mm": 37.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    1.0,
+    15000.0
+   ],
+   "exposure": 0.32,
+   "projection": "ORTHO",
+   "width": 139.69832
+  },
+  {
+   "frame": 6,
+   "title": "总服务台",
+   "position": [
+    5.02,
+    -4.1719999,
+    8.0480003
+   ],
+   "target": [
+    13.71,
+    0.772,
+    8.015
+   ],
+   "lens_mm": 23.81,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.658,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 7,
+   "title": "阅览室",
+   "position": [
+    28.5599995,
+    5.7199998,
+    8.0509996
+   ],
+   "target": [
+    21.067,
+    18.565,
+    7.902
+   ],
+   "lens_mm": 22.71,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.658,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 8,
+   "title": "门厅回望",
+   "position": [
+    18.8519993,
+    -16.5879993,
+    8.1099997
+   ],
+   "target": [
+    11.887,
+    -4.203,
+    8.87
+   ],
+   "lens_mm": 20.586,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.658,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 9,
+   "title": "二楼连廊",
+   "position": [
+    4.8140001,
+    -1.178,
+    12.3249998
+   ],
+   "target": [
+    20.438,
+    -11.661,
+    12.38
+   ],
+   "lens_mm": 22.63,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.658,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 10,
+   "title": "北翼阅览区",
+   "position": [
+    29.2800007,
+    7.7010002,
+    16.7199993
+   ],
+   "target": [
+    35.525,
+    16.54,
+    16.67
+   ],
+   "lens_mm": 21.38,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.658,
+   "projection": "PERSP"
+  }
+ ],
+ "fonts": [],
+ "tagged_objects": 0,
+ "issues": []
+}

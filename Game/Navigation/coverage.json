@@ -1,0 +1,60 @@
+{
+  "samples": 50000,
+  "max_abs_ground_error_m": 0.000501,
+  "reference": "Tessellated terrain, not field measurements.",
+  "start_enu_m": [
+    133,
+    -129
+  ],
+  "max_step_m": 0.412,
+  "algorithm": "4-connected with height-limited edges. Inside the approximate boundary is reported; routes may use exterior cells.",
+  "area_by_type": [
+    {
+      "id": 1,
+      "category": "地面",
+      "connected": 3115024,
+      "total": 3115910,
+      "percent": 99.972
+    },
+    {
+      "id": 2,
+      "category": "步道",
+      "connected": 184434,
+      "total": 184434,
+      "percent": 100.0
+    },
+    {
+      "id": 3,
+      "category": "车行路",
+      "connected": 411217,
+      "total": 411242,
+      "percent": 99.994
+    },
+    {
+      "id": 4,
+      "category": "场地",
+      "connected": 175811,
+      "total": 175811,
+      "percent": 100.0
+    },
+    {
+      "id": 5,
+      "category": "铺地与台阶",
+      "connected": 346890,
+      "total": 366513,
+      "percent": 94.646
+    },
+    {
+      "id": 6,
+      "category": "桥面与栈道",
+      "connected": 9213,
+      "total": 9392,
+      "percent": 98.094
+    }
+  ],
+  "spawn_count": 45,
+  "all_reachable": true,
+  "reachable_png": "Reachable.png",
+  "spawnpoints_csv": "spawnpoints.csv",
+  "yaw": "degrees CCW from East. z is feet height, not eye level."
+}

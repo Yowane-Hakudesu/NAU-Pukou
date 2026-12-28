@@ -1,0 +1,48 @@
+{
+  "disk_radius_m": 0.34,
+  "grid_m": 0.08333333333333333,
+  "floors": [
+    {
+      "level": 1,
+      "stops": 13,
+      "connected": 13,
+      "failed": [],
+      "conflicting_furniture": 0,
+      "clear_area": 4580.1
+    },
+    {
+      "level": 2,
+      "stops": 17,
+      "connected": 17,
+      "failed": [],
+      "conflicting_furniture": 0,
+      "clear_area": 4035.3
+    },
+    {
+      "level": 3,
+      "stops": 14,
+      "connected": 14,
+      "failed": [],
+      "conflicting_furniture": 0,
+      "clear_area": 4215.5
+    },
+    {
+      "level": 4,
+      "stops": 11,
+      "connected": 11,
+      "failed": [],
+      "conflicting_furniture": 0,
+      "clear_area": 3416.5
+    },
+    {
+      "level": 5,
+      "stops": 6,
+      "connected": 6,
+      "failed": [],
+      "conflicting_furniture": 0,
+      "clear_area": 2210.6
+    }
+  ],
+  "flights": 26,
+  "flight_dimensions": true
+}

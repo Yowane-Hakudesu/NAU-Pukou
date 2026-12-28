@@ -1,0 +1,138 @@
+{
+ "Campus": {
+  "triangles": 2763419,
+  "displayed_triangles": 2763419,
+  "nodes": 621,
+  "meshes": 450,
+  "textures": 91,
+  "placements": 0,
+  "gpu_instances": 0,
+  "max_error_metres": 0.0,
+  "max_basis_error": 0.0
+ },
+ "Props": {
+  "triangles": 98139,
+  "displayed_triangles": 693795,
+  "nodes": 3844,
+  "meshes": 25,
+  "textures": 12,
+  "placements": 3768,
+  "gpu_instances": 0,
+  "max_error_metres": 4.998983627046982e-08,
+  "max_basis_error": 1.0298154779020003e-07
+ },
+ "Actors": {
+  "triangles": 271218,
+  "displayed_triangles": 4766352,
+  "nodes": 409,
+  "meshes": 23,
+  "textures": 3,
+  "placements": 360,
+  "gpu_instances": 0,
+  "max_error_metres": 4.998696567781735e-08,
+  "max_basis_error": 6.033694033291681e-08
+ },
+ "Trees": {
+  "triangles": 161921,
+  "displayed_triangles": 2434706,
+  "nodes": 1942,
+  "meshes": 51,
+  "textures": 3,
+  "placements": 46276,
+  "gpu_instances": 45196,
+  "max_error_metres": 3.05406249481166e-05,
+  "max_basis_error": 6.987397124874617e-06
+ },
+ "Horizon": {
+  "triangles": 1194285,
+  "displayed_triangles": 6423359,
+  "nodes": 3336,
+  "meshes": 66,
+  "textures": 5,
+  "placements": 53586,
+  "gpu_instances": 50822,
+  "max_error_metres": 0.00012209687520225998,
+  "max_basis_error": 1.4374772655756374e-05
+ },
+ "Deyi": {
+  "triangles": 445584,
+  "displayed_triangles": 8193134,
+  "nodes": 1303,
+  "meshes": 103,
+  "textures": 18,
+  "placements": 1150,
+  "gpu_instances": 0
+ },
+ "Arena": {
+  "triangles": 121952,
+  "displayed_triangles": 2402740,
+  "nodes": 4051,
+  "meshes": 51,
+  "textures": 10,
+  "placements": 3992,
+  "gpu_instances": 0
+ },
+ "Ceremony": {
+  "triangles": 199181,
+  "displayed_triangles": 2745329,
+  "nodes": 5146,
+  "meshes": 73,
+  "textures": 16,
+  "placements": 5064,
+  "gpu_instances": 0
+ },
+ "Classroom": {
+  "triangles": 55194,
+  "displayed_triangles": 349378,
+  "nodes": 149,
+  "meshes": 21,
+  "textures": 15,
+  "placements": 122,
+  "gpu_instances": 0
+ },
+ "QinS": {
+  "triangles": 62634,
+  "displayed_triangles": 73948,
+  "nodes": 43,
+  "meshes": 16,
+  "textures": 12,
+  "placements": 18,
+  "gpu_instances": 0
+ },
+ "QinN1": {
+  "triangles": 42762,
+  "displayed_triangles": 48824,
+  "nodes": 31,
+  "meshes": 12,
+  "textures": 15,
+  "placements": 11,
+  "gpu_instances": 0
+ },
+ "QinN2": {
+  "triangles": 55326,
+  "displayed_triangles": 64718,
+  "nodes": 37,
+  "meshes": 14,
+  "textures": 15,
+  "placements": 15,
+  "gpu_instances": 0
+ },
+ "Qin13": {
+  "triangles": 61134,
+  "displayed_triangles": 66578,
+  "nodes": 33,
+  "meshes": 13,
+  "textures": 12,
+  "placements": 11,
+  "gpu_instances": 0
+ },
+ "Qin10": {
+  "triangles": 53958,
+  "displayed_triangles": 62162,
+  "nodes": 39,
+  "meshes": 16,
+  "textures": 12,
+  "placements": 15,
+  "gpu_instances": 0
+ }
+}

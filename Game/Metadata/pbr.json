@@ -1,0 +1,781 @@
+{
+ "Deyi": {
+  "label": "得一楼 · 暖灰粉花岗岩干挂",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 7.2,
+  "pixels": 4096,
+  "roughness": 0.55,
+  "tint": [
+   202,
+   186,
+   169
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Deyi/Deyi_BaseColor.png",
+   "ORM": "../../Textures/Deyi/Deyi_ORM.png",
+   "NormalGL": "../../Textures/Deyi/Deyi_NormalGL.png",
+   "Height": "../../Textures/Deyi/Deyi_Height.png"
+  }
+ },
+ "Academy": {
+  "label": "教学 · 象牙白真石漆",
+  "scan": "https://polyhaven.com/a/plastered_wall_03",
+  "metres": 6,
+  "pixels": 2048,
+  "roughness": 0.72,
+  "tint": [
+   216,
+   211,
+   197
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Academy/Academy_BaseColor.png",
+   "ORM": "../../Textures/Academy/Academy_ORM.png",
+   "NormalGL": "../../Textures/Academy/Academy_NormalGL.png",
+   "Height": "../../Textures/Academy/Academy_Height.png"
+  }
+ },
+ "Council": {
+  "label": "行政 · 米黄砂岩",
+  "scan": "https://polyhaven.com/a/brushed_concrete_03",
+  "metres": 6.4,
+  "pixels": 2048,
+  "roughness": 0.65,
+  "tint": [
+   185,
+   172,
+   151
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Council/Council_BaseColor.png",
+   "ORM": "../../Textures/Council/Council_ORM.png",
+   "NormalGL": "../../Textures/Council/Council_NormalGL.png",
+   "Height": "../../Textures/Council/Council_Height.png"
+  }
+ },
+ "College": {
+  "label": "宿舍 · 浅灰砖带粉刷",
+  "scan": "https://polyhaven.com/a/plastered_wall_03",
+  "metres": 4.8,
+  "pixels": 2048,
+  "roughness": 0.79,
+  "tint": [
+   204,
+   202,
+   190
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/College/College_BaseColor.png",
+   "ORM": "../../Textures/College/College_ORM.png",
+   "NormalGL": "../../Textures/College/College_NormalGL.png",
+   "Height": "../../Textures/College/College_Height.png"
+  }
+ },
+ "Refec": {
+  "label": "食堂 · 釉面小方砖",
+  "scan": "https://polyhaven.com/a/concrete_floor_worn_02",
+  "metres": 3.2,
+  "pixels": 2048,
+  "roughness": 0.39,
+  "tint": [
+   185,
+   181,
+   164
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Refec/Refec_BaseColor.png",
+   "ORM": "../../Textures/Refec/Refec_ORM.png",
+   "NormalGL": "../../Textures/Refec/Refec_NormalGL.png",
+   "Height": "../../Textures/Refec/Refec_Height.png"
+  }
+ },
+ "Arena": {
+  "label": "体育 · 银灰折边铝板",
+  "scan": "https://polyhaven.com/a/brushed_concrete_03",
+  "metres": 8,
+  "pixels": 2048,
+  "roughness": 0.36,
+  "tint": [
+   151,
+   159,
+   164
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Arena/Arena_BaseColor.png",
+   "ORM": "../../Textures/Arena/Arena_ORM.png",
+   "NormalGL": "../../Textures/Arena/Arena_NormalGL.png",
+   "Height": "../../Textures/Arena/Arena_Height.png"
+  }
+ },
+ "Portal": {
+  "label": "校门 · 芝麻白花岗石",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 4.8,
+  "pixels": 2048,
+  "roughness": 0.48,
+  "tint": [
+   178,
+   171,
+   161
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Portal/Portal_BaseColor.png",
+   "ORM": "../../Textures/Portal/Portal_ORM.png",
+   "NormalGL": "../../Textures/Portal/Portal_NormalGL.png",
+   "Height": "../../Textures/Portal/Portal_Height.png"
+  }
+ },
+ "Slate": {
+  "label": "屋面 · 石青灰覆瓦",
+  "scan": "https://polyhaven.com/a/grey_roof_tiles",
+  "metres": 5.2,
+  "pixels": 2048,
+  "roughness": 0.65,
+  "tint": [
+   68,
+   76,
+   89
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Slate/Slate_BaseColor.png",
+   "ORM": "../../Textures/Slate/Slate_ORM.png",
+   "NormalGL": "../../Textures/Slate/Slate_NormalGL.png",
+   "Height": "../../Textures/Slate/Slate_Height.png"
+  }
+ },
+ "Paver": {
+  "label": "亲水平台 · 旧青石板",
+  "scan": "https://polyhaven.com/a/concrete_floor_worn_02",
+  "metres": 4.8,
+  "pixels": 4096,
+  "roughness": 0.67,
+  "tint": [
+   154,
+   148,
+   139
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Paver/Paver_BaseColor.png",
+   "ORM": "../../Textures/Paver/Paver_ORM.png",
+   "NormalGL": "../../Textures/Paver/Paver_NormalGL.png",
+   "Height": "../../Textures/Paver/Paver_Height.png"
+  }
+ },
+ "Road": {
+  "label": "车道 · 磨损沥青与补缝",
+  "scan": "https://polyhaven.com/a/worn_asphalt",
+  "metres": 8,
+  "pixels": 2048,
+  "roughness": 0.83,
+  "tint": [
+   78,
+   78,
+   80
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Road/Road_BaseColor.png",
+   "ORM": "../../Textures/Road/Road_ORM.png",
+   "NormalGL": "../../Textures/Road/Road_NormalGL.png",
+   "Height": "../../Textures/Road/Road_Height.png"
+  }
+ },
+ "Bronze": {
+  "label": "步道灯与栏杆 · 局部氧化铁",
+  "scan": "https://polyhaven.com/a/rusty_metal_03",
+  "metres": 2.8,
+  "pixels": 2048,
+  "roughness": 0.42,
+  "tint": [
+   65,
+   58,
+   52
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Bronze/Bronze_BaseColor.png",
+   "ORM": "../../Textures/Bronze/Bronze_ORM.png",
+   "NormalGL": "../../Textures/Bronze/Bronze_NormalGL.png",
+   "Height": "../../Textures/Bronze/Bronze_Height.png"
+  }
+ },
+ "Track": {
+  "label": "运动场 · 细粒红色 EPDM",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 5,
+  "pixels": 2048,
+  "roughness": 0.81,
+  "tint": [
+   167,
+   72,
+   60
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Track/Track_BaseColor.png",
+   "ORM": "../../Textures/Track/Track_ORM.png",
+   "NormalGL": "../../Textures/Track/Track_NormalGL.png",
+   "Height": "../../Textures/Track/Track_Height.png"
+  }
+ },
+ "Grass": {
+  "label": "情人坡 · 手修草皮",
+  "scan": "https://polyhaven.com/a/grass_ground",
+  "metres": 5,
+  "pixels": 2048,
+  "roughness": 0.87,
+  "tint": [
+   101,
+   120,
+   57
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Grass/Grass_BaseColor.png",
+   "ORM": "../../Textures/Grass/Grass_ORM.png",
+   "NormalGL": "../../Textures/Grass/Grass_NormalGL.png",
+   "Height": "../../Textures/Grass/Grass_Height.png"
+  }
+ },
+ "Clover": {
+  "label": "林下 · 野草混合层",
+  "scan": "https://polyhaven.com/a/leafy_grass",
+  "metres": 5,
+  "pixels": 2048,
+  "roughness": 0.89,
+  "tint": [
+   84,
+   103,
+   49
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Clover/Clover_BaseColor.png",
+   "ORM": "../../Textures/Clover/Clover_ORM.png",
+   "NormalGL": "../../Textures/Clover/Clover_NormalGL.png",
+   "Height": "../../Textures/Clover/Clover_Height.png"
+  }
+ },
+ "Deck": {
+  "label": "木栈桥 · 湿热老化防腐木",
+  "scan": "https://polyhaven.com/a/wood_table_001",
+  "metres": 3.6,
+  "pixels": 2048,
+  "roughness": 0.58,
+  "tint": [
+   137,
+   100,
+   75
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Deck/Deck_BaseColor.png",
+   "ORM": "../../Textures/Deck/Deck_ORM.png",
+   "NormalGL": "../../Textures/Deck/Deck_NormalGL.png",
+   "Height": "../../Textures/Deck/Deck_Height.png"
+  }
+ },
+ "Bark": {
+  "label": "行道树 · 细裂树皮",
+  "scan": "https://polyhaven.com/a/tree_bark_03",
+  "metres": 2.6,
+  "pixels": 2048,
+  "roughness": 0.84,
+  "tint": [
+   84,
+   72,
+   59
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Bark/Bark_BaseColor.png",
+   "ORM": "../../Textures/Bark/Bark_ORM.png",
+   "NormalGL": "../../Textures/Bark/Bark_NormalGL.png",
+   "Height": "../../Textures/Bark/Bark_Height.png"
+  }
+ },
+ "Granite": {
+  "label": "校名石与驳岸 · 深色片麻岩",
+  "scan": "https://polyhaven.com/a/rock_face_02",
+  "metres": 6,
+  "pixels": 2048,
+  "roughness": 0.66,
+  "tint": [
+   101,
+   99,
+   93
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Granite/Granite_BaseColor.png",
+   "ORM": "../../Textures/Granite/Granite_ORM.png",
+   "NormalGL": "../../Textures/Granite/Granite_NormalGL.png",
+   "Height": "../../Textures/Granite/Granite_Height.png"
+  }
+ },
+ "Concrete": {
+  "label": "台阶与基座 · 细石混凝土",
+  "scan": "https://polyhaven.com/a/brushed_concrete_03",
+  "metres": 4,
+  "pixels": 2048,
+  "roughness": 0.77,
+  "tint": [
+   146,
+   145,
+   140
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Concrete/Concrete_BaseColor.png",
+   "ORM": "../../Textures/Concrete/Concrete_ORM.png",
+   "NormalGL": "../../Textures/Concrete/Concrete_NormalGL.png",
+   "Height": "../../Textures/Concrete/Concrete_Height.png"
+  }
+ },
+ "InkMarble": {
+  "label": "得一楼 · 深色抛光大理石",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 3.2,
+  "pixels": 2048,
+  "roughness": 0.184,
+  "tint": [
+   42,
+   44,
+   43
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/InkMarble/InkMarble_BaseColor.png",
+   "ORM": "../../Textures/InkMarble/InkMarble_ORM.png",
+   "NormalGL": "../../Textures/InkMarble/InkMarble_NormalGL.png",
+   "Height": "../../Textures/InkMarble/InkMarble_Height.png"
+  }
+ },
+ "PearlFloor": {
+  "label": "得一楼 · 阅览区米色瓷砖",
+  "scan": "https://polyhaven.com/a/concrete_floor_worn_02",
+  "metres": 4,
+  "pixels": 2048,
+  "roughness": 0.273,
+  "tint": [
+   187,
+   176,
+   159
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/PearlFloor/PearlFloor_BaseColor.png",
+   "ORM": "../../Textures/PearlFloor/PearlFloor_ORM.png",
+   "NormalGL": "../../Textures/PearlFloor/PearlFloor_NormalGL.png",
+   "Height": "../../Textures/PearlFloor/PearlFloor_Height.png"
+  }
+ },
+ "Maple": {
+  "label": "得一楼 · 浅色木饰面",
+  "scan": "https://polyhaven.com/a/wood_table_001",
+  "metres": 2.4,
+  "pixels": 2048,
+  "roughness": 0.41,
+  "tint": [
+   180,
+   125,
+   73
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Maple/Maple_BaseColor.png",
+   "ORM": "../../Textures/Maple/Maple_ORM.png",
+   "NormalGL": "../../Textures/Maple/Maple_NormalGL.png",
+   "Height": "../../Textures/Maple/Maple_Height.png"
+  }
+ },
+ "OldGranite": {
+  "label": "润园 · 旧校名石与水痕",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 7.2,
+  "pixels": 4096,
+  "roughness": 0.518,
+  "tint": [
+   162,
+   159,
+   150
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/OldGranite/OldGranite_BaseColor.png",
+   "ORM": "../../Textures/OldGranite/OldGranite_ORM.png",
+   "NormalGL": "../../Textures/OldGranite/OldGranite_NormalGL.png",
+   "Height": "../../Textures/OldGranite/OldGranite_Height.png"
+  }
+ },
+ "RoofZinc": {
+  "label": "驿站 · 氧化压型板",
+  "scan": "https://polyhaven.com/a/brushed_concrete_03",
+  "metres": 5.4,
+  "pixels": 2048,
+  "roughness": 0.427,
+  "tint": [
+   197,
+   194,
+   183
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/RoofZinc/RoofZinc_BaseColor.png",
+   "ORM": "../../Textures/RoofZinc/RoofZinc_ORM.png",
+   "NormalGL": "../../Textures/RoofZinc/RoofZinc_NormalGL.png",
+   "Height": "../../Textures/RoofZinc/RoofZinc_Height.png"
+  }
+ },
+ "Mosaic": {
+  "label": "水上音乐台 · 湖蓝马赛克",
+  "scan": "https://polyhaven.com/a/brushed_concrete_03",
+  "metres": 2.4,
+  "pixels": 2048,
+  "roughness": 0.289,
+  "tint": [
+   127,
+   163,
+   194
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Mosaic/Mosaic_BaseColor.png",
+   "ORM": "../../Textures/Mosaic/Mosaic_ORM.png",
+   "NormalGL": "../../Textures/Mosaic/Mosaic_NormalGL.png",
+   "Height": "../../Textures/Mosaic/Mosaic_Height.png"
+  }
+ },
+ "MusicStone": {
+  "label": "水上音乐台 · 旧石砖",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 4.8,
+  "pixels": 2048,
+  "roughness": 0.514,
+  "tint": [
+   170,
+   160,
+   147
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/MusicStone/MusicStone_BaseColor.png",
+   "ORM": "../../Textures/MusicStone/MusicStone_ORM.png",
+   "NormalGL": "../../Textures/MusicStone/MusicStone_NormalGL.png",
+   "Height": "../../Textures/MusicStone/MusicStone_Height.png"
+  }
+ },
+ "WetSlate": {
+  "label": "水上音乐台 · 雨后石板",
+  "scan": "https://polyhaven.com/a/concrete_floor_worn_02",
+  "metres": 4.8,
+  "pixels": 2048,
+  "roughness": 0.437,
+  "tint": [
+   104,
+   98,
+   90
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/WetSlate/WetSlate_BaseColor.png",
+   "ORM": "../../Textures/WetSlate/WetSlate_ORM.png",
+   "NormalGL": "../../Textures/WetSlate/WetSlate_NormalGL.png",
+   "Height": "../../Textures/WetSlate/WetSlate_Height.png"
+  }
+ },
+ "MossPaver": {
+  "label": "水上音乐台 · 苔藓人字砖",
+  "scan": "https://polyhaven.com/a/concrete_floor_worn_02",
+  "metres": 3.2,
+  "pixels": 2048,
+  "roughness": 0.639,
+  "tint": [
+   123,
+   114,
+   99
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/MossPaver/MossPaver_BaseColor.png",
+   "ORM": "../../Textures/MossPaver/MossPaver_ORM.png",
+   "NormalGL": "../../Textures/MossPaver/MossPaver_NormalGL.png",
+   "Height": "../../Textures/MossPaver/MossPaver_Height.png"
+  }
+ },
+ "SportOak": {
+  "label": "新体育馆 · 运动木地板",
+  "scan": "https://polyhaven.com/a/wood_table_001",
+  "metres": 4.32,
+  "pixels": 4096,
+  "roughness": 0.292,
+  "tint": [
+   203,
+   159,
+   108
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/SportOak/SportOak_BaseColor.png",
+   "ORM": "../../Textures/SportOak/SportOak_ORM.png",
+   "NormalGL": "../../Textures/SportOak/SportOak_NormalGL.png",
+   "Height": "../../Textures/SportOak/SportOak_Height.png"
+  }
+ },
+ "Acoustic": {
+  "label": "新体育馆 · 灰色吸声板",
+  "scan": "https://polyhaven.com/a/brushed_concrete_03",
+  "metres": 3.6,
+  "pixels": 2048,
+  "roughness": 0.776,
+  "tint": [
+   133,
+   134,
+   137
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Acoustic/Acoustic_BaseColor.png",
+   "ORM": "../../Textures/Acoustic/Acoustic_ORM.png",
+   "NormalGL": "../../Textures/Acoustic/Acoustic_NormalGL.png",
+   "Height": "../../Textures/Acoustic/Acoustic_Height.png"
+  }
+ },
+ "CourtMat": {
+  "label": "新体育馆 · 蓝色活动地垫",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 3.84,
+  "pixels": 2048,
+  "roughness": 0.413,
+  "tint": [
+   71,
+   145,
+   184
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/CourtMat/CourtMat_BaseColor.png",
+   "ORM": "../../Textures/CourtMat/CourtMat_ORM.png",
+   "NormalGL": "../../Textures/CourtMat/CourtMat_NormalGL.png",
+   "Height": "../../Textures/CourtMat/CourtMat_Height.png"
+  }
+ },
+ "ClothRed": {
+  "label": "新体育馆 · 舞台幕布",
+  "scan": "https://polyhaven.com/a/plastered_wall_03",
+  "metres": 1.64,
+  "pixels": 2048,
+  "roughness": 0.764,
+  "tint": [
+   178,
+   26,
+   43
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/ClothRed/ClothRed_BaseColor.png",
+   "ORM": "../../Textures/ClothRed/ClothRed_ORM.png",
+   "NormalGL": "../../Textures/ClothRed/ClothRed_NormalGL.png",
+   "Height": "../../Textures/ClothRed/ClothRed_Height.png"
+  }
+ },
+ "Chalk": {
+  "label": "教室 · 擦拭绿板",
+  "scan": "https://polyhaven.com/a/plastered_wall_03",
+  "metres": 2.48,
+  "pixels": 2048,
+  "roughness": 0.712,
+  "tint": [
+   33,
+   65,
+   57
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Chalk/Chalk_BaseColor.png",
+   "ORM": "../../Textures/Chalk/Chalk_ORM.png",
+   "NormalGL": "../../Textures/Chalk/Chalk_NormalGL.png",
+   "Height": "../../Textures/Chalk/Chalk_Height.png"
+  }
+ },
+ "PaintedTube": {
+  "label": "教室 · 磕碰钢管椅架",
+  "scan": "https://polyhaven.com/a/rusty_metal_03",
+  "metres": 1.4,
+  "pixels": 2048,
+  "roughness": 0.499,
+  "tint": [
+   155,
+   145,
+   116
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/PaintedTube/PaintedTube_BaseColor.png",
+   "ORM": "../../Textures/PaintedTube/PaintedTube_ORM.png",
+   "NormalGL": "../../Textures/PaintedTube/PaintedTube_NormalGL.png",
+   "Height": "../../Textures/PaintedTube/PaintedTube_Height.png"
+  }
+ },
+ "Terrazzo": {
+  "label": "教室 · 抛光灰地砖",
+  "scan": "https://polyhaven.com/a/granular_concrete",
+  "metres": 2.4,
+  "pixels": 2048,
+  "roughness": 0.251,
+  "tint": [
+   177,
+   173,
+   167
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/Terrazzo/Terrazzo_BaseColor.png",
+   "ORM": "../../Textures/Terrazzo/Terrazzo_ORM.png",
+   "NormalGL": "../../Textures/Terrazzo/Terrazzo_NormalGL.png",
+   "Height": "../../Textures/Terrazzo/Terrazzo_Height.png"
+  }
+ },
+ "IvoryRoof": {
+  "label": "润园 · 浅色斜屋面",
+  "scan": "https://polyhaven.com/a/grey_roof_tiles",
+  "metres": 5.2,
+  "pixels": 2048,
+  "roughness": 0.498,
+  "tint": [
+   211,
+   207,
+   195
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/IvoryRoof/IvoryRoof_BaseColor.png",
+   "ORM": "../../Textures/IvoryRoof/IvoryRoof_ORM.png",
+   "NormalGL": "../../Textures/IvoryRoof/IvoryRoof_NormalGL.png",
+   "Height": "../../Textures/IvoryRoof/IvoryRoof_Height.png"
+  }
+ },
+ "RedTile": {
+  "label": "沁园 · 低饱和陶瓦",
+  "scan": "https://polyhaven.com/a/grey_roof_tiles",
+  "metres": 5.2,
+  "pixels": 2048,
+  "roughness": 0.651,
+  "tint": [
+   144,
+   100,
+   83
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/RedTile/RedTile_BaseColor.png",
+   "ORM": "../../Textures/RedTile/RedTile_ORM.png",
+   "NormalGL": "../../Textures/RedTile/RedTile_NormalGL.png",
+   "Height": "../../Textures/RedTile/RedTile_Height.png"
+  }
+ },
+ "QinAsh": {
+  "label": "沁园 · 浅木纹多层板",
+  "scan": "https://polyhaven.com/a/wood_table_001",
+  "metres": 1.86,
+  "pixels": 2048,
+  "roughness": 0.399,
+  "tint": [
+   207,
+   172,
+   131
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/QinAsh/QinAsh_BaseColor.png",
+   "ORM": "../../Textures/QinAsh/QinAsh_ORM.png",
+   "NormalGL": "../../Textures/QinAsh/QinAsh_NormalGL.png",
+   "Height": "../../Textures/QinAsh/QinAsh_Height.png"
+  }
+ },
+ "WashedLinen": {
+  "label": "沁园 · 蓝灰水洗棉",
+  "scan": "https://polyhaven.com/a/plastered_wall_03",
+  "metres": 1.03,
+  "pixels": 2048,
+  "roughness": 0.854,
+  "tint": [
+   117,
+   145,
+   166
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/WashedLinen/WashedLinen_BaseColor.png",
+   "ORM": "../../Textures/WashedLinen/WashedLinen_ORM.png",
+   "NormalGL": "../../Textures/WashedLinen/WashedLinen_NormalGL.png",
+   "Height": "../../Textures/WashedLinen/WashedLinen_Height.png"
+  }
+ },
+ "OatLinen": {
+  "label": "沁园 · 燕麦色水洗棉",
+  "scan": "https://polyhaven.com/a/plastered_wall_03",
+  "metres": 1.13,
+  "pixels": 2048,
+  "roughness": 0.814,
+  "tint": [
+   203,
+   188,
+   164
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/OatLinen/OatLinen_BaseColor.png",
+   "ORM": "../../Textures/OatLinen/OatLinen_ORM.png",
+   "NormalGL": "../../Textures/OatLinen/OatLinen_NormalGL.png",
+   "Height": "../../Textures/OatLinen/OatLinen_Height.png"
+  }
+ },
+ "QinFloor": {
+  "label": "沁园 · 北侧拼木地面",
+  "scan": "https://polyhaven.com/a/wood_table_001",
+  "metres": 4.32,
+  "pixels": 2048,
+  "roughness": 0.395,
+  "tint": [
+   163,
+   112,
+   82
+  ],
+  "relief_metres": 0.012,
+  "paths": {
+   "BaseColor": "../../Textures/QinFloor/QinFloor_BaseColor.png",
+   "ORM": "../../Textures/QinFloor/QinFloor_ORM.png",
+   "NormalGL": "../../Textures/QinFloor/QinFloor_NormalGL.png",
+   "Height": "../../Textures/QinFloor/QinFloor_Height.png"
+  }
+ },
+ "ZzYan": {
+  "label": "润泽置石 · 岩隙与雨蚀",
+  "scan": "Procedural / karst.py",
+  "metres": 2.56,
+  "pixels": 2048,
+  "roughness": 0.79,
+  "tint": [
+   141,
+   139,
+   133
+  ],
+  "relief_metres": 0.024,
+  "paths": {
+   "BaseColor": "../../Textures/ZzYan/ZzYan_BaseColor.png",
+   "ORM": "../../Textures/ZzYan/ZzYan_ORM.png",
+   "NormalGL": "../../Textures/ZzYan/ZzYan_NormalGL.png",
+   "Height": "../../Textures/ZzYan/ZzYan_Height.png"
+  }
+ }
+}

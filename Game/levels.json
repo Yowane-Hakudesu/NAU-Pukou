@@ -1,0 +1,296 @@
+{
+ "Campus": {
+  "file": "Campus.glb",
+  "bytes": 256440876,
+  "vertices": 4215340,
+  "triangles": 2763419,
+  "displayed_triangles": 2763419,
+  "nodes": 621,
+  "meshes": 450,
+  "materials": 167,
+  "textures": 91,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 0,
+  "archive": "geometry.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "浦口校区 · 建筑地形水系"
+ },
+ "Props": {
+  "file": "Props.glb",
+  "bytes": 17473740,
+  "vertices": 96280,
+  "triangles": 98139,
+  "displayed_triangles": 693795,
+  "nodes": 3844,
+  "meshes": 25,
+  "materials": 50,
+  "textures": 12,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 3768,
+  "archive": "geometry.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "浦口校区 · 场地部件"
+ },
+ "Actors": {
+  "file": "Actors.glb",
+  "bytes": 14471648,
+  "vertices": 391854,
+  "triangles": 271218,
+  "displayed_triangles": 4766352,
+  "nodes": 409,
+  "meshes": 23,
+  "materials": 59,
+  "textures": 3,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 360,
+  "archive": "geometry.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "浦口校区 · 车辆和人物"
+ },
+ "Trees": {
+  "file": "Trees.glb",
+  "bytes": 15309752,
+  "vertices": 293335,
+  "triangles": 161921,
+  "displayed_triangles": 2434706,
+  "nodes": 1942,
+  "meshes": 51,
+  "materials": 19,
+  "textures": 3,
+  "instanced": true,
+  "texture_limit": 1024,
+  "placements": 46276,
+  "archive": "geometry.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "浦口校区 · 校内植被"
+ },
+ "Horizon": {
+  "file": "Horizon.glb",
+  "bytes": 56253872,
+  "vertices": 1375130,
+  "triangles": 1194285,
+  "displayed_triangles": 6423359,
+  "nodes": 3336,
+  "meshes": 66,
+  "materials": 52,
+  "textures": 5,
+  "instanced": true,
+  "texture_limit": 1024,
+  "placements": 53586,
+  "archive": "geometry.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "浦口校区 · 校外近远景"
+ },
+ "Deyi": {
+  "file": "Deyi.glb",
+  "bytes": 42120940,
+  "vertices": 743724,
+  "triangles": 445584,
+  "displayed_triangles": 8193134,
+  "nodes": 1303,
+  "meshes": 103,
+  "materials": 54,
+  "textures": 18,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 1150,
+  "archive": "study.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "得一楼 · 五层阅览区"
+ },
+ "Arena": {
+  "file": "Arena.glb",
+  "bytes": 16402272,
+  "vertices": 223246,
+  "triangles": 121952,
+  "displayed_triangles": 2402740,
+  "nodes": 4051,
+  "meshes": 51,
+  "materials": 44,
+  "textures": 10,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 3992,
+  "archive": "arena.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "体育馆 · 球场"
+ },
+ "Ceremony": {
+  "file": "Ceremony.glb",
+  "bytes": 25653776,
+  "vertices": 325167,
+  "triangles": 199181,
+  "displayed_triangles": 2745329,
+  "nodes": 5146,
+  "meshes": 73,
+  "materials": 57,
+  "textures": 16,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 5064,
+  "archive": "arena.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "体育馆 · 典礼"
+ },
+ "Classroom": {
+  "file": "Classroom.glb",
+  "bytes": 19016372,
+  "vertices": 103863,
+  "triangles": 55194,
+  "displayed_triangles": 349378,
+  "nodes": 149,
+  "meshes": 21,
+  "materials": 48,
+  "textures": 15,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 122,
+  "archive": "classroom.nau",
+  "local_origin_enu": [
+   0,
+   0,
+   0
+  ],
+  "title": "课间 · 教室样间"
+ },
+ "QinS": {
+  "file": "QinS.glb",
+  "bytes": 15582508,
+  "vertices": 79018,
+  "triangles": 62634,
+  "displayed_triangles": 73948,
+  "nodes": 43,
+  "meshes": 16,
+  "materials": 59,
+  "textures": 12,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 18,
+  "archive": "qinroom.nau",
+  "local_origin_enu": [
+   0.0,
+   0,
+   0
+  ],
+  "title": "沁园 · 上下铺四人间"
+ },
+ "QinN1": {
+  "file": "QinN1.glb",
+  "bytes": 16779144,
+  "vertices": 51542,
+  "triangles": 42762,
+  "displayed_triangles": 48824,
+  "nodes": 31,
+  "meshes": 12,
+  "materials": 56,
+  "textures": 15,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 11,
+  "archive": "qinroom.nau",
+  "local_origin_enu": [
+   35.0,
+   0,
+   0
+  ],
+  "title": "沁园 · 北侧三人间"
+ },
+ "QinN2": {
+  "file": "QinN2.glb",
+  "bytes": 17175340,
+  "vertices": 63374,
+  "triangles": 55326,
+  "displayed_triangles": 64718,
+  "nodes": 37,
+  "meshes": 14,
+  "materials": 56,
+  "textures": 15,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 15,
+  "archive": "qinroom.nau",
+  "local_origin_enu": [
+   70.0,
+   0,
+   0
+  ],
+  "title": "沁园 · 北侧四人间"
+ },
+ "Qin13": {
+  "file": "Qin13.glb",
+  "bytes": 15589500,
+  "vertices": 85474,
+  "triangles": 61134,
+  "displayed_triangles": 66578,
+  "nodes": 33,
+  "meshes": 13,
+  "materials": 57,
+  "textures": 12,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 11,
+  "archive": "qinroom.nau",
+  "local_origin_enu": [
+   105.0,
+   0,
+   0
+  ],
+  "title": "沁园 · 13、14 栋南侧"
+ },
+ "Qin10": {
+  "file": "Qin10.glb",
+  "bytes": 14877040,
+  "vertices": 60698,
+  "triangles": 53958,
+  "displayed_triangles": 62162,
+  "nodes": 39,
+  "meshes": 16,
+  "materials": 58,
+  "textures": 12,
+  "instanced": false,
+  "texture_limit": 1024,
+  "placements": 15,
+  "archive": "qinroom.nau",
+  "local_origin_enu": [
+   140.0,
+   0,
+   0
+  ],
+  "title": "沁园 · 中走梯四人间"
+ }
+}

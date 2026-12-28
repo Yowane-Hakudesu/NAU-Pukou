@@ -1,0 +1,134 @@
+{
+ "file": "Classroom.blend",
+ "blender": "5.3.1",
+ "engine": "CYCLES",
+ "units": "METRIC",
+ "scale": 1.0,
+ "objects": 96,
+ "materials": 48,
+ "meshes": 38,
+ "instance_count": 122,
+ "images": 19,
+ "missing": [],
+ "absolute": [],
+ "outside": [],
+ "lights": 21,
+ "colliders": 33,
+ "labels": 0,
+ "frames": 5,
+ "cameras": [
+  {
+   "frame": 1,
+   "title": "课间 · 座位视角",
+   "position": [
+    1.567,
+    -2.5309999,
+    1.113
+   ],
+   "target": [
+    -0.645,
+    4.366,
+    1.213
+   ],
+   "lens_mm": 24.32,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.057,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 2,
+   "title": "后排 · 座位布置",
+   "position": [
+    3.645,
+    -4.5079999,
+    1.714
+   ],
+   "target": [
+    -0.333,
+    1.974,
+    1.372
+   ],
+   "lens_mm": 19.226,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.057,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 3,
+   "title": "讲台 · 推拉板",
+   "position": [
+    -2.6630001,
+    1.674,
+    1.569
+   ],
+   "target": [
+    -0.071,
+    4.543,
+    1.801
+   ],
+   "lens_mm": 21.18,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.057,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 4,
+   "title": "窗侧 · 吊顶与桌椅",
+   "position": [
+    -3.1300001,
+    3.836,
+    1.719
+   ],
+   "target": [
+    0.519,
+    -1.878,
+    1.131
+   ],
+   "lens_mm": 22.933,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.057,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 5,
+   "title": "桌椅 · 磨损与书篮",
+   "position": [
+    1.92,
+    -3.3039999,
+    1.048
+   ],
+   "target": [
+    1.184,
+    -1.616,
+    0.677
+   ],
+   "lens_mm": 42.04,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.057,
+   "projection": "PERSP"
+  }
+ ],
+ "fonts": [],
+ "tagged_objects": 0,
+ "issues": []
+}

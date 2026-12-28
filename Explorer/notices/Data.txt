@@ -1,0 +1,26 @@
+南审漫游  |  浦口校区
+独立制作的校园研究与互动展示。建筑、室内、灯光和景观根据实拍、校方公开资料及地形资料重建，未获得逐栋竣工图或全校实测点云。建筑细节和室内布置包含推定，室内场景独立加载。
+
+红色插画校徽和蓝色校徽由委托人提供并确认可用于本项目。红色校徽为同人作品。
+
+参考的校方资料
+https://pxjy.nau.edu.cn/xydt/list.htm
+https://lxsy.nau.edu.cn/2024/0926/c7229a135683/page.htm
+https://www.nau.edu.cn/5756/list.htm
+https://lib.nau.edu.cn/7047/list.htm
+
+开放地图要素 © OpenStreetMap contributors，ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+地图中道路、周边城镇部分包含开放地图要素，游戏内地图重新绘制。
+
+周边地形 Copernicus DEM GLO-30
+Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.
+https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+
+部分环境光、材质及植物基于 Poly Haven 的 CC0 素材制作
+https://polyhaven.com/license
+环境音与脚步 Foley 为生成音效，已分切、混音和调整，无背景音乐。
+引擎采用 Godot Engine，授权文本与第三方声明见同目录 Godot_*.txt。
+https://godotengine.org/license/
+

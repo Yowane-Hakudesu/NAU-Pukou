@@ -1,0 +1,76 @@
+"""Shared colour keys for Blender and glTF exports."""
+# sRGB, roughness, metal
+palette={
+ 'Canvas':('f2f2eb',.68,.012),'TreePaint':('d8d5c6',.8,0),'Cap':('e0dccf',.59,0),'Lime':('e6e2d6',.74,0),'Edge':('c0b6a5',.52,0),'Sand':('b5987a',.61,0),
+ 'Alu':('aeb6ba',.32,.64),'Silver':('c2cace',.35,.55),'Snow':('ebeceb',.4,.29),'Steel':('333c42',.38,.74),
+ 'Nickel':('889295',.44,.51),'Spandrel':('97a6b1',.36,.44),'Zinc':('485360',.43,.55),'Golden':('cda46a',.31,.63),
+ 'Screen':('b9b8b0',.59,.15),'RoofDark':('272e34',.63,.16),'RoofFelt':('8b8980',.79,0),'RoofGarden':('526342',.84,0),
+ 'Skyglass':('648486',.15,.49),'Skyglass2':('769092',.17,.4),'Interior':('262522',.8,0),'FloorLight':('bfbeb5',.52,0),
+ 'GlassClear':('394957',.128,.37),'Glass':('384853',.17,.38),'GlassDark':('27343e',.15,.4),'Window':('435159',.2,.31),
+ 'RoomBlue':('354552',.186,.38),'RoomDark':('212d36',.165,.34),'RoomGrey':('3f4a52',.209,.30),
+ 'RoomWarm':('494b46',.203,.35),'RoomPale':('526068',.17,.24),'LobbyGold':('534d43',.3,.11),
+ 'Soil':('49362b',.92,0),'GrassDry':('9d984e',.83,0),'Sedum':('60693b',.83,0),'Moss':('4e5931',.91,0),
+ 'Marking':('e4dfce',.72,0),'Line':('e3e0d4',.69,0),'LineYellow':('e2ae54',.66,0),'LineBlue':('4b869e',.65,0),'Seal':('2c3030',.83,0),
+ 'Siding':('a39989',.61,.12),'ServiceGrey':('a8a49d',.68,.09),'StoneBorder':('716f66',.76,0),'Earth':('795e40',.9,0),
+ 'Gilt':('efbd59',.37,.58),'BlueSign':('184475',.49,.26),'Ink':('24435b',.49,.27),'Black':('1d2326',.65,.07),
+ 'Lamella':('815338',.53,.19),'Ceramic':('a04c2e',.59,.02),'Wood':('966446',.65,0),'Bench':('8b5a3a',.59,.12),
+ 'Clay':('b86945',.71,0),'Terracotta':('9a4e36',.74,0),'PaleGreen':('87a171',.8,0),
+ 'PetalPink':('ed7091',.56,0),'PetalRose':('f4c0cd',.64,0),'PetalGold':('ffbb25',.61,0),'PetalGrape':('6947af',.74,0),'PetalPearl':('f3e7c9',.68,0),'PetalCrimson':('bb293a',.64,0),
+ 'Twig':('473625',.91,0),'Bamboo':('a48850',.79,0),'PalmTrunk':('604634',.91,0),
+ 'Pitch0':('537542',.76,0),'Pitch1':('63834c',.76,0),'CourtRed':('b96051',.6,0),'CourtBlue':('4f8ca5',.69,0),
+ 'CourtGreen':('548580',.71,0),'CourtGrey':('a39d90',.71,0),'WarmEnd':('e5d1a6',.574,0),'SeatBlue':('639ece',.414,.021),'Seat':('3279a2',.46,0),'Seat2':('e1b446',.47,0),
+ 'Backdrop':('687446',.95,0),'Shore':('736658',.87,0),'Loam':('746047',.96,0),'Dirt':('b9a68e',.79,0),
+ 'CityRed':('967b6d',.79,0),'CityRoof':('555658',.74,0),'CityClay':('7b5142',.68,0),'CityEdge':('cabfae',.61,0),
+ 'CityWindow':('797265',.32,0),'CityA':('bbb4a6',.78,0),'CityB':('ada9a1',.75,0),'CityC':('948e85',.78,0),'CityGlass':('47535d',.34,.24),
+ 'LightWall':('cecac1',.67,0),'Railing':('d9dddc',.46,.37),'BusBlue':('56aaca',.28,.4),'CarSilver':('96999a',.25,.5),
+ 'CarWhite':('d6d4cc',.25,.4),'CarBlack':('313339',.19,.51),'CarRed':('862a26',.26,.45),'CarGold':('aca290',.25,.4),
+ 'Tyre':('151515',.85,0),'Tarmac':('515152',.82,0),'GlazeAtrium':('7d98a9',.102,.45),'Jeans':('314360',.79,0),'PearlCloth':('e2ded6',.91,0),'Cloth':('3c424b',.78,0),'RoadGrey':('696868',.8,0),
+ 'Boulder':('807872',.69,0),'Fountain':('181c1f',.162,.25),'GoldLetter':('efbf54',.32,.67),'Flag':('db2327',.67,0),
+ 'Skin':('c49b7b',.73,0),'Hair':('241f1d',.83,0),'Jade':('295759',.43,.22),'Orange':('e28234',.56,0)}
+palette.update({
+ 'CarGlass':('172931',.119,.452),'CarScreen':('273b42',.087,.432),'WheelAlloy':('cccfd4',.229,.851),'WheelArch':('2a2c31',.489,.062),'Sidewall':('242327',.62,.077),'Disc':('747579',.373,.78),'BrakeLens':('ac171c',.182,.357),'DarkLens':('414d55',.104,.554),'Grille':('0c0e10',.41,.144),'EVPlate':('6bae83',.439,.079),
+ 'FallenGold':('cd994d',.76,0),'LeafFall':('a95227',.83,0),'Khaki':('7b7467',.772,0),'BerryBag':('532827',.717,.013),'RainUmbrella':('484959',.63,.017),'TarPatch':('242321',.399,.062),
+ 'BrickGrey':('554f4d',.87,0),'BrickCool':('545355',.815,0),'BrickDark':('474344',.83,0),
+ 'Coffee':('573827',.49,.054),'Claret':('862630',.47,.019),'BurgerRed':('af3025',.374,.084),'MutedGold':('d5a34f',.34,.23),
+ 'ParcelBlue':('285a93',.336,.27),'BrownBox':('b48048',.77,0),'GreyParcel':('857d76',.627,.07),
+ 'Sienna':('b46236',.362,.026),'Calligraphy':('392420',.302,.146),'Porcelain':('eeeada',.293,.142),
+ 'ScriptGold':('e3c385',.29,.64),'Birch':('c79f72',.34,.015),'SeatTan':('896443',.68,.014),
+ 'DeskLum':('fff5d1',.28,.171),'ClearStudy':('b6d1d4',.107,.131),'Frost':('8dada7',.311,.12),
+ 'Paper':('e0dfd5',.49,.018),'Display':('362f36',.222,.256),'Felt':('5c5c5e',.72,.01),
+ 'Mint':('809692',.351,.036),'RedSeat':('ca3834',.376,.035),'LabelRed':('7a2430',.58,.01),
+ 'Page':('e7dfc6',.67,.017),'ShelfSign':('32595f',.432,.071)})
+for i,c in enumerate(['ab3730','456982','b08753','e1daca','222e35','729280','95392d','36454a','876343','9c836b','ffffff','52534c','3c483b']):
+ palette['Book'+str(i)]=(c,.562,.01)
+glow={
+ 'ShopGlow':('fff9ea',1.59,3.416),'BrightStrip':('fffbdc',7.1,11.8),'MenuIvory':('ffdd9e',.489,.884),
+ 'DeskLum':('ffefce',4.9,6.9),'ScriptGold':('e2b477',.211,.222),'Display':('9dbdcc',.148,.29),
+ 'GoldLetter':('ffd17b',.084,.58),'Ceiling':('ffefcd',.37,5.1),'Lantern':('ffdd9b',0,7.4),'Bulb':('ffedc2',.2,9.2),'ColdLamp':('d3eaff',.1,6.6),
+ 'BridgeLine':('ffb657',.0,9.8),'Ribbon':('ffc279',0,5.7),'BlueLamp':('6eb5ff',0,3.1),'LobbyGold':('ffbf68',.047,1.68),'RoomBlue':('aad8ff',.012,.15),
+ 'RoomGrey':('ffdd95',.003,.52),'RoomWarm':('ffb86a',.009,1.15),'RoomPale':('fff4d3',.016,.22),
+ 'GlowSign':('ffeab8',.16,2.6),'Headlight':('ffeacc',.108,5.64),'RedLEDCar':('ff1e13',.213,3.61),'CityWindow':('ffd995',.003,.39)}
+leaves=['223c20','345825','476627','5b7732','7d9039','637b33','2e4b23','405d2d','5f773b','758a42','8e953e','456242','a17c2f','c39c3c','994e2d','823833','799247','577131','b6a466','9c8f61','829259','789049','918d49','6c7541','1d3b2a','2d5236','425f32','546d34','364e21','505824','6e7b40']
+leaves+=['496234','527535','668c3a','385c34','558844','375633']
+palette.update({
+ 'SportsRed':('ad2321',.421,.006),'VinylRed':('b52822',.438,.014),'SeatViolet':('603e85',.435,.006),'SeatMount':('434444',.47,.44),
+ 'DaisBlue':('29384d',.702,.02),'GymBlack':('14181d',.57,.1),'BowlSteps':('c0c0ba',.586,.02),'TierEnd':('666477',.7,0),
+ 'Rafter':('dcc69e',.49,.232),'RafterDark':('a08c6f',.471,.163),'RafterLight':('e8d5b5',.464,.26),'CourtSeal':('89654b',.45,.12),
+ 'GymOak':('854838',.417,.082),'FasciaRed':('b34b31',.515,.042),'Baffle':('5e6062',.647,.001),'Scissor':('3a3b3c',.528,.42),
+ 'RockWhite':('f1eddd',.32,.035),'CourtWhite':('f1ece4',.499,0),'CourtBlue':('47749a',.55,.055),'Hoop':('ee4d1f',.364,.627),
+ 'Banner0':('762135',.628,.0),'Banner1':('37478f',.672,.0),'Banner2':('146695',.681,.0),'Banner3':('45346e',.551,.0),
+ 'Banner4':('a92f32',.542,.003),'Banner5':('eaafbd',.636,.0),'Banner6':('9fbdcf',.676,0),'Banner7':('658048',.619,0),'Banner8':('236354',.655,0),
+ 'RedLED':('b0060d',.613,.0),'ArenaWin':('637793',.53,0),'WhiteLED':('d2cec3',.72,.0),'ExitLight':('208157',.65,.0),
+ 'ShadowVent':('606162',.754,.08),'CeilingPanel':('f0f0f0',.476,0),
+ 'DeskWhite':('e1dfd6',.288,.053),'DeskIvory':('c8c0a8',.451,.026),'ChipPly':('b07b44',.544,.015),'BeigeWood':('d8b88c',.492,.0),
+ 'ClassTrim':('ead5a7',.494,.0),'ClassGroove':('a8845c',.596,.011),'BoardRail':('877c60',.375,.36),'ClassCurtain':('bfa785',.716,.013),
+ 'BoxPale':('c5bca9',.488,.025),'BinBlue':('122c4e',.667,.028),'WallFelt':('b9ac92',.839,.012),'FloorSkirt':('827668',.5,0),
+ 'IvoryGable':('e5e3d6',.644,0),'ZeBuff':('e5dec4',.582,0),'ZeLower':('a29583',.674,0),'ZeSlate':('535459',.685,.067),
+ 'Chick':('ffdf2a',.861,.0),'ChickWing':('f6c629',.823,.0),'ToyTeal':('87bb71',.72,.0),'CatFur':('eee9dd',.799,.0),'EarPink':('d59b9a',.87,0),'CatIris':('9faa7a',.427,0),'Whisker':('fcf9ed',.88,0),'BottleYellow':('f8cd2a',.76,0),'Beak':('ebb040',.694,0),'FernGreen':('246d58',.536,.018),'Auburn':('97412d',.641,.149),'BirdEye':('13130f',.215,.023),
+ 'Drape':('51414d',.787,0),'EventRed':('e32a34',.36,.01),'ClaretSeat':('771e22',.421,.01),'ChairCream':('e0d4bc',.545,.012),
+ 'DeskCharcoal':('191917',.74,0),'GymGlass':('c5dddf',.375,.009),'Placard':('eea5a5',.615,.014),'Shroud':('15181a',.835,0)
+})
+glow.update({'CeilingPanel':('fbfdff',5.93,5.93),'ArenaLED':('fff8ec',32,32),'ArenaWin':('edf5ff',3.15,3.15),'RedLED':('ff061c',1.14,1.14),'WhiteLED':('fff3de',2.44,2.44),'ExitLight':('7cffac',.735,.69)})
+for i,c in enumerate(leaves):palette['Leaf'+str(i)]=(c,.67,0)
+palette.update({'MossSeat':('77835a',.419,.051),'MossPale':('98a880',.451,.014),'QinMetal':('e7e6e0',.373,.376),'QinTube':('e6e4db',.401,.245),'QinWhite':('ebe8de',.351,.039),'SeatG':('999995',.401,.052),'ClayPot':('be724a',.64,.01),'DeskWall':('f3f0e8',.75,.012),'Headcase':('eef0ec',.847,.006),'Sock':('6e6d64',.672,.011),'WallSpur':('e4dacd',.61,.01),'ChromeKey':('dcdddf',.22,.712),'MintLinen':('839995',.84,.016),'RoseLinen':('c19488',.821,.012)})
+# Reserved suffixes keep all previously packed palette indices stable.
+palette.update({'ZzBlue':('ffffff',.79,.0),'ZzRed':('ffffff',.79,.0),'ZzSilk':('ffffff',.79,.0),
+ 'ZzWhite':('f4f6f6',.34,.116),'ZzLove':('cc1037',.25,.086),'ZzInk':('ad1531',.52,.0)})

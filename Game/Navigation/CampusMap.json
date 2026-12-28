@@ -1,0 +1,24 @@
+{
+ "local_bounds_m": [
+  -776.0,
+  -760.0,
+  1000.0,
+  1016.0
+ ],
+ "size": 2048,
+ "projection": "ENU north-up, easting right",
+ "scale_m_per_pixel": 0.8671875,
+ "legend": {
+  "library": "C28242",
+  "class": "BB8262",
+  "admin": "AE876B",
+  "dorm": "BD9E76",
+  "food": "D78357",
+  "cultural": "BA815D",
+  "gate": "AD785A",
+  "sport": "B39071",
+  "lake": "80B4B5",
+  "road": "FCF6E5",
+  "runningtrack": "D38A63"
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "file": "Qinyuan_Rooms.blend",
+ "blender": "5.3.1",
+ "engine": "CYCLES",
+ "units": "METRIC",
+ "scale": 1.0,
+ "objects": 202,
+ "materials": 82,
+ "meshes": 86,
+ "instance_count": 165,
+ "images": 33,
+ "missing": [],
+ "absolute": [],
+ "outside": [],
+ "lights": 14,
+ "colliders": 81,
+ "labels": 0,
+ "frames": 22,
+ "cameras": [
+  {
+   "frame": 1,
+   "title": "南侧 · 入门望向阳台",
+   "position": [
+    0.543,
+    1.404,
+    1.397
+   ],
+   "target": [
+    -0.244,
+    -1.494,
+    1.204
+   ],
+   "lens_mm": 17.32,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.37,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 2,
+   "title": "南侧 · 窗前望向书桌",
+   "position": [
+    -0.127,
+    -2.0409999,
+    1.443
+   ],
+   "target": [
+    0.078,
+    1.628,
+    1.427
+   ],
+   "lens_mm": 17.091,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.37,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 3,
+   "title": "南侧 · 衣柜与上下铺",
+   "position": [
+    0.767,
+    0.891,
+    1.5829999
+   ],
+   "target": [
+    -1.009,
+    -0.284,
+    1.143
+   ],
+   "lens_mm": 19.822,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.37,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 4,
+   "title": "北侧三人间 · 外挂梯",
+   "position": [
+    33.0229988,
+    1.204,
+    1.3380001
+   ],
+   "target": [
+    35.141,
+    -0.791,
+    1.33
+   ],
+   "lens_mm": 17.2,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 5,
+   "title": "北侧三人间 · 窗边书桌",
+   "position": [
+    34.9710007,
+    -0.335,
+    1.383
+   ],
+   "target": [
+    36.69,
+    0.794,
+    1.133
+   ],
+   "lens_mm": 21.39,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 6,
+   "title": "北侧四人间 · 朝向飘窗",
+   "position": [
+    69.9039993,
+    -1.311,
+    1.526
+   ],
+   "target": [
+    70.084,
+    1.004,
+    1.354
+   ],
+   "lens_mm": 15.482,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 7,
+   "title": "北侧四人间 · 朝向入口",
+   "position": [
+    70.1360016,
+    1.359,
+    1.295
+   ],
+   "target": [
+    69.908,
+    -0.943,
+    1.391
+   ],
+   "lens_mm": 15.268,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 8,
+   "title": "南侧阳台 · 俯视",
+   "position": [
+    0.0,
+    -0.674,
+    11.0
+   ],
+   "target": [
+    0.0,
+    -0.674,
+    0.0
+   ],
+   "lens_mm": 34.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    8.49,
+    15000.0
+   ],
+   "exposure": 1.036,
+   "projection": "ORTHO",
+   "width": 11.65
+  },
+  {
+   "frame": 9,
+   "title": "北侧三人间 · 俯视",
+   "position": [
+    35.0,
+    0.181,
+    11.0
+   ],
+   "target": [
+    35.0,
+    0.181,
+    0.0
+   ],
+   "lens_mm": 34.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    8.49,
+    15000.0
+   ],
+   "exposure": 1.036,
+   "projection": "ORTHO",
+   "width": 7.54
+  },
+  {
+   "frame": 10,
+   "title": "北侧四人间 · 俯视",
+   "position": [
+    70.0,
+    0.181,
+    11.0
+   ],
+   "target": [
+    70.0,
+    0.181,
+    0.0
+   ],
+   "lens_mm": 34.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    8.49,
+    15000.0
+   ],
+   "exposure": 1.036,
+   "projection": "ORTHO",
+   "width": 7.54
+  },
+  {
+   "frame": 11,
+   "title": "南侧 · 上下铺与衣柜",
+   "position": [
+    3.5710001,
+    0.0,
+    1.406
+   ],
+   "target": [
+    -1.624,
+    0.0,
+    1.406
+   ],
+   "lens_mm": 35.106,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.574,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 12,
+   "title": "南侧 · 上下铺与书桌",
+   "position": [
+    -3.5710001,
+    0.0,
+    1.406
+   ],
+   "target": [
+    1.624,
+    0.0,
+    1.406
+   ],
+   "lens_mm": 35.106,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.574,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 13,
+   "title": "北侧 · 床头挂梯",
+   "position": [
+    70.0,
+    -3.5309999,
+    1.3839999
+   ],
+   "target": [
+    70.0,
+    1.348,
+    1.384
+   ],
+   "lens_mm": 26.402,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.574,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 14,
+   "title": "北侧 · 外挂梯",
+   "position": [
+    35.0,
+    3.5539999,
+    1.3839999
+   ],
+   "target": [
+    35.0,
+    -1.433,
+    1.384
+   ],
+   "lens_mm": 26.402,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.574,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 15,
+   "title": "13、14 栋 · 三人间",
+   "position": [
+    105.3199997,
+    1.892,
+    1.473
+   ],
+   "target": [
+    104.987,
+    -1.514,
+    1.301
+   ],
+   "lens_mm": 16.703,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 16,
+   "title": "13、14 栋 · 双人组合床",
+   "position": [
+    108.7310028,
+    0.0,
+    1.404
+   ],
+   "target": [
+    103.511,
+    0.0,
+    1.404
+   ],
+   "lens_mm": 34.44,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.731,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 17,
+   "title": "13、14 栋 · 单人组合床",
+   "position": [
+    101.2689972,
+    0.0,
+    1.404
+   ],
+   "target": [
+    106.489,
+    0.0,
+    1.404
+   ],
+   "lens_mm": 34.44,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.731,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 18,
+   "title": "13、14 栋 · 平面",
+   "position": [
+    105.0,
+    -0.674,
+    11.0
+   ],
+   "target": [
+    105.0,
+    -0.674,
+    0.0
+   ],
+   "lens_mm": 34.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    8.49,
+    15000.0
+   ],
+   "exposure": 1.036,
+   "projection": "ORTHO",
+   "width": 11.65
+  },
+  {
+   "frame": 19,
+   "title": "10 栋 · 入户望向阳台",
+   "position": [
+    140.022995,
+    -3.0610001,
+    1.594
+   ],
+   "target": [
+    139.871,
+    2.272,
+    1.288
+   ],
+   "lens_mm": 16.117,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 20,
+   "title": "10 栋 · 柜梯与书桌",
+   "position": [
+    140.1340027,
+    2.8180001,
+    1.59
+   ],
+   "target": [
+    139.853,
+    -1.022,
+    1.274
+   ],
+   "lens_mm": 18.491,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    0.08,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 21,
+   "title": "10 栋 · 侧剖",
+   "position": [
+    143.9140015,
+    -0.291,
+    1.4680001
+   ],
+   "target": [
+    138.429,
+    -0.291,
+    1.468
+   ],
+   "lens_mm": 30.45,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    3.914,
+    15000.0
+   ],
+   "exposure": 0.246,
+   "projection": "PERSP"
+  },
+  {
+   "frame": 22,
+   "title": "10 栋 · 平面",
+   "position": [
+    140.0,
+    0.531,
+    13.0
+   ],
+   "target": [
+    140.0,
+    0.531,
+    0.0
+   ],
+   "lens_mm": 34.0,
+   "sensor_mm": 36.0,
+   "clip_m": [
+    10.417,
+    15000.0
+   ],
+   "exposure": 1.036,
+   "projection": "ORTHO",
+   "width": 15.345
+  }
+ ],
+ "fonts": [],
+ "tagged_objects": 0,
+ "issues": []
+}

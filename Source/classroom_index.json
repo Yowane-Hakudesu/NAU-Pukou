@@ -1,0 +1,17 @@
+[
+ {
+  "code": "CLS-Sample",
+  "label": "教室 · 无门牌样间",
+  "group": "class",
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0,
+  "angle": 0,
+  "width": 8.4,
+  "depth": 10.2,
+  "height": 3.52,
+  "levels": 1,
+  "evidence": "C",
+  "note": "按加拍第 12 张设计的通用教学场景。桌椅数量与整体平面为建议值，不对应具体房间。"
+ }
+]
