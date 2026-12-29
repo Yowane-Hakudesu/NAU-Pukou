@@ -7,3 +7,6 @@
 *.jpg binary
 *.png binary
 *.vmf text eol=lf
+
+GMod/integrity.json -text
+GMod/nau_pukou/lua/** -text

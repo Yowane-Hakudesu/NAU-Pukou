@@ -1,0 +1,79 @@
+{
+ "name": "wateredge",
+ "models": [
+  {
+   "name": "n2_wateredge_20",
+   "verts": 90,
+   "faces": 38,
+   "pieces": 0,
+   "hash": "f35d4ac47f1444a833fe700a8122023f24fbcf6389fc50f88f2db9f2110d5f97",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_wateredge_21",
+   "verts": 92,
+   "faces": 40,
+   "pieces": 0,
+   "hash": "a9be86ffca19a53b9ee8fb7965bbc2e41b7309b607923ad11c77c9c1d1e4d311",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_edgewood_1_0",
+   "verts": 9808,
+   "faces": 4818,
+   "pieces": 0,
+   "hash": "3feb2e3577e2fdc008c218f6a715599a702005e6b3f708d5372b9bf8f6868f1c",
+   "err": 0.0002,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "n2_wateredge_20",
+   "origin": [
+    -14542.8427734375,
+    -9262.73828125,
+    -79.37200164794922
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "外围 · 公园水面"
+  },
+  {
+   "model": "n2_wateredge_21",
+   "origin": [
+    -12289.814453125,
+    -12132.70703125,
+    -91.74600219726562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "外围 · 溪涧"
+  },
+  {
+   "model": "n2_edgewood_1_0",
+   "origin": [
+    -12570.271484375,
+    -12001.89453125,
+    74.13099670410156
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "西侧 · 芦苇及林地"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": []
+}

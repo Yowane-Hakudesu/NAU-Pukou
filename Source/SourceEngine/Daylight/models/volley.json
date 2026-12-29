@@ -1,0 +1,779 @@
+{
+ "name": "volley",
+ "models": [
+  {
+   "name": "sup_qvolley_000",
+   "verts": 31206,
+   "faces": 11318,
+   "pieces": 0,
+   "hash": "c5e1fa85125aa2d2a18ed2d6fcec4a73c7f0e57fe6229d8ddb03f037c7fb6afb",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_qvolley_001",
+   "verts": 30789,
+   "faces": 11334,
+   "pieces": 0,
+   "hash": "3f407040127f51ffca301e4ab119388de7184346117d68f18406a9010fba10b6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_qvolley_002",
+   "verts": 320,
+   "faces": 144,
+   "pieces": 0,
+   "hash": "e3af6a305de0cd562cd761ffc5701464123c674594a6f7f9cf71baa7ec646917",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 20,
+   "hash": "aeca3ab3d9356030b6227f1ba13b7bd11a72395a5e4213461a15b780c2d0580b",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "155b9e598d19195dfe8bb4464b5576ac0df664f537ca3d251dd1837188c56344",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "6c276c769b63ec1f4512b7bf2674bf97a613d26ff6fbd9de3a633c581a132de5",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 50,
+   "hash": "0058d9dd3db03fd3fed23ffedaeb9a551120047945901996d663f1ed4a4113b9",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "5c38974e493146b1455c62cb49fce992fe4e3a86eeb16dc913e98d1c54011801",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "c8de450e965b9f2db5cddf156f8cfb861cca7f41727e41f467662950b2c950e5",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 42,
+   "hash": "64b882df3d92a03e87a8b009a1da555793f7b98b94b0b9ea14d91020a7b57c8f",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 9,
+   "hash": "424c0138b9be103b4e4e17205901d6cac697c4f4350f2d1316ba33c7ff93d3d7",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_base_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "f6db0e03c9a06efa73c16c262b624ad455037177bd9384f0cd39f661a66c2adb",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_glass_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "24105a1aa1dfe4e35095bc4af962d95be51a6dc0596f2c24d06eb7ce6fbb58fb",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_glass_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "291e06bc1d1750f3b760f88d07c083220df0f23b0de05ec00ebcbe2c4d3d99a4",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_glass_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 22,
+   "hash": "4b13c34f014c967714cdc29413e8a1800e327f1c0d10850a82eca2c5368987b9",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_glass_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "fe9a1d7a6e084aa18d2463674a00c49a9853738b42784cb1babf85176129e506",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_glass_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 13,
+   "hash": "909764728bb3982e8fbba89b66b8f99c73cdbd9d90aa692d9577f11cfcb9b76d",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_glass_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "f7033a937ccf7fcbccbe56ed8d67d2ac7e35cf038aa51fe234df5b544fee54e3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 49,
+   "hash": "da6da17ceabe3da764fb497a2808f17ab8b375bee6f28dba21f4e2a6357d70d1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "320cdc793a93a3a87f363f185f5af7cbed17e257408fc0acca46dff2080aeda6",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "b1caf9bd1ec9fb66f7c6fe45bd75397d6acd4dffc04e72f0012dcd39a576dc82",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "94de84b1f25dde89b51ce9acb2f8f87c3a2f69697ad45056179fc6b7b313471b",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "5bcb9373d06b2088f595494ddab1d87052ceb3ad26ca6f7e1410425d8833c192",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "6bcac3a78e268e7c4ec089e420f3569eff7c78415479a3eb639b07c2a9bb52be",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "eec29a486cf12ee45094cb9ea1ad1640a4f9e793405c6ac1c8448ea283128ac2",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "389ad1ac5d56f7dbe67ea012ee422632be6ecebd64f75e270c7404fc311d4e9f",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "9fdffa629b81a658942bd35cb730e7c8427b89ebaf86fe5ff558b6d5a6e5100b",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "16bf1c83ae7ef0db0a8c1ba19626a2d4e69c11550c192fc698470f233c731102",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "771fb3b251b158520df8d456b0772df177bb8227e463a34b5f115217884ca5e9",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_metal_0012",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 40,
+   "hash": "3043ac2ff35db6f7ae7a0cfcfd374d9417d49bb7a70ed334f04efa1935f38420",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "93a0c46d1dfa200622545bae3efd8cfaa0c68e4dfb034e59d152bcb2b666f931",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 27,
+   "hash": "64f3d95259055c607681b1e4e4d08502ddab2f25760ce0df2e535e74d27cb34d",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_volley_sup_qvolley_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "72a70e8e0501601b6f1091ee1f92d240524acf7b740cb0912b5c43b97713c661",
+   "err": 0.0001,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "sup_qvolley_000",
+   "origin": [
+    6332.398,
+    12268.848,
+    473.803
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_qvolley"
+  },
+  {
+   "model": "sup_qvolley_001",
+   "origin": [
+    6332.398,
+    12268.848,
+    473.803
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_qvolley"
+  },
+  {
+   "model": "sup_qvolley_002",
+   "origin": [
+    6330.435,
+    12269.763,
+    409.291
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_qvolley"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0001",
+   "origin": [
+    6225.652,
+    11815.986,
+    471.802
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0002",
+   "origin": [
+    6658.342,
+    11638.488,
+    401.576
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0003",
+   "origin": [
+    6326.43,
+    12268.848,
+    404.147
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0004",
+   "origin": [
+    6332.398,
+    12268.848,
+    471.802
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0005",
+   "origin": [
+    6075.088,
+    12421.537,
+    401.576
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0006",
+   "origin": [
+    5750.363,
+    12540.255,
+    211.05
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0007",
+   "origin": [
+    6897.928,
+    12183.931,
+    471.802
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0008",
+   "origin": [
+    6915.062,
+    12083.242,
+    401.576
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_base_0009",
+   "origin": [
+    6921.459,
+    11994.164,
+    207.816
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_base"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_glass_0001",
+   "origin": [
+    6431.49,
+    11699.399,
+    426.093
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_glass"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_glass_0002",
+   "origin": [
+    6456.731,
+    11675.553,
+    426.093
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_glass"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_glass_0003",
+   "origin": [
+    6179.398,
+    12388.625,
+    407.956
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_glass"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_glass_0004",
+   "origin": [
+    5949.233,
+    12437.311,
+    426.093
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_glass"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_glass_0005",
+   "origin": [
+    6895.106,
+    12216.357,
+    407.956
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_glass"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_glass_0006",
+   "origin": [
+    6971.397,
+    12309.835,
+    425.958
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_glass"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0001",
+   "origin": [
+    6178.746,
+    11814.5,
+    432.924
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0002",
+   "origin": [
+    6163.209,
+    12395.344,
+    419.19
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0003",
+   "origin": [
+    6332.705,
+    12274.272,
+    580.457
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0004",
+   "origin": [
+    6332.398,
+    12268.848,
+    611.635
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0005",
+   "origin": [
+    6095.406,
+    12379.359,
+    611.635
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0006",
+   "origin": [
+    6332.398,
+    12274.502,
+    433.402
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0007",
+   "origin": [
+    6234.062,
+    12129.5,
+    290.518
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0008",
+   "origin": [
+    6079.698,
+    12508.449,
+    280.421
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0009",
+   "origin": [
+    6077.381,
+    12546.84,
+    278.41
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0010",
+   "origin": [
+    6845.416,
+    11812.337,
+    236.508
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0011",
+   "origin": [
+    6828.33,
+    12104.204,
+    443.379
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_metal_0012",
+   "origin": [
+    6896.213,
+    12198.795,
+    422.618
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_metal"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_wood_0001",
+   "origin": [
+    6390.635,
+    11701.978,
+    285.641
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_wood"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_wood_0002",
+   "origin": [
+    6192.728,
+    12338.08,
+    285.641
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_wood"
+  },
+  {
+   "model": "h2_volley_sup_qvolley_wood_0003",
+   "origin": [
+    6892.662,
+    12383.734,
+    285.641
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_qvolley_wood"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": [
+  [
+   "沁园体育馆·排球场",
+   [
+    6794.737027499988,
+    12309.990945160831,
+    227.84773413897278
+   ],
+   155.0
+  ]
+ ]
+}

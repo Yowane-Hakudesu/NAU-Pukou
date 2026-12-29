@@ -35,8 +35,8 @@ def main():
     check(len(sites) == 147 and sum(r["evidence"] == "P" for r in sites) == 8, "Site inventory")
     check(len({(r["blend"], r["frame"]) for r in cameras}) == len(cameras) == 178, "Cameras")
     check(len({p["id"] for p in places}) == len(places) == 45, "Destinations")
-    check(len(list((ROOT / "GMod/nau_pukou/lua").rglob("*.lua"))) == 8, "Lua modules")
-    for item in ("Source/SourceEngine/gm_nau_pukou.vmf", "Explorer/src/project.godot",
+    check(len(list((ROOT / "GMod/nau_pukou/lua").rglob("*.lua"))) == 2, "Lua modules")
+    for item in ("Source/SourceEngine/Daylight/gm_nau_pukou.vmf", "Explorer/src/project.godot",
                  "Explorer/src/main.tscn", "LICENSE", "NOTICE.md"):
         check((ROOT / item).is_file(), item)
     manifest = read("SHA256SUMS.txt").splitlines()

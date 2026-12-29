@@ -1,0 +1,654 @@
+{
+ "name": "props",
+ "models": [
+  {
+   "name": "n2_props_0001",
+   "verts": 20471,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "fa01bbb8a0e90275e56e74ea3dae59320e431218fc223956b954d58b0780c283",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0002",
+   "verts": 19172,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "978c62eb0f59cf6f9eb3cbb48f69ab178fa19f770d0022df3ba3574a9e0d54a8",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0003",
+   "verts": 19170,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "4a0ded6bcd1aac8c7f00853da9149780242161c5a10f262823861d16d42bbad4",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0004",
+   "verts": 19168,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "d1c9835ec0403c3afa8859d543eb51efcd20997a4c81943435a21a8adc476e7e",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0005",
+   "verts": 19223,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "31b71f95fbdc22920168c8df0dcd7a256756477af77c3407004d1c0a333e3abf",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0006",
+   "verts": 19172,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "3ab19ec47017c58594bc5073bc7ba0d3a77792c65ca7caf52a645feac1957009",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0007",
+   "verts": 19179,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "2d9472fd61a55c0dac80bfe207ee68733354e6040c9fee1f15ea111ae55daede",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0008",
+   "verts": 19201,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "ce71c533849055afb44fb92d850a996705c80871874f48b5692afd20b842319b",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0009",
+   "verts": 19183,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "9623cf0ab983ff3875d389129dac3d2d1c9d61925f77d69ff72b47707c9eac8c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0010",
+   "verts": 19172,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "0c39ee8023f8fbe602315640881b83b25b483cf6bd42317acc63d7e262b1fc5d",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0011",
+   "verts": 19172,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "60e24df04ff501fcd641ddf4fc2ab7426059fec2c502816c10ed6c6ca7a6ec78",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0012",
+   "verts": 19172,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "95051119c591eee2bbe3fe0c8ae0908f261fb7b3a505ce7f3e234dc2c76ccb79",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0013",
+   "verts": 18829,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "02e425774195d3631b8dc8d760c8518628e0259841d652361cbdcbb86097b739",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0014",
+   "verts": 20382,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "539a0c33f6898710b13cb56405901dbb4d9ebc093107636ed1c20396e633741f",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0015",
+   "verts": 15595,
+   "faces": 7312,
+   "pieces": 0,
+   "hash": "4a410d29a3e4e66cad56209993dca04caa6fa831b1bcc0147512af18423b07df",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0016",
+   "verts": 838,
+   "faces": 408,
+   "pieces": 0,
+   "hash": "f733ad71d119ebf97d1db6a6759dc0b8412a28986b67ae5fb5e80fba5cc2853a",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0017",
+   "verts": 3521,
+   "faces": 1724,
+   "pieces": 0,
+   "hash": "7798b4626b2fb54359149796cfec429118c43588612b0b5ec4958a69f547cdbd",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0018",
+   "verts": 556,
+   "faces": 302,
+   "pieces": 0,
+   "hash": "9710f66ad532a20d665fe5a86a3f61dd295e2ad7244c0d23c1f2034fea02073f",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0019",
+   "verts": 2720,
+   "faces": 1478,
+   "pieces": 0,
+   "hash": "d00a476358fc77012f3d8f884a725294f14c22142b167fe276694f762a427a83",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0020",
+   "verts": 6330,
+   "faces": 3312,
+   "pieces": 0,
+   "hash": "1e80fb3953cec35ca6c4edf0a63bddc0f4821102d4862bb474d000ba2e65c9e4",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0021",
+   "verts": 2138,
+   "faces": 1184,
+   "pieces": 0,
+   "hash": "051e3f088f580a7829b66de02299ef4b16694841f0805797632674bec9e84951",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0022",
+   "verts": 6432,
+   "faces": 3536,
+   "pieces": 0,
+   "hash": "5554a94687d2ce61a75d3da84af823a4fe6d610194f70aecc029f3b8780ef6aa",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0023",
+   "verts": 4824,
+   "faces": 2424,
+   "pieces": 0,
+   "hash": "f7114641c64a016402f5a6c2b0054cffea11b8aaf86f29fa2fe879a30917c1d7",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0024",
+   "verts": 1084,
+   "faces": 596,
+   "pieces": 0,
+   "hash": "bb6d06fa63c9ac0e79eb1b9ad09b473803112099abcfb3fa7541f5a201ce9f10",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0025",
+   "verts": 2618,
+   "faces": 1456,
+   "pieces": 0,
+   "hash": "890b2cd1d3147bf7464b995cfaefbfd3afcb517bcef7e8a9aa3748e433f3e185",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0026",
+   "verts": 10819,
+   "faces": 5156,
+   "pieces": 0,
+   "hash": "398fa27e5b86e510491fe9b88406979e7123ab6badf223ed42ab3a07e6fe24e4",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0027",
+   "verts": 5424,
+   "faces": 2652,
+   "pieces": 0,
+   "hash": "865c7b3b4ee75d80794da2ad375aa67d7fa132ef57e1461cb7bd971bc9ccd6b9",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_props_0028",
+   "verts": 6512,
+   "faces": 3200,
+   "pieces": 0,
+   "hash": "b2cfe1879c61d2c75c32f459cd60e8ab56b044873196f4f212717a8d4e9f3ddd",
+   "err": 0.0006,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "n2_props_0001",
+   "origin": [
+    -5560.171875,
+    -5053.51904296875,
+    665.155029296875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4915,
+   "solid": 0,
+   "src": "foodtable"
+  },
+  {
+   "model": "n2_props_0002",
+   "origin": [
+    876.2459716796875,
+    11309.8310546875,
+    236.22000122070312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0003",
+   "origin": [
+    1007.655029296875,
+    11188.884765625,
+    267.0790100097656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0004",
+   "origin": [
+    1175.7120361328125,
+    11016.1923828125,
+    282.5090026855469
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0005",
+   "origin": [
+    1342.3280029296875,
+    10652.0068359375,
+    267.0790100097656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0006",
+   "origin": [
+    1474.5860595703125,
+    10614.1416015625,
+    290.2239990234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0007",
+   "origin": [
+    1714.56103515625,
+    10223.5302734375,
+    267.0790100097656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0008",
+   "origin": [
+    2001.77099609375,
+    9755.24609375,
+    243.93499755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0009",
+   "origin": [
+    2151.0830078125,
+    9589.7763671875,
+    267.0790100097656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0010",
+   "origin": [
+    2295.72705078125,
+    9404.94140625,
+    267.0790100097656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0011",
+   "origin": [
+    2432.052978515625,
+    9219.3388671875,
+    267.0790100097656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0012",
+   "origin": [
+    2581.910888671875,
+    9053.1015625,
+    290.2239990234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0013",
+   "origin": [
+    3986.02197265625,
+    1711.9300537109375,
+    65.58599853515625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "rail"
+  },
+  {
+   "model": "n2_props_0014",
+   "origin": [
+    4117.923828125,
+    1701.4959716796875,
+    65.01899719238281
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "rail bollard life"
+  },
+  {
+   "model": "n2_props_0015",
+   "origin": [
+    -5324.15380859375,
+    -4888.72412109375,
+    665.155029296875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4915,
+   "solid": 0,
+   "src": "foodtable"
+  },
+  {
+   "model": "n2_props_0016",
+   "origin": [
+    1302.1259765625,
+    10978.158203125,
+    336.5119934082031
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0017",
+   "origin": [
+    2026.7860107421875,
+    9703.94921875,
+    198.43899536132812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 7000,
+   "solid": 0,
+   "src": "skySeat"
+  },
+  {
+   "model": "n2_props_0018",
+   "origin": [
+    -3269.990966796875,
+    -10903.236328125,
+    728.7109985351562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops"
+  },
+  {
+   "model": "n2_props_0019",
+   "origin": [
+    -4268.05810546875,
+    -10051.302734375,
+    737.7979736328125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops"
+  },
+  {
+   "model": "n2_props_0020",
+   "origin": [
+    -8958.3310546875,
+    -2551.39697265625,
+    708.7949829101562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops tennis hoops_blue"
+  },
+  {
+   "model": "n2_props_0021",
+   "origin": [
+    -7978.82177734375,
+    -2187.346923828125,
+    708.7949829101562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops hoops_blue"
+  },
+  {
+   "model": "n2_props_0022",
+   "origin": [
+    -1999.9739990234375,
+    11468.576171875,
+    152.51699829101562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops"
+  },
+  {
+   "model": "n2_props_0023",
+   "origin": [
+    -460.4289855957031,
+    7447.857421875,
+    98.18499755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "tennis"
+  },
+  {
+   "model": "n2_props_0024",
+   "origin": [
+    10273.3115234375,
+    9515.880859375,
+    262.3420104980469
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops_blue"
+  },
+  {
+   "model": "n2_props_0025",
+   "origin": [
+    -9772.302734375,
+    -1621.614990234375,
+    714.4019775390625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "hoops_blue"
+  },
+  {
+   "model": "n2_props_0026",
+   "origin": [
+    2671.263916015625,
+    1749.35498046875,
+    64.6969985961914
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "rail bollard life"
+  },
+  {
+   "model": "n2_props_0027",
+   "origin": [
+    5048.6181640625,
+    2174.303955078125,
+    57.80400085449219
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "rail bollard life bollard"
+  },
+  {
+   "model": "n2_props_0028",
+   "origin": [
+    7479.73095703125,
+    -847.5170288085938,
+    63.18600082397461
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8269,
+   "solid": 0,
+   "src": "bollard"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": []
+}

@@ -1,0 +1,999 @@
+{
+ "name": "sky",
+ "models": [
+  {
+   "name": "n2_skydem_00",
+   "verts": 10491,
+   "faces": 4713,
+   "pieces": 0,
+   "hash": "2303c12cb3c12add2f9184c2b88918a614062b20deb45121ad802e0a09d4062f",
+   "err": 0.0018,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_01",
+   "verts": 8263,
+   "faces": 4360,
+   "pieces": 0,
+   "hash": "1ea169891828eed02b8ee8e2d61d8e3c45e554d9bdad01bd0c07e4cfc17cb22c",
+   "err": 0.0013,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_02",
+   "verts": 7669,
+   "faces": 4877,
+   "pieces": 0,
+   "hash": "86a13340d4510855a4227e89d517238f0055425315d682a56cdeaa5b6c568aed",
+   "err": 0.0013,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_03",
+   "verts": 6413,
+   "faces": 4504,
+   "pieces": 0,
+   "hash": "b3370abe5cdb5dca1b56f813aa54cb27918810dd925d9e0979042ae0d5f0146d",
+   "err": 0.0021,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_04",
+   "verts": 7849,
+   "faces": 4913,
+   "pieces": 0,
+   "hash": "769c3ab07fcec047c3ae4ef054e42f64a6e93b560ab2d20cd847927be484a2f9",
+   "err": 0.0017,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_05",
+   "verts": 8269,
+   "faces": 4399,
+   "pieces": 0,
+   "hash": "1751da97f4892fae52dd108c6c6d77f88f8d47dbcf230cb8b11c0b886a069f58",
+   "err": 0.0012,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_06",
+   "verts": 10811,
+   "faces": 4757,
+   "pieces": 0,
+   "hash": "8a119f6003395b149b55461d46ec1a13c03b0fd6d142f1c8277637b276a9a67e",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_skydem_07",
+   "verts": 9127,
+   "faces": 4259,
+   "pieces": 0,
+   "hash": "dab73f56d34199e652f76e81d4997dc45a79fb4f0d29af86745ec89fb7f5b37e",
+   "err": 0.0021,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0045",
+   "verts": 787,
+   "faces": 385,
+   "pieces": 0,
+   "hash": "b4cd8a08f76a0c6cfdf3af366b980648cf5b8995377fea76bf2acfe2aeb82937",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0046",
+   "verts": 6706,
+   "faces": 3332,
+   "pieces": 0,
+   "hash": "7b480426d9c651dd9d13ec12eba7cfbae0161fe4c96005e467e0857388367f76",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0047",
+   "verts": 1265,
+   "faces": 621,
+   "pieces": 0,
+   "hash": "cb58589b16b564cb8e984d1d3b8d41c54cf98912b091ac650fc3de63324e2803",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0048",
+   "verts": 2436,
+   "faces": 1208,
+   "pieces": 0,
+   "hash": "907f1f6224ded180255b67b4fdfd6dd7e7b467defbd886fa5045fe742cf1a9c2",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0049",
+   "verts": 6227,
+   "faces": 3093,
+   "pieces": 0,
+   "hash": "2201c80f9b9618405a353e8b4d732243233525509cf1c3fe40306c3695ca06a2",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0050",
+   "verts": 6889,
+   "faces": 3435,
+   "pieces": 0,
+   "hash": "3a6ef1b683e53e6e2c66e39f9e54a2334d66c4a6f6aadbb99cbdb0b4644113fa",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0051",
+   "verts": 84,
+   "faces": 38,
+   "pieces": 0,
+   "hash": "ba60b6c69e71a9fc3be9db4772d45ff1cc8f78c5f8735744308519949f99b838",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0052",
+   "verts": 930,
+   "faces": 458,
+   "pieces": 0,
+   "hash": "b7462d8b48d27636ad29cb2de7cc6c94d3ab5eaf282acfa78028b965b4742939",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0053",
+   "verts": 8590,
+   "faces": 4284,
+   "pieces": 0,
+   "hash": "0fe216b7d1caa8d76fb691f4e3d6f972e30df630d8b90ce406b7096eeed0b400",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0054",
+   "verts": 3634,
+   "faces": 1812,
+   "pieces": 0,
+   "hash": "49fff9a3670d43d2164c647cb4d826575486ebe551f41ca145633d788bfd5931",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0055",
+   "verts": 2464,
+   "faces": 1220,
+   "pieces": 0,
+   "hash": "5b09a322cd826026c18474b63c7aa5a6df64c65aa6a07666e57535d1de435e38",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0056",
+   "verts": 1850,
+   "faces": 916,
+   "pieces": 0,
+   "hash": "ea17dc867bdf4e24bf5b5dc9b3bd9aa650c6d0cf93b876048f0f4730de816a97",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0057",
+   "verts": 1214,
+   "faces": 482,
+   "pieces": 0,
+   "hash": "67ef2a29551411e3a0e3b30bdde3e7a78ab0d79c228bcdcb596a9fb47c9ed254",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0058",
+   "verts": 8598,
+   "faces": 3432,
+   "pieces": 0,
+   "hash": "9c5b2d54424cf7f4bf210c8772f2d0f02a911f628b9ef2581a7b9de2ff5563df",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0059",
+   "verts": 5537,
+   "faces": 2211,
+   "pieces": 0,
+   "hash": "097abc8fa838fae5fb2683a595f13ebc2ec0fb388a93841cc0b47df5843d8067",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0060",
+   "verts": 684,
+   "faces": 272,
+   "pieces": 0,
+   "hash": "0f2ce099f7084832f4271ee0c7ba13b495dd8304272ec701bc07ab7847107a72",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0061",
+   "verts": 30251,
+   "faces": 12091,
+   "pieces": 0,
+   "hash": "0e11a4eba21c5f58779af0c3eb031cf1e0e838adf989fc1480c176893a9f47b3",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0062",
+   "verts": 21411,
+   "faces": 8561,
+   "pieces": 0,
+   "hash": "7eec6b9c687303621e53270f9998f57808ed7b042a3cb36b1c51c4e10e9a3626",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0063",
+   "verts": 21456,
+   "faces": 8578,
+   "pieces": 0,
+   "hash": "27fa53439ea7afd3343a0a9a1a43dc12322277b97a78503ad318fd1e642b61a1",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0064",
+   "verts": 21519,
+   "faces": 8601,
+   "pieces": 0,
+   "hash": "355355c262b2fbf3e2cca8b1371f44b3b76806a197182e0db30a800a9ab22c8b",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0065",
+   "verts": 25277,
+   "faces": 10103,
+   "pieces": 0,
+   "hash": "ae6be3392bb665796dc26ba111ae8ff80e160a74c63aa2109460bc9d4164a410",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0066",
+   "verts": 25248,
+   "faces": 10094,
+   "pieces": 0,
+   "hash": "b1ebf4ef781ce15926b4588da70c12e3ead07cf53f45244782c124765c54d707",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0067",
+   "verts": 4891,
+   "faces": 1951,
+   "pieces": 0,
+   "hash": "7678cdcd353dcaa473664588e3aed7cea45efcd3a26006a2e738863da373cc5e",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0068",
+   "verts": 18657,
+   "faces": 7455,
+   "pieces": 0,
+   "hash": "93d8800d14a239a06342c466d784cad6c2cfc85a4fae4bd77e058269a1366eb0",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0069",
+   "verts": 18658,
+   "faces": 7454,
+   "pieces": 0,
+   "hash": "24ee987d51e303d3fe98033d049e8e9153741e710d9b9e2c00d1b8d12036bdaf",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0070",
+   "verts": 25411,
+   "faces": 10159,
+   "pieces": 0,
+   "hash": "99f4f422b1d75bbd0ef0334963001b59ee6ee2b184cce9b1a9808df5b91195eb",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0071",
+   "verts": 25444,
+   "faces": 10166,
+   "pieces": 0,
+   "hash": "1bdd71d35d59113a0ed40260508dfe8468de019535ab02cc57542ed266947821",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0072",
+   "verts": 25404,
+   "faces": 10158,
+   "pieces": 0,
+   "hash": "2bcc6669b122d82a18b0a75e6304d0089cdf03660dbd5bd654755cf8aadc16e1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0073",
+   "verts": 25448,
+   "faces": 10166,
+   "pieces": 0,
+   "hash": "a11dbb01be2176a512c91d02c0bd682e11a6d4354e50536b75d5784173137bcf",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0074",
+   "verts": 25769,
+   "faces": 10299,
+   "pieces": 0,
+   "hash": "7414e8ec5f7f22184d140e873f2aad905d523126fb3a18809018577987c826c9",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0075",
+   "verts": 6153,
+   "faces": 2459,
+   "pieces": 0,
+   "hash": "8bc487496d984ddd672462918ed92902da4181df618c8c0a91d125c039ba0303",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0076",
+   "verts": 6057,
+   "faces": 2413,
+   "pieces": 0,
+   "hash": "a24d563dcfdebd0e76ff0c16ce47a7c48161c2b8d99bd6d508e1b2dbff7c60b6",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0077",
+   "verts": 24482,
+   "faces": 9782,
+   "pieces": 0,
+   "hash": "e92391150b0eb9da971046429feca51b82e1d4fbc8d92db9b11301070d88cf56",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0078",
+   "verts": 13087,
+   "faces": 5229,
+   "pieces": 0,
+   "hash": "774e8dc0aaf10bff883674efd9a40d19a4044d5e8c15279ab5ef25ac1ef8789b",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_sky_0079",
+   "verts": 327,
+   "faces": 129,
+   "pieces": 0,
+   "hash": "ec44c7e9d5aea7ef0d79bb69bd9e19dcd38f2ccb6582c2e08b7c76a4f264e3ad",
+   "err": 0.0002,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "n2_skydem_00",
+   "origin": [
+    -3890.903,
+    -2070.996,
+    -7976.755
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_01",
+   "origin": [
+    -2080.482,
+    -4430.621,
+    -8030.46
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_02",
+   "origin": [
+    2090.017,
+    -3919.159,
+    -8195.477
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_03",
+   "origin": [
+    4449.881,
+    -2111.137,
+    -8207.635
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_04",
+   "origin": [
+    3924.257,
+    2094.376,
+    -8208.108
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_05",
+   "origin": [
+    2098.314,
+    4421.615,
+    -8165.992
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_06",
+   "origin": [
+    -2085.625,
+    3881.821,
+    -8029.492
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_skydem_07",
+   "origin": [
+    -4401.879,
+    2071.863,
+    -8046.833
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "老山及浦口 · 远地形"
+  },
+  {
+   "model": "n2_sky_0045",
+   "origin": [
+    1365.551,
+    -2472.167,
+    -8148.003
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0046",
+   "origin": [
+    2011.737,
+    -1299.781,
+    -8155.474
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0047",
+   "origin": [
+    2988.672,
+    -621.064,
+    -8157.282
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0048",
+   "origin": [
+    21.088,
+    -1017.513,
+    -8142.837
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0049",
+   "origin": [
+    1366.704,
+    -84.328,
+    -8157.397
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0050",
+   "origin": [
+    2191.465,
+    706.545,
+    -8155.769
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0051",
+   "origin": [
+    -2198.225,
+    -66.734,
+    -8113.296
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0052",
+   "origin": [
+    -763.928,
+    341.401,
+    -8153.641
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0053",
+   "origin": [
+    380.928,
+    1436.242,
+    -8163.062
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0054",
+   "origin": [
+    1291.909,
+    2042.885,
+    -8149.538
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0055",
+   "origin": [
+    -34.3,
+    2619.975,
+    -8140.078
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0056",
+   "origin": [
+    658.836,
+    3056.797,
+    -8163.462
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "浦口 · 城市轮廓"
+  },
+  {
+   "model": "n2_sky_0057",
+   "origin": [
+    -264.354,
+    -1793.587,
+    -8170.654
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0058",
+   "origin": [
+    492.99,
+    -1451.504,
+    -8183.671
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0059",
+   "origin": [
+    1387.779,
+    -942.941,
+    -8186.601
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0060",
+   "origin": [
+    1991.177,
+    -203.19,
+    -8199.767
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0061",
+   "origin": [
+    -941.646,
+    -1222.066,
+    -8075.883
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0062",
+   "origin": [
+    -89.465,
+    -964.075,
+    -8173.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0063",
+   "origin": [
+    -124.133,
+    -947.769,
+    -8172.941
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0064",
+   "origin": [
+    -95.087,
+    -953.468,
+    -8172.709
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0065",
+   "origin": [
+    1112.946,
+    -44.46,
+    -8185.876
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0066",
+   "origin": [
+    1106.278,
+    -37.776,
+    -8187.562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0067",
+   "origin": [
+    1625.826,
+    550.829,
+    -8197.785
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0068",
+   "origin": [
+    -1507.868,
+    -333.635,
+    -8016.309
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0069",
+   "origin": [
+    -1490.121,
+    -312.296,
+    -8013.826
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0070",
+   "origin": [
+    -1008.513,
+    277.585,
+    -8087.232
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0071",
+   "origin": [
+    -992.856,
+    279.564,
+    -8083.749
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0072",
+   "origin": [
+    -1023.315,
+    258.405,
+    -8083.16
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0073",
+   "origin": [
+    -999.109,
+    255.727,
+    -8081.043
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0074",
+   "origin": [
+    160.836,
+    1145.921,
+    -8178.168
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0075",
+   "origin": [
+    1041.182,
+    1489.937,
+    -8182.224
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0076",
+   "origin": [
+    -1838.456,
+    489.212,
+    -7973.653
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0077",
+   "origin": [
+    -1280.084,
+    1088.78,
+    -8042.763
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0078",
+   "origin": [
+    -385.525,
+    1665.601,
+    -8122.571
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  },
+  {
+   "model": "n2_sky_0079",
+   "origin": [
+    411.285,
+    2061.482,
+    -8171.758
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "林冠 · 半远景"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": []
+}

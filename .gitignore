@@ -28,3 +28,16 @@ __pycache__/
 *.pem
 Thumbs.db
 .DS_Store
+
+/.work/*
+!/.work/studio/
+/.work/studio/node_modules/
+/Source/SourceEngine/Daylight/smd/
+/Source/SourceEngine/Daylight/trials/
+/Source/SourceEngine/Daylight/engine/
+/Source/SourceEngine/Daylight/cache/
+/Source/SourceEngine/Daylight/upload/
+/Source/SourceEngine/Daylight/logs/
+/Source/SourceEngine/Daylight/pilot/
+/Source/SourceEngine/Daylight/nau_pukou/
+/Source/SourceEngine/Daylight/original_textures/

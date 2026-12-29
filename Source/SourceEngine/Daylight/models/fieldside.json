@@ -1,0 +1,2309 @@
+{
+ "name": "fieldside",
+ "models": [
+  {
+   "name": "sup_court155_000",
+   "verts": 9623,
+   "faces": 4324,
+   "pieces": 0,
+   "hash": "f3be6f705bd47f747243f411baec997ad34bca7f0cac53ae3e1841808b9cc80e",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 27,
+   "hash": "03b1c7808712a13a2cde712370aaeeda9b13d49ba137534ad23b517b744955bc",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "19122dfb34ab727be68ff4f5b39ba7b620051913588deaab8bb29c02cf1ae397",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "2bdc2231dfebb672ef1e4b3149a530a149f426c8c7aa5b86a7cbbd339b8e5032",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "33c4c20f0dbe4def89b7468a53af18ebedf7e70de35d082732ff489c3134a6db",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 20,
+   "hash": "a35101ed6d70ee22d69f22b2e94d20314c94716313a8e1577f09034f907077c4",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "4f1f3283bdbcaf2532bb53b0fae835a22c9c19a8d19d3f94c13a03b433163421",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "a789bba68e707f32c05cab65a661d9d35961409c0ff5272522f17e8ede293260",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court155_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "ed6fa72098b599b19b39a54befb9ff6a01d6b82bbf759e071bdcc79b6dd7725a",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "sup_court156_000",
+   "verts": 11010,
+   "faces": 4872,
+   "pieces": 0,
+   "hash": "77a55148ea51ea513d37db4e09bc53e65c6110108102b22161fc4142694217c6",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court156_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 26,
+   "hash": "a1ac2d611c1e9da8d949289b4b92b0d9c25eadb69fe502798c03cc85e2560d45",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court156_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 9,
+   "hash": "4ba5cdd8b5baf57f025421398f3087981d19ab6183ddd275474cb925de6a6975",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court156_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 24,
+   "hash": "7779627037df6deb01b391a8ca2b7e264befd45c701e7b7f1ff50fe2e5d2d34e",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court156_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "89b5036888e53624daf54a4188f2aacfdfef67e58a7e9cfca78a32940c1fe7b4",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court156_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 16,
+   "hash": "a093fd76fc33cd77c24ba4768d3be0bffbda783f4cf1091315828d6dc5e052d3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court156_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "dd3315a81496a6f2ca0fc0aeb6eea0f63efeeff31126a8de034ec6aea1857244",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "sup_court157_000",
+   "verts": 12904,
+   "faces": 5688,
+   "pieces": 0,
+   "hash": "59532ab353b9aecd91c225419ceeaa2b0ffb52edbf7395c769f9622574fa5cb2",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 25,
+   "hash": "8d319f15261e7593ac195bd87ec81c45fb46f983231f3b1f6e3a784b614307a4",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "5be1101085307ef8f7c5086b33400bc43f5cb064b1e5e3731317b119fe1a0178",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 21,
+   "hash": "793a5398fb4c311d6a1f772cb073b0359e32b8af87ccda567c2b887289ab0a8b",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "1d67898b702d7afd7bbe234d4c5fc7edb51f19cfdf8970f38c75f07231dbf065",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 17,
+   "hash": "86832887c09248468fee36cda3b00d3188a12347ba5818d3cd249e861ff15cbd",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "c8a47ba75551ef2bff853586b5f46279990c5ae27a5be05880c2807b970101db",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 17,
+   "hash": "987cc67873c39ae07d900511bad1a0c2be2545ef92c7366883bcf183f32fad02",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court157_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "2a26be44b852ce1faff1754dddce6412f685f43ba11a9fc4ffaed0bb8e7d982d",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "sup_court158_000",
+   "verts": 9190,
+   "faces": 4056,
+   "pieces": 0,
+   "hash": "04170e96ad7436c4edadbb81170bef80acb915b3eea74136d5c20c624f11b10b",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "efabdb47aa779463af084231551ab2cd42d235218aa8ac2531344080ade20c83",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "3fd68702b988d2b811023827a64b4f7922a40f45d175ceb6ad78b93835c8d5bc",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "96f749a3187247a8369e82df0e0488edb89d5e5db9a8a6211c25e1b8fe2091ab",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "f6423a30243640f6e210fabd587dd51df90bb71388713b67e5288d1582272f46",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 23,
+   "hash": "66099e1258c7345b0fcd0efbaca15a7856b3869c5e2fd9c5430035d7024860fa",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "082ce4170c442675ae8b172c9f3896511bbc0ae733d6ba92446debd9953919e5",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 20,
+   "hash": "e07a69426109804fa1bec23623ed03dd7617e6b6c3e7715b18bde2e2c34cb0bf",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court158_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "7aefefe32dfd6c6b6a010c0fb2d91fd24ef20accc0bcb878e4f7c3cf3cb317ea",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_court159_000",
+   "verts": 7815,
+   "faces": 3444,
+   "pieces": 0,
+   "hash": "272357c838bc0fca96c29ea7fe8517338ba5af9cf8468933ef4e9f04a9abb11c",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "ae12d4b8525d3c3cf0d2ca5e3cb1eb9c1415c4505e6350418f14edc08cb31fd3",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "1040e8e76f1dd03116714931acd2545a7faceee357170974d89745cfc5b60b35",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "7a9197765fe73dbd31361742cc6a636a80e96688104253e45ab63e17d7209356",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "39093de7c994aaff0007fefd694dbff827ef803c5d2b4bcab76cbee2ea14fd9c",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 14,
+   "hash": "d35dc2864fc6f849f36f82c5cdd21af4ad9f0b1f72e028d9ce9757106830cbd8",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "9d14042bc54dd9398761a9ffb32a50cb28cb9a7c9fbf430cae3e47340f7f985c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 15,
+   "hash": "7fcc302032babaed5789778d619561c1443926a073d43cc6d52186b3b0b8e677",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court159_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "c8dae91ed7bed7ac48f609988426f9e0bcfee1ae3b8109913c7f43fda3cb3b0c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "sup_court160_000",
+   "verts": 7920,
+   "faces": 3444,
+   "pieces": 0,
+   "hash": "69053c9f0d404d60dd63f794fd9269a42598dff10dec7f4f6eb158537e45669a",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court160_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 13,
+   "hash": "8402475bdba1533fc504cf60e98e3a1dd37ee1983c9a216ea78a9bd12ac05112",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court160_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "a68c92d2bf84e8b87e0ecb51abb8d36a8658e170c56bc93df4d8809437266b5c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court160_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 34,
+   "hash": "bb69fb944bf06941021fedfded8701ab0ff703c78f35e4dd2bb6ad33f2000148",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court160_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "19ca3347e14b8c907a8897a0798393eb014a41e80b7aa4be1a2cc80eab14c2e1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_court161_000",
+   "verts": 6044,
+   "faces": 2628,
+   "pieces": 0,
+   "hash": "44b2b34ead9b8415f940ace434daff7355f8266751c50254b4f48f24f447444f",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court161_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "8922f11bd7921e7802c9e88686e9c0ef6fe24b58e73c14b9f7cb5a35a63fc185",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court161_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "fa934c6d462c6218cc7c56453a2bb8a6eabd855d1288098ed7be4de90c1ffa51",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court161_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 21,
+   "hash": "041da8d01e44d5454bc14200516158e5662e753be5367483fe7214f716497004",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court161_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "738778599e80bc3065d29f52bce081090163678c075fc4faa77dc9716e13cdbe",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court161_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "8cdb5b54bbf121baa3b3f4fe68a1ee457cf3833a5af53bad8f40b4c062906a55",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "sup_court162_000",
+   "verts": 5927,
+   "faces": 2628,
+   "pieces": 0,
+   "hash": "397e02c7bfad8f7cc7fc3bda9115dd6d1c8356f3ca3f565af3d27efade050c5d",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court162_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "b62b464bc5ab390c28cc60d813b02e293ba3198c688c2cd4ca85536b46034406",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court162_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "0c3a528d83006751f096fd72ca5dfaa7aed134aa629d36d69bd15aa07c35db0a",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court162_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 28,
+   "hash": "a44f7fffd19f8791c2fa8a3ce9adc8114a4de809801ba75273c6d4b93fa00964",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_court162_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "8142b2d30057a21a990d639fe4d2982e19f5dcf2afcf095d42a81a0c8d6d1a0a",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "sup_ry_perim_000",
+   "verts": 10035,
+   "faces": 4224,
+   "pieces": 0,
+   "hash": "58780cd0a4ebc6da08d95c454896276e594e78937f45080e87e9a8a7f5fffc3e",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 35,
+   "hash": "17e43208ae2c39cb664f1dc37d2fcdbfc01db0f4a1548ae6ff54d5652f997810",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "f232093ac61d69dc5eee14fc7226567be590a4cacbbabd738fc564c4b4be9544",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 47,
+   "hash": "5f1445b542acf6c4c92b1da50b7e667ad3d352a9b49374d3ae8b3d7f001c54f5",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 9,
+   "hash": "f8ffebc7c82578270aa6e488d567a687cb3010b62659e51d4a2d66cd85e0cb8c",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "7b9e0f09a6aa5921c52ff4611557caebafe6c6dd9d3b299640928638744eb905",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "72725602b81410e3c8f3fc33cc23140ff54af36a172a9ac25971bcac8b3655ef",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "c6bdf3af9e974011222e5e89530e4ad0b174d17ec293fb4414b7dda1fa34d1a0",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 11,
+   "hash": "b91ef2dc9c5aac279c614688ecb65e4326dc96e50911a24000dca0e94b79333d",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_metal_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "ea8be87198819f3d6e71cf0db32c8c8ff3bf7992f7684af73ccc2af87d5162bb",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "cf9608450273dba1c3074486477e9d49c679f98965b7c1b8b4615c3cc2426e9d",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "4eff7b9e3670da7aa29c3fcdce713d32c9d75c01ecb09ec8dcefe9577214e210",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_perim_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "f0a2b86eb117394fddf9b3009c4a0caeeaaa933e1d684c671f9b5c0d60fbba65",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "sup_ry_av_000",
+   "verts": 23602,
+   "faces": 9100,
+   "pieces": 0,
+   "hash": "ad3dcfcdcd9de3dd22f8f0a87100728d519019b3c332362e9ad7c5582288e7a5",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "38d15fd9982b51fb5759489bf2dcb1d3ff259bef89fbb7288931c88c5534977f",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "074dffc8009a4fc7e49f93980c66293d291cdb8a40f620e3bbd4c4f2e05a0861",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "ba4fcd2d4dd9bbf017d5081c905f751442b6caa1de99e294fc3ef0933eed4244",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "adead9048a10ae54446064aae83d8dc0de2074520e3cec9a4eab908d474f56d5",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 32,
+   "hash": "a6bb02f473a861928c6c9578a24cf3a170a2f2f52f2b81196e36540e765db4f2",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 13,
+   "hash": "c35bc41c10376d31ae2406dc1c2e3a8c20aa780c7ecd5f00018229302c3380b6",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 11,
+   "hash": "6095536ceca09e8dbc1bcb9c4d06423a661982f1d364f2b08d7afc7f9f0e3530",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "6ac82420467a1a90cca049938f974c7848e222d77f94a5bf672c3613b51f5988",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "81c70fe40a6ee6c1ceafdc3c5a2cca3a1bb99016d69492dc2c1a5c961e19f1e5",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 27,
+   "hash": "1a830c585e913b416b29b283286daca10757ac69801fc3ffdc13a1e90e0775b8",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "050ffb9ea2429a02d5059624f429176328fe3c9901639bed6cb67950eca63b44",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 49,
+   "hash": "8a8e8e9cde0808d23fdc42f0dd985dc243278fc9e6e829898af406f8eff5ba05",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_sup_ry_av_wood_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "5f3cffb019c9f146f32a646a9ff7302e46e6e7a5cde769464984e791b850632d",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_animals_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "c1b9c5d7f1c04fbf547a6c3514375c112d3950598c245c1d5fd633d0558715bd",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_animals_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "0f5c74b086dbed5c5e331c807a51ef0422f8cfd86ba636b31e325a3ff49925ce",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_animals_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "08a1bec40c0695e6fdd6e42edb33632f3e813fe2aef56bdce8eaae8876877b06",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_fieldside_animals_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "18e8517a68f5f338902c9cf8f43fbb97cbda6d5da7d64ac211fa2d6aca63bd5b",
+   "err": 0.0,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "sup_court155_000",
+   "origin": [
+    -1982.262,
+    11783.83,
+    132.329
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court155"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0001",
+   "origin": [
+    -2236.651,
+    11826.115,
+    129.355
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0002",
+   "origin": [
+    -2198.638,
+    11744.905,
+    134.362
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0003",
+   "origin": [
+    -1734.742,
+    12475.732,
+    129.582
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0004",
+   "origin": [
+    -1734.742,
+    12475.732,
+    134.324
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0005",
+   "origin": [
+    -1267.822,
+    11610.772,
+    129.537
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0006",
+   "origin": [
+    -1267.877,
+    11610.691,
+    134.661
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0007",
+   "origin": [
+    -1390.457,
+    12555.568,
+    131.665
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court155_metal_0008",
+   "origin": [
+    -1232.023,
+    12382.51,
+    134.635
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court155_metal"
+  },
+  {
+   "model": "sup_court156_000",
+   "origin": [
+    -461.08,
+    7429.345,
+    129.854
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court156"
+  },
+  {
+   "model": "h2_fieldside_sup_court156_metal_0001",
+   "origin": [
+    -603.845,
+    7091.347,
+    129.079
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court156_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court156_metal_0002",
+   "origin": [
+    -549.762,
+    7124.541,
+    133.702
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court156_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court156_metal_0003",
+   "origin": [
+    -726.796,
+    8072.147,
+    128.694
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court156_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court156_metal_0004",
+   "origin": [
+    -685.634,
+    8122.947,
+    133.715
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court156_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court156_metal_0005",
+   "origin": [
+    199.547,
+    7162.715,
+    129.571
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court156_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court156_metal_0006",
+   "origin": [
+    122.813,
+    7197.552,
+    134.579
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court156_metal"
+  },
+  {
+   "model": "sup_court157_000",
+   "origin": [
+    -9502.657,
+    -1584.089,
+    691.534
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court157"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0001",
+   "origin": [
+    -9929.962,
+    -1856.273,
+    690.693
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0002",
+   "origin": [
+    -9974.964,
+    -1908.288,
+    695.701
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0003",
+   "origin": [
+    -10003.052,
+    -1303.375,
+    694.928
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0004",
+   "origin": [
+    -9969.774,
+    -1250.831,
+    696.238
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0005",
+   "origin": [
+    -8766.322,
+    -1722.486,
+    688.687
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0006",
+   "origin": [
+    -8799.599,
+    -1877.883,
+    695.114
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0007",
+   "origin": [
+    -8852.984,
+    -1250.36,
+    686.859
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court157_metal_0008",
+   "origin": [
+    -8807.982,
+    -1188.814,
+    691.867
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court157_metal"
+  },
+  {
+   "model": "sup_court158_000",
+   "origin": [
+    -8741.141,
+    -3058.43,
+    689.528
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court158"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0001",
+   "origin": [
+    -9298.244,
+    -3294.188,
+    688.757
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0002",
+   "origin": [
+    -9297.833,
+    -3294.926,
+    693.424
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0003",
+   "origin": [
+    -9375.494,
+    -2872.549,
+    687.098
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0004",
+   "origin": [
+    -9347.476,
+    -3077.855,
+    692.919
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0005",
+   "origin": [
+    -8658.763,
+    -3329.769,
+    688.918
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0006",
+   "origin": [
+    -8676.615,
+    -3477.702,
+    694.341
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0007",
+   "origin": [
+    -8681.894,
+    -2821.195,
+    689.029
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court158_metal_0008",
+   "origin": [
+    -8693.538,
+    -2777.172,
+    694.393
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court158_metal"
+  },
+  {
+   "model": "sup_court159_000",
+   "origin": [
+    -7510.253,
+    -2988.8,
+    681.582
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court159"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0001",
+   "origin": [
+    -7842.383,
+    -3270.272,
+    682.536
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0002",
+   "origin": [
+    -7900.967,
+    -3269.537,
+    686.365
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0003",
+   "origin": [
+    -7896.696,
+    -2843.224,
+    677.867
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0004",
+   "origin": [
+    -7960.634,
+    -3017.475,
+    683.45
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0005",
+   "origin": [
+    -7355.727,
+    -3294.778,
+    678.184
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0006",
+   "origin": [
+    -7449.014,
+    -3397.725,
+    684.606
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0007",
+   "origin": [
+    -7380.206,
+    -2833.358,
+    679.046
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court159_metal_0008",
+   "origin": [
+    -7336.951,
+    -2779.442,
+    684.207
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court159_metal"
+  },
+  {
+   "model": "sup_court160_000",
+   "origin": [
+    -4364.179,
+    -9934.135,
+    721.657
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court160"
+  },
+  {
+   "model": "h2_fieldside_sup_court160_metal_0001",
+   "origin": [
+    -4778.744,
+    -9927.057,
+    722.723
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court160_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court160_metal_0002",
+   "origin": [
+    -4679.144,
+    -10010.206,
+    726.642
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court160_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court160_metal_0003",
+   "origin": [
+    -4205.957,
+    -9934.135,
+    720.496
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court160_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_court160_metal_0004",
+   "origin": [
+    -4227.028,
+    -9934.135,
+    725.628
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court160_metal"
+  },
+  {
+   "model": "sup_court161_000",
+   "origin": [
+    -3525.863,
+    -10713.673,
+    705.565
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court161"
+  },
+  {
+   "model": "h2_fieldside_sup_court161_base_0001",
+   "origin": [
+    -3408.102,
+    -10957.254,
+    704.326
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court161_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court161_base_0002",
+   "origin": [
+    -3417.611,
+    -11024.196,
+    709.226
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court161_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court161_base_0003",
+   "origin": [
+    -3526.436,
+    -10564.143,
+    704.524
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court161_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court161_base_0004",
+   "origin": [
+    -3587.23,
+    -10477.664,
+    709.389
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court161_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court161_base_0005",
+   "origin": [
+    -3082.409,
+    -10777.383,
+    703.902
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court161_base"
+  },
+  {
+   "model": "sup_court162_000",
+   "origin": [
+    10268.315,
+    9514.406,
+    239.557
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_court162"
+  },
+  {
+   "model": "h2_fieldside_sup_court162_base_0001",
+   "origin": [
+    10447.919,
+    9161.088,
+    238.041
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court162_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court162_base_0002",
+   "origin": [
+    10526.471,
+    9205.425,
+    243.048
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court162_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court162_base_0003",
+   "origin": [
+    10268.315,
+    9584.265,
+    238.939
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court162_base"
+  },
+  {
+   "model": "h2_fieldside_sup_court162_base_0004",
+   "origin": [
+    10173.268,
+    9583.818,
+    243.166
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_court162_base"
+  },
+  {
+   "model": "n2_prop_bin_1000",
+   "origin": [
+    -1647.5284,
+    10206.1617,
+    59.8794
+   ],
+   "yaw": -55.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "西侧入口"
+  },
+  {
+   "model": "n2_prop_bin_1000",
+   "origin": [
+    -1805.5359,
+    10452.0721,
+    75.5238
+   ],
+   "yaw": -55.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "西侧入口"
+  },
+  {
+   "model": "n2_prop_streetpole_1000",
+   "origin": [
+    -2311.9983,
+    10173.2255,
+    72.9456
+   ],
+   "yaw": 37.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 5200,
+   "solid": 6,
+   "src": "润园场边路"
+  },
+  {
+   "model": "n2_prop_streetpole_1000",
+   "origin": [
+    -1986.317,
+    9681.639,
+    67.7911
+   ],
+   "yaw": 37.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 5200,
+   "solid": 6,
+   "src": "润园场边路"
+  },
+  {
+   "model": "n2_prop_streetpole_1000",
+   "origin": [
+    -1779.1546,
+    9344.4553,
+    65.7137
+   ],
+   "yaw": 37.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 5200,
+   "solid": 6,
+   "src": "润园场边路"
+  },
+  {
+   "model": "n2_prop_streetpole_1000",
+   "origin": [
+    -1556.3124,
+    8882.0987,
+    66.2649
+   ],
+   "yaw": 37.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 5200,
+   "solid": 6,
+   "src": "润园场边路"
+  },
+  {
+   "model": "n2_prop_streetpole_1000",
+   "origin": [
+    -1405.6091,
+    8424.0962,
+    69.9885
+   ],
+   "yaw": 37.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 5200,
+   "solid": 6,
+   "src": "润园场边路"
+  },
+  {
+   "model": "n2_prop_campusvan_1000",
+   "origin": [
+    -2550.114,
+    10904.3475,
+    76.8119
+   ],
+   "yaw": -44.78913,
+   "pitch": 1.00771,
+   "roll": 0.33884,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car0_1000",
+   "origin": [
+    -2389.7349,
+    10695.4444,
+    74.9522
+   ],
+   "yaw": -53.00791,
+   "pitch": 0.26309,
+   "roll": 0.16722,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car3_1000",
+   "origin": [
+    -2232.1232,
+    10469.8401,
+    74.0375
+   ],
+   "yaw": -53.00791,
+   "pitch": 0.28628,
+   "roll": 0.52576,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car1_1000",
+   "origin": [
+    -1882.7986,
+    9947.1454,
+    67.9659
+   ],
+   "yaw": -54.77535,
+   "pitch": 0.54565,
+   "roll": -1.66157,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car4_1000",
+   "origin": [
+    -1743.1862,
+    9739.1573,
+    64.4724
+   ],
+   "yaw": -55.38197,
+   "pitch": 1.28486,
+   "roll": -3.20554,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car0_1000",
+   "origin": [
+    -1611.9714,
+    9537.3813,
+    64.2175
+   ],
+   "yaw": -57.50509,
+   "pitch": -0.40631,
+   "roll": -2.39907,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car1_1000",
+   "origin": [
+    -1478.0595,
+    9315.4618,
+    64.8248
+   ],
+   "yaw": -57.50509,
+   "pitch": 0.31482,
+   "roll": -1.86568,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "n2_prop_car2_1000",
+   "origin": [
+    -1357.17,
+    9071.7546,
+    65.8707
+   ],
+   "yaw": -63.71746,
+   "pitch": -0.16301,
+   "roll": -1.04173,
+   "fade": 5876,
+   "solid": 6,
+   "src": "路侧停车"
+  },
+  {
+   "model": "sup_ry_perim_000",
+   "origin": [
+    -645.318,
+    9091.753,
+    113.377
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ry_perim"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0001",
+   "origin": [
+    -480.792,
+    8510.446,
+    105.813
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0002",
+   "origin": [
+    -481.584,
+    8510.583,
+    75.412
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0003",
+   "origin": [
+    -1356.108,
+    10135.022,
+    111.444
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0004",
+   "origin": [
+    -1357.36,
+    10149.665,
+    84.147
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0005",
+   "origin": [
+    -880.682,
+    11079.126,
+    90.038
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0006",
+   "origin": [
+    417.013,
+    7198.112,
+    87.454
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0007",
+   "origin": [
+    361.05,
+    7278.352,
+    88.072
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0008",
+   "origin": [
+    138.969,
+    7600.688,
+    118.082
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_metal_0009",
+   "origin": [
+    138.368,
+    7601.36,
+    86.443
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_metal"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_base_0001",
+   "origin": [
+    -485.315,
+    8535.177,
+    153.377
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_base"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_base_0002",
+   "origin": [
+    -1398.692,
+    9862.839,
+    159.009
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_base"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_perim_base_0003",
+   "origin": [
+    253.744,
+    7453.869,
+    167.456
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_perim_base"
+  },
+  {
+   "model": "sup_ry_av_000",
+   "origin": [
+    -2048.861,
+    9761.543,
+    269.03
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ry_av"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_base_0001",
+   "origin": [
+    -1987.295,
+    10193.086,
+    70.753
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_base"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_base_0002",
+   "origin": [
+    -1682.979,
+    10259.678,
+    103.37
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_base"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0001",
+   "origin": [
+    -2095.191,
+    9777.254,
+    212.067
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0002",
+   "origin": [
+    -2251.732,
+    10246.235,
+    220.426
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0003",
+   "origin": [
+    -2740.667,
+    10606.554,
+    221.005
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0004",
+   "origin": [
+    -2727.713,
+    10839.881,
+    244.181
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0005",
+   "origin": [
+    -2712.951,
+    11105.337,
+    211.733
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0006",
+   "origin": [
+    -2733.722,
+    11156.474,
+    303.111
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0007",
+   "origin": [
+    -1373.278,
+    8682.351,
+    210.968
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0008",
+   "origin": [
+    -1426.222,
+    8757.19,
+    211.257
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0009",
+   "origin": [
+    -1661.288,
+    9097.738,
+    289.477
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0010",
+   "origin": [
+    -1576.84,
+    9623.684,
+    207.047
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_sup_ry_av_wood_0011",
+   "origin": [
+    -1557.935,
+    9623.969,
+    284.166
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ry_av_wood"
+  },
+  {
+   "model": "h2_fieldside_animals_0001",
+   "origin": [
+    -4584.132,
+    10653.244,
+    160.97
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "animals"
+  },
+  {
+   "model": "h2_fieldside_animals_0002",
+   "origin": [
+    -4584.262,
+    10653.117,
+    169.977
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "animals"
+  },
+  {
+   "model": "h2_fieldside_animals_0003",
+   "origin": [
+    8506.446,
+    10555.756,
+    99.426
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "animals"
+  },
+  {
+   "model": "h2_fieldside_animals_0004",
+   "origin": [
+    8507.027,
+    10556.234,
+    99.395
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "animals"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": [
+  [
+   "润园场边路",
+   [
+    -1468.3241644758564,
+    9763.041334152103,
+    49.52753424683027
+   ],
+   120.0
+  ],
+  [
+   "篮球场西南口",
+   [
+    -1828.335055842525,
+    10366.021318209612,
+    76.37914722687565
+   ],
+   120.0
+  ]
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "name": "detail",
+ "models": [
+  {
+   "name": "n2_detail_0001",
+   "verts": 28224,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "71f11a6a6499bc20aa0f16f655a16d29317275d457074d6e6458b1c10a1d86b3",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0002",
+   "verts": 28196,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "2a50d141390e11543e4286f9726442e2ef36e52abb05d23f51bbedfd49480c53",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0003",
+   "verts": 27995,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "8cf9353ca353c70169e28871b2be38ceea79f5039a74a7b15c51d0afd081b68c",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0004",
+   "verts": 28033,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "ce5c2299ad1687c3889ef4b5e233bad36b377391269b32b52ea0cf9f742d3d0a",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0005",
+   "verts": 27724,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "c18bb01247007c0b48b4d6590b6d7f92413bc0af04f56ff6c0ce70070de8c8ff",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0006",
+   "verts": 28166,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "c0377bb185fc25308e724cd53312fa0a5bacdb76c7f80c4d13341fbdd48a97e0",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0007",
+   "verts": 28079,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "2ca8a44bbbc62731fd21011f28d5683d2e62c0b3b83c1ce085fd9085a249f5ce",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0008",
+   "verts": 28148,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "4cf03c37d9bb29aba7805bb00c7a27ba81f7b478144f2eeef2aaad61d8974961",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0009",
+   "verts": 21590,
+   "faces": 7302,
+   "pieces": 0,
+   "hash": "dd67efc0c19a4d5baf894b406a8039ea51efe569b5714040e21e83b6ecd85b46",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_detail_0010",
+   "verts": 15099,
+   "faces": 5033,
+   "pieces": 0,
+   "hash": "12f02a9c7b484684b41b8f124afce975c156da2601a665ce94d9ee821c5c0c79",
+   "err": 0.0,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "n2_detail_0001",
+   "origin": [
+    8506.232421875,
+    10556.2373046875,
+    99.40899658203125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0002",
+   "origin": [
+    8506.251953125,
+    10556.296875,
+    99.4020004272461
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0003",
+   "origin": [
+    8505.716796875,
+    10556.5546875,
+    99.74199676513672
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0004",
+   "origin": [
+    8503.5615234375,
+    10558.0986328125,
+    99.75900268554688
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0005",
+   "origin": [
+    8507.0048828125,
+    10555.60546875,
+    99.67900085449219
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0006",
+   "origin": [
+    8505.7216796875,
+    10556.5498046875,
+    99.5989990234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0007",
+   "origin": [
+    8504.83203125,
+    10557.37890625,
+    99.76100158691406
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0008",
+   "origin": [
+    8509.173828125,
+    10554.49609375,
+    99.60399627685547
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  },
+  {
+   "model": "n2_detail_0009",
+   "origin": [
+    -4569.087890625,
+    10655.40625,
+    168.8560028076172
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "晚归 · 窗框与窗台 窗边的小黄鸟"
+  },
+  {
+   "model": "n2_detail_0010",
+   "origin": [
+    8512.2587890625,
+    10552.4658203125,
+    102.23699951171875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1229,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": []
+}

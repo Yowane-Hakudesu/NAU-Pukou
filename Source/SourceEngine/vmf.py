@@ -87,6 +87,16 @@ def field(n=None):
  return ((v.astype('d')*.001-16)*HU)
 def ground(m,dev=False):
  n=tiles();V=field(n)
+ # Keep the coarse displacement triangles beneath the courtyard paving.
+ # The slab is rotated 45 degrees. Lower the support grid one diagonal
+ # past its edges so interpolated lawn peaks cannot pierce the joints.
+ a=np.linspace(-R,R,len(V))
+ x,y=np.meshgrid(a-871.586,a+4638.047)
+ margin=2*R/(len(V)-1)*math.sqrt(2)
+ along=np.abs(x-y)/math.sqrt(2)
+ across=np.abs(x+y)/math.sqrt(2)
+ courtyard=(along<606.49+margin)&(across<664.09+margin)
+ V[courtyard]=np.minimum(V[courtyard],18.59)
  np.save(DEV/'height_hu.npy',V)
  for j in range(n):
   for i in range(n):
@@ -126,7 +136,10 @@ def lighting(m):
  m.entity('light_environment',p,angles='0 171.41 0',pitch=-38.17,_light='255 241 221 401',_ambient='185 212 244 190',_lightHDR='-1 -1 -1 1',_ambientHDR='-1 -1 -1 1',_lightscaleHDR=1,_AmbientScaleHDR=1,SunSpreadAngle='2')
  m.entity('env_fog_controller',p+[0,24,0],angles='0 0 0',fogenable='1',fogblend='0',fogcolor='181 212 241',fogcolor2='174 204 233',fogstart=3620,fogend=50300,fogmaxdensity='.8',farz=52500,spawnflags=1)
  m.entity('shadow_control',p+[0,0,55],angles='38.17 171.41 0',color='126 144 154',distance=88,disableallshadows=0)
- m.entity('info_player_start',xyz([133,-129,1.194])+[0,0,8],angles='0 135 0')
+ # Two rows along the waterfront. Allow ample separation even with stock-sized hulls.
+ for row in (0,1):
+  for col in (0,-1,1,-2,2):
+   m.entity('info_player_start',xyz([133,-129,1.194])+[48*(col+row),48*(col-row),8],angles='0 135 0')
 def write(name,dev=False):
  m=Map(DEV/(name+'.vmf'))
  m.sky();ground(m,dev)

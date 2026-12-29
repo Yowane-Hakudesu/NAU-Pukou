@@ -1,0 +1,12 @@
+gm_nau_pukou   /   Daylight
+
+这是 GMod 更新版的 Hammer 地图与建模脚本快照。上一级目录保存旧版生成器。
+查看布局时，请在 GMod 的 Hammer 中打开本目录的 gm_nau_pukou.vmf，并挂载通过 tools/restore_daylight.py hammer 解包的 engine 目录。游戏内使用的是已编译的 BSP。
+
+models 中的 JSON 记录各组模型的摆放和碰撞信息。场景构建入口为 campusmap.py，路网与地形在 terrain2.py、northline.py 和 bankplan.py 中。竞秀楼与审咖可从 jingxiu.py、brew.py、jstreet.py 开始查看。
+
+光照分为 Source 的室外环境与室内灯光、地面日照和树叶透光、室内地面烘焙、环境反射与实时水面。主要脚本包括 shadeland.py、rayworld2.py、indoor.py、roomtone.py 和 deploytone.py。反射探针使用游戏内分方向实拍，记录另存在工作目录。
+
+这里保留了创建本次场景所用的脚本。从仓库根目录按 docs/DEVELOPMENT.md 还原建模输入与编译环境。实际版本的性能测试见 docs/PERFORMANCE.md。所有编译操作应在单独的工作目录中进行。发布版的文件及校验结果以 GMod/integrity.json 为准。
+
+人物、NPC 与载具使用原版比例。走廊、台阶和室内基于每米约 38.67 个引擎单位制作。室外按每米 23.6 个引擎单位投影并在局部调整，兼顾单张地图范围和原版通行。模型仅供游览和游戏创作，部分位置和尺寸按照片推算。

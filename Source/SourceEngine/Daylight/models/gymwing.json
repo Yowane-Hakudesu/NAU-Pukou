@@ -1,0 +1,2789 @@
+{
+ "name": "gymwing",
+ "models": [
+  {
+   "name": "gym_facade_000",
+   "verts": 32397,
+   "faces": 11517,
+   "pieces": 0,
+   "hash": "bdf5eb3985688b2a9a56e77994ed1ecb024d04b2fc67fa07a451ca54893858a8",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_001",
+   "verts": 32866,
+   "faces": 11517,
+   "pieces": 0,
+   "hash": "6be0adbfbe2443d72c85e43175d3f986e6ca3e04ed2bcdcf7ca9cf82af9f1ccd",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_002",
+   "verts": 32493,
+   "faces": 11525,
+   "pieces": 0,
+   "hash": "1c1ce160092f87a4f0454d05c13700b0ef99444893adbe24f90e4dce6d9c4998",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_003",
+   "verts": 31971,
+   "faces": 11525,
+   "pieces": 0,
+   "hash": "c216674fef53ae42c357caaf2320ae76c9ad39d14949b8c18022151922bb2594",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_004",
+   "verts": 30639,
+   "faces": 11549,
+   "pieces": 0,
+   "hash": "db16ae231a891e5e92e0d10003cd3417ab68ccc4d527ce17981769f741e841a8",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_005",
+   "verts": 32093,
+   "faces": 11525,
+   "pieces": 0,
+   "hash": "d72d499e308947f588312393df29ee12e24ffaf4b0c1d7302d73d61722f57e48",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_006",
+   "verts": 31015,
+   "faces": 11549,
+   "pieces": 0,
+   "hash": "499b2b7247ec6ce14e2d0f9c80b33d803bb0b904fc036d72bc9519cb4bc9cdb2",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_007",
+   "verts": 32986,
+   "faces": 11541,
+   "pieces": 0,
+   "hash": "d4fb0db38a50c2d642cdbdfe7e5e47275356cdac38a141e88b6d112ccc025622",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_008",
+   "verts": 32635,
+   "faces": 11541,
+   "pieces": 0,
+   "hash": "929ff5da69f741ca5613048671450366b61b7d51752f01ccd8e4befb8849f956",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_009",
+   "verts": 30877,
+   "faces": 11557,
+   "pieces": 0,
+   "hash": "ebf5069c338ca85c9f93fcc4a715fa738690b750e94c02849465c97eeb4e7750",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "gym_facade_010",
+   "verts": 1348,
+   "faces": 654,
+   "pieces": 0,
+   "hash": "039063a35f0976814388ba7313de69d4ecac41540d283ab31ba3513ca65a2be2",
+   "err": 0.0012,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 13,
+   "hash": "ee091decfdb01d764be8358f138cc097d99ea0ced0c5acab5f2df174f731b509",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "e1cf3fbb41ff8a8da176c13dacfb3b661a92849bbd82458bafd303c009dc1f31",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 51,
+   "hash": "07e1f1ac3d06abc872f11be7b8c0991e36f7cb4e78a606d47be19ef92999962b",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "90127ad784b054d82af85300b7d6778bd9c997fb0897ea21dec3807d7dfedc52",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "e2c14207bce2d36dc4d962841c78d97c1476191d697fcef59ce8959df187333d",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "fb75cf0b3a45128ab23a7025107492cd98791c2295e530eec4e2cb24f53878af",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 18,
+   "hash": "4840ee29415322f4596751ffc403372db4fdd08c9d50f0c60c6db9fc90843413",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "d0c13a8ecc6fca5c1d603afd157973d60ac0b2e7b5ed228315da56e6d0e444cd",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "bad1ab0135697d1b9018be58a79c2952249ed652de443155ac6c9735500ccb9d",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 36,
+   "hash": "15614d4e6874fa11f8c4ab3a130f141dae8373f9ce48e06113037736ed70d964",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "c4b482f9003bdba69f5c4a3e21edbc9918665a7fb9c41854be0ae986f5219fd3",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0012",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "69c2edc67e1370722d1d29bc39c8ebe7bd97ea1bb98902b8fa322f10e6b14f98",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0013",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "f9e11a35d6fe7bb76dd4ec95509732dad7fda2121415575fdc17031ecf823d79",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0014",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 44,
+   "hash": "ba3a37881f6adc64a23c6128f43b9dd0994cbd4b1e0a7b572ddc5d4a352636ef",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0015",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "296f3345ef4ad6ddba6c2c90a230feb76272f558bad00d778301858a4237f6b8",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0016",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "3aeacada675c603d27bae3f515a2558d49d00924e0c92ced3a79c97d0aa27141",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0017",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "d1f4d46940786cf0a4d7120c23c9bf3b3dd7a19faa15dea515a2b245602512e1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0018",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "b7245d7a5824df3a3d0f0eca54cd2e9060d05c2b7161799e5ab8e55c7714652f",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0019",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8069f8880a68626c7b266f7e3928ae12321419b64a0bb03fa815cd7a4f98b326",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0020",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "281a69e17b1db3c27aebb8f1dc1eb59aecdeaf638e5a40591bffe5171e9116cf",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0021",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "00c7564f516d6c5f9ce0fbd707ee40293da42bff89a22d73a904cee1ff03d258",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0022",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8f783f1c793d692a2e2be2ad3f82edf33bf86d7e90b103be37f323b09ef08898",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0023",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "021cb62b6a9dc8d8052df568b9ef6f49c801d5501cbeb332be9d9caa55c8cc4f",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0024",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 13,
+   "hash": "083fc10b9e968a7158995f5a86027e9c22bfbda1c1d91b14469eded6a8fe3036",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0025",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "73cbed5f306a377e91de14626816d02e2a5ebbf731b715094d2d9c2a60382de2",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0026",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 53,
+   "hash": "4de8f9dbcb971012061965504600d66fb060ff20f453914c43057f04dcff7271",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0027",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "85398fdd8a350d181f9b322087d57f7d12c92502e97bbd77332666ec03cdf7e8",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0028",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 20,
+   "hash": "4120491fc3041df7cea64095d0cbc1e68428a290e500447ad6cc6e53d55d39e2",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0029",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "877a38b854f86154f08a392d06b787fceb20fd0f39c3954f970fd9f118858dea",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0030",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "d4fccf27f251f70f15c378822a5057b542b9ebd63afcb3159687223bb88ffd63",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0031",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "10498a315c8a9f2290122c050d6c2b297e70745edabae47f75b86b31b02926e1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0032",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "a44de31a4872cfc8aea437c253e99b40c33fba9a20b173e02c12b3f048156407",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0033",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 14,
+   "hash": "166705d0a964aae18c98d8e653811d12838460bab72efc5e9b0dffdcda2f3962",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0034",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "eba7d8c2fc96920a4bc1ad6e9beea1084e5ca382e34d913f511115624880b489",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0035",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 43,
+   "hash": "3fdee0b12f2c82261fb2e19fbf965cc20da03c4fab6b5eeb59df2fa2f49bccf8",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0036",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "94d984783fe1dd800a8b1e99f768cc7763ecf95f65f32bc9bd4562d1d97bc4d9",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_base_0037",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "b14968f9da62f08ca270fede0685774029b145c9868933eae4f8b9a1afa92dbf",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "7834e3c6fc7bcab52847c88e4469edf32a55b1ae5e16993c092eb039588ce67b",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 11,
+   "hash": "a0e8a5a371655ea9024b5479da9dbfaeef0237accbbfd97acad48a3b99aac632",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "ba567b40b9287541fa231da8556bed94bfd2cc5c7bfe32ca6512ee617e4638ea",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 21,
+   "hash": "d0e1f2b43b023e7f553eb9526d41c9dabdf36fbf4271811a189236d61abeb4a7",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "f992dabf4bae45bd267c71b320903a6a592cf2c2b4b1b0160e7e25c5bbaab893",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "a686bc1ae29fdd324a591560eb9f9d2e46801d509ae49752fa1f5b0bb1aa1087",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "9baa3355148c04f0cdf27bc5cfd7055961007f2760ab3674e231fd45ed6c83c1",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 29,
+   "hash": "75174b28413ac05a3a93e3f62bb9a7d259fed8cbcd62db4cbdb2b44390269906",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 10,
+   "hash": "3cff3256ce35e0719f4df14b89bb04d3ab49b635c1b7404b83f1047662908fe6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 29,
+   "hash": "c71db33bd56d5d938a0584350947b3ff9db4871d6f01627d92e9eb5b2859a7c2",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 20,
+   "hash": "4c721a131d0dca959b5312a7f8cc126161c8fcadce2418f4f159e9b6b66365b7",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0012",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "d03b50c3b56f841801094d995accd32b5492c369cf4e19b3abb43276b025a454",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0013",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 14,
+   "hash": "adaa37e1909ac3b357361e4f8ce35c2f6b07a8a248f8603c329278db3bab39d0",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0014",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "cb615a7052b0fcaed9b18a4cda27e2e34fa4a5330204dfe7db5ded4cad166af3",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0015",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "d6b855ba03b9dda8e288f48fd450aa766cd25c6c383a12a514716563be21cac7",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0016",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 35,
+   "hash": "d058e420adc97d820089345599a699c57df6a1a880a8f93cde44d232f2365dd6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0017",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "03a1e43d055430cf817421707d7c0ba26b8a4ecaceed6acd89b0832c2a7058e1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0018",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 15,
+   "hash": "e44771472bf909f3319bdbc5c309037a12a1febcdcb00681f94f719a7f8ccd60",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_glass_0019",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "a7ba6752caccae7099587407ab2ad86fac04f8ddeb6ad5ad35f356ffa002328f",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "8d7c7f1ea1a03810ecc3465197a8eb8798c9ef3955fef2956412e68924dcf2c2",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "4d86f5f174a61ba3c5fb13699499fa8205166bec44f0ca9685655fdc9c4acb12",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "1a5720a7cf826285456704de09c4d1d57a072e11ab92b7ed6f668e225e0b092a",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "23fdb944f9697d2daf4718586b901790d77aca2ba5e79f27675683bd8cb0f269",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "7e93fedd8ed45dcafc19b745bcbb3beb3449a2cb05fba4efb7167f63e1c24e54",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "224c6f20a8662b8d9586f286cc9a214abae92ba9c96572b17621fff3febf6876",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "9424721cc2bf9a0c973bafe35eb174cb14dee7a2c4c1cd9e062f47e6cd4cdd9b",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "de3e76e624b90ccabfed8a84c03f55b0753bb103164365c65381f563028d2305",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 38,
+   "hash": "45e842c6a7473b2fedbacc9ed9f8ee718c8272fc9654d9cfa9cca24575c002e1",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 15,
+   "hash": "faf1edf426656294f404d8100ddfc310d7c640fcdfd7c94f8b9d912a24ecfdda",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "1578db38dc3024d0536fe3c80c854ca30b0f19dcf28903e0746a8d04f97b16ab",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0012",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 21,
+   "hash": "ed9b696d13bfe58ebf232bb3b4e76f7e3e744f68cc7a7cc60d0098a22bd5b9ae",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0013",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "4f76f6b864187a1e3333463f874d951f538b4f24bb03b19dbb308136b837f7c3",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0014",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8cc0fe554e0b24201ea3ea1b54a761557c232c8da18d82a4713b2c4e00f4eec0",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0015",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "2f47a750c0c3166ab8a5015c1fa7fd02d7b697da71cc551c2e596532c6bd1220",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0016",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "545a5fc05b4f45268804868b26f2249191eecd5db692e5c26f5350d8cfdacf9b",
+   "err": 0.0008,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0017",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 10,
+   "hash": "b8a5ceee7d0bfece95ef6eea3c07f547dd7bed6ca8aeaf6f55c24f23cf4d6092",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0018",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "1e4b1463c70bf6c1ad19a06d06362062fd1f28a57ff53fe7e4734ad6e5f1d35b",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0019",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "5e65eae1b42879fa2420aa6d93e24cf25fd286cf570c6f914f31c0bff6b0d6dd",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0020",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "603efa9401ed2fdc7d5c2a04189e4c2da4a5d5e0c9b0ca3c2db0eeb1e8183986",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0021",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "476f06434c26563789493c3a7f93ed9918b3d84710e7430a9498ed9159b71129",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0022",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "36475dcfad3ee150967d0568e159b65b7baf337e8189593d1827298f6385f702",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0023",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "a0f5b6e4db87f6589840f632e6839235f8925e7e9fad9e5862ef0be2957470fe",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0024",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "c36f7ef87e2c3fc1d08f71ba25923b0ad84d42d23710c400599634c8483af835",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0025",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "3b06ecc4db2393cc5af2b3085f280992ed93fd6075a1048a8e6d7292469e6515",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0026",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "21c8d3de549a41a3eeb6b1a4dc971649b9346abfb6297cd64a202baf3bcd21f8",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0027",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8185fd84cea9b85d13231551e17b8bf15f3844dfadab8a3448d97a58931c8db8",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0028",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "f751f5b58f4f4ac582bb99cfa1d9713bad27d04d1fe6beb48996ee1f4f04529c",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0029",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 47,
+   "hash": "1ff74f6c97c1cdc75ec8e103f014c54300d114bc15b51fe6ebf821665a0e9470",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0030",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "094244ce81addcccafe149e28be0e2b3bc7f9bb33d6f0093e30818575170833f",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0031",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "50b2311124e1280d30f06e5137fe6810bea1753212aba7912ab67091909f867a",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0032",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 31,
+   "hash": "c63a1f9f73684b2640adee6e37e7b421d004b3f3c0124179b56e795574d0bdd9",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0033",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "ca0c81f2072ebd602739f548a300c02718c1c1eb015c865efe2609cbca30a636",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0034",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "64230a34022291421ffb8450f7ea758140d3fefde41e1c46cc2b6823aa1914ac",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0035",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "24952ce1712344075af68459681aace540c14a343cabc8a3c51447cd60f1ce76",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0036",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "2d2f39a1c9c2af6328a31df115ec22db96ae6d324b4395fd643a9ad424749b40",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0037",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "56f73f8afe3edb92555fad6942d072b3520568ed7336aad9cc2c1f824892e359",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0038",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "cacddd096bfa632c278d3b52d7e08d07a85ae301da8a2c18521453b665516395",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0039",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "ef54cd9f83c0648a380a5889135e007b6fdf4066fb6ed61d325b3e6f7116e1bc",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0040",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "5a0cdbcea5a91f895e004df84e09af07643ae1615f78e475ff9d865f3f3d8b62",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0041",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 40,
+   "hash": "0d98a95a57f666e6741c30584a28859917b4aec62633840b4d0b767ce87dd008",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0042",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "363aedab40f4d49d76c6c6131d037d804910a4c6d02084d0c542c020f97529b1",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0043",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8f32e7eaf267c59575c3dcdcb1b1fd7456bde6be0af45ea8e53e8c0fc57a38d3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0044",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 49,
+   "hash": "f0c02dd754dd223d9f343f8438979865133bba96fb7fdc24b83403e31c39825c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_metal_0045",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "94849b2c806ff4125876d0978541fda9f95d38e6f51688956ab33c2943c6f2dd",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "3fd12b3ffb7323043862317b3394d548c81b5f66d4f52af81a1725f9d554998b",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "e10b708dca26414459bc31873d4382cf36d60c91b10c7bf0a5d368815fc42c7a",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "92331c4a8d7cd98a6eba9fb86a0f9837883b43cb227330ad800d31e79021baa4",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "1b554d70eb1ceb402cb8be135adff64109336248ffef533c38f46e5aad371408",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 28,
+   "hash": "3db7eea6a0ad6cb78ca0081641f8d652201c492efebe8720040ebe38775d3900",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "befdb5e617d53bbf18696d8f8b915b822ee1fdb024027b1f724d791db1f0d1f4",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "bd9f9ea6da61bd217f2033ffebd805018eb6dc59feb03d37b1157bcf379d827b",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_gymwing_gym_facade_wood_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 15,
+   "hash": "31a35fe29ab182edb89d3954ea416de406e01b0eae90dcf8c082021aa8596719",
+   "err": 0.0001,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "gym_facade_000",
+   "origin": [
+    9864.598,
+    -9514.657,
+    701.832
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_001",
+   "origin": [
+    10437.357,
+    -9549.809,
+    701.844
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_002",
+   "origin": [
+    11192.849,
+    -9939.96,
+    701.459
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_003",
+   "origin": [
+    11953.118,
+    -10079.146,
+    619.93
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_004",
+   "origin": [
+    12266.282,
+    -9939.96,
+    619.93
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_005",
+   "origin": [
+    10234.58,
+    -8923.881,
+    792.165
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_006",
+   "origin": [
+    10247.397,
+    -7247.663,
+    792.165
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_007",
+   "origin": [
+    11845.14,
+    -9254.923,
+    681.329
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_008",
+   "origin": [
+    11841.996,
+    -7879.827,
+    701.844
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_009",
+   "origin": [
+    12001.305,
+    -7822.144,
+    701.844
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "gym_facade_010",
+   "origin": [
+    10969.826,
+    -8668.401,
+    451.886
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "gym_facade"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0001",
+   "origin": [
+    8579.006,
+    -7688.431,
+    427.234
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0002",
+   "origin": [
+    9584.533,
+    -9010.296,
+    680.798
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0003",
+   "origin": [
+    9768.328,
+    -9512.395,
+    441.02
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0004",
+   "origin": [
+    9761.246,
+    -9514.657,
+    640.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0005",
+   "origin": [
+    9592.885,
+    -7601.585,
+    680.798
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0006",
+   "origin": [
+    9279.921,
+    -7786.374,
+    671.111
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0007",
+   "origin": [
+    9263.147,
+    -7763.174,
+    431.758
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0008",
+   "origin": [
+    9135.701,
+    -7766.34,
+    294.69
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0009",
+   "origin": [
+    8881.286,
+    -8378.963,
+    233.822
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0010",
+   "origin": [
+    9675.632,
+    -6854.768,
+    671.111
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0011",
+   "origin": [
+    9673.37,
+    -6852.021,
+    427.969
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0012",
+   "origin": [
+    9506.847,
+    -6848.732,
+    233.822
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0013",
+   "origin": [
+    11616.351,
+    -10620.768,
+    560.28
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0014",
+   "origin": [
+    11132.221,
+    -10538.906,
+    560.28
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0015",
+   "origin": [
+    11179.772,
+    -10541.653,
+    503.26
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0016",
+   "origin": [
+    11567.046,
+    -9801.614,
+    697.523
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0017",
+   "origin": [
+    11192.261,
+    -9063.438,
+    433.615
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0018",
+   "origin": [
+    11300.603,
+    -9313.694,
+    433.615
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0019",
+   "origin": [
+    11278.787,
+    -9214.382,
+    435.625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0020",
+   "origin": [
+    11181.459,
+    -9347.629,
+    425.455
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0021",
+   "origin": [
+    11181.459,
+    -9254.923,
+    640.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0022",
+   "origin": [
+    10446.507,
+    -8123.58,
+    680.798
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0023",
+   "origin": [
+    11584.825,
+    -7882.796,
+    427.234
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0024",
+   "origin": [
+    12016.841,
+    -7824.407,
+    425.784
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0025",
+   "origin": [
+    12019.588,
+    -7822.144,
+    503.26
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0026",
+   "origin": [
+    10919.733,
+    -6456.188,
+    671.111
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0027",
+   "origin": [
+    10948.201,
+    -6433.952,
+    427.234
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0028",
+   "origin": [
+    12264.019,
+    -10512.85,
+    552.102
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0029",
+   "origin": [
+    12266.282,
+    -10519.932,
+    433.421
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0030",
+   "origin": [
+    12179.387,
+    -10665.515,
+    233.822
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0031",
+   "origin": [
+    12782.042,
+    -9569.682,
+    560.28
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0032",
+   "origin": [
+    12773.273,
+    -9427.184,
+    427.234
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0033",
+   "origin": [
+    12711.338,
+    -9210.478,
+    425.784
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0034",
+   "origin": [
+    12714.085,
+    -9210.478,
+    640.0
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0035",
+   "origin": [
+    12171.0,
+    -7824.673,
+    441.02
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0036",
+   "origin": [
+    12257.943,
+    -7891.603,
+    427.234
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_base_0037",
+   "origin": [
+    12171.141,
+    -7690.752,
+    233.822
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_base"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0001",
+   "origin": [
+    8584.551,
+    -7684.16,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0002",
+   "origin": [
+    9573.857,
+    -9008.563,
+    635.804
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0003",
+   "origin": [
+    9776.51,
+    -9493.577,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0004",
+   "origin": [
+    9590.347,
+    -7605.981,
+    618.132
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0005",
+   "origin": [
+    8927.113,
+    -7654.415,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0006",
+   "origin": [
+    9797.179,
+    -6740.143,
+    404.205
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0007",
+   "origin": [
+    10043.742,
+    -6587.557,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0008",
+   "origin": [
+    11613.813,
+    -10619.619,
+    611.867
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0009",
+   "origin": [
+    11070.844,
+    -10894.23,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0010",
+   "origin": [
+    11185.761,
+    -9459.174,
+    641.605
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0011",
+   "origin": [
+    11322.952,
+    -7509.177,
+    618.132
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0012",
+   "origin": [
+    11707.847,
+    -7192.997,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0013",
+   "origin": [
+    10918.603,
+    -6485.452,
+    469.559
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0014",
+   "origin": [
+    10947.071,
+    -6435.082,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0015",
+   "origin": [
+    12158.316,
+    -10635.422,
+    443.92
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0016",
+   "origin": [
+    12751.902,
+    -9516.007,
+    612.234
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0017",
+   "origin": [
+    13008.254,
+    -9421.99,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0018",
+   "origin": [
+    12277.528,
+    -8036.803,
+    451.886
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_glass_0019",
+   "origin": [
+    12480.465,
+    -8296.41,
+    421.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_glass"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0001",
+   "origin": [
+    8577.427,
+    -7709.147,
+    476.539
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0002",
+   "origin": [
+    9786.655,
+    -9505.861,
+    687.99
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0003",
+   "origin": [
+    9628.045,
+    -8903.289,
+    807.696
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0004",
+   "origin": [
+    10347.631,
+    -9668.393,
+    353.538
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0005",
+   "origin": [
+    9179.668,
+    -7377.721,
+    443.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0006",
+   "origin": [
+    8959.216,
+    -8343.013,
+    443.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0007",
+   "origin": [
+    9638.336,
+    -7555.887,
+    697.02
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0008",
+   "origin": [
+    9634.749,
+    -7551.839,
+    805.294
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0009",
+   "origin": [
+    9058.791,
+    -7776.585,
+    261.816
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0010",
+   "origin": [
+    9072.43,
+    -7752.297,
+    264.053
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0011",
+   "origin": [
+    9814.529,
+    -6676.589,
+    617.861
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0012",
+   "origin": [
+    9993.935,
+    -6721.333,
+    433.518
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0013",
+   "origin": [
+    9679.132,
+    -6762.049,
+    264.053
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0014",
+   "origin": [
+    11221.831,
+    -10813.92,
+    443.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0015",
+   "origin": [
+    11677.042,
+    -10621.259,
+    626.407
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0016",
+   "origin": [
+    11679.051,
+    -10528.398,
+    607.536
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0017",
+   "origin": [
+    11239.854,
+    -10550.945,
+    605.072
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0018",
+   "origin": [
+    11970.863,
+    -10791.761,
+    264.053
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0019",
+   "origin": [
+    11147.203,
+    -9130.787,
+    907.253
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0020",
+   "origin": [
+    11427.284,
+    -9536.121,
+    832.77
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0021",
+   "origin": [
+    11171.913,
+    -9447.257,
+    437.056
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0022",
+   "origin": [
+    11348.376,
+    -8961.964,
+    322.726
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0023",
+   "origin": [
+    11299.705,
+    -9307.033,
+    345.213
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0024",
+   "origin": [
+    11277.642,
+    -9356.043,
+    425.648
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0025",
+   "origin": [
+    11722.648,
+    -8903.587,
+    604.384
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0026",
+   "origin": [
+    11816.551,
+    -7770.478,
+    617.861
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0027",
+   "origin": [
+    10597.948,
+    -7974.904,
+    1007.986
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0028",
+   "origin": [
+    11487.911,
+    -7689.833,
+    464.918
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0029",
+   "origin": [
+    11646.727,
+    -7810.761,
+    415.149
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0030",
+   "origin": [
+    12013.726,
+    -7514.429,
+    264.053
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0031",
+   "origin": [
+    10920.248,
+    -6481.228,
+    788.396
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0032",
+   "origin": [
+    10831.918,
+    -6577.962,
+    453.085
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0033",
+   "origin": [
+    12170.854,
+    -10631.35,
+    494.037
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0034",
+   "origin": [
+    12355.709,
+    -10507.575,
+    264.053
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0035",
+   "origin": [
+    12429.584,
+    -10477.673,
+    263.405
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0036",
+   "origin": [
+    12929.014,
+    -9484.182,
+    476.539
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0037",
+   "origin": [
+    12494.575,
+    -9460.117,
+    703.923
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0038",
+   "origin": [
+    12674.478,
+    -9479.86,
+    630.352
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0039",
+   "origin": [
+    12764.341,
+    -9445.309,
+    438.642
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0040",
+   "origin": [
+    12804.065,
+    -9183.171,
+    275.761
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0041",
+   "origin": [
+    12693.861,
+    -9035.973,
+    269.999
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0042",
+   "origin": [
+    12291.329,
+    -8033.641,
+    452.873
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0043",
+   "origin": [
+    12244.62,
+    -8306.251,
+    452.873
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0044",
+   "origin": [
+    12237.684,
+    -7931.2,
+    261.816
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_metal_0045",
+   "origin": [
+    12282.999,
+    -7899.275,
+    264.053
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_metal"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0001",
+   "origin": [
+    9824.703,
+    -9179.186,
+    263.637
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0002",
+   "origin": [
+    9354.89,
+    -7474.415,
+    263.85
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0003",
+   "origin": [
+    10106.59,
+    -6809.238,
+    263.85
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0004",
+   "origin": [
+    10833.64,
+    -10543.98,
+    263.637
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0005",
+   "origin": [
+    11187.299,
+    -9259.444,
+    324.505
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0006",
+   "origin": [
+    10428.747,
+    -6583.661,
+    263.85
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0007",
+   "origin": [
+    12836.181,
+    -9166.877,
+    267.872
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  },
+  {
+   "model": "h2_gymwing_gym_facade_wood_0008",
+   "origin": [
+    12293.779,
+    -8259.809,
+    260.254
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "gym_facade_wood"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": [
+  [
+   "新体育馆·东门",
+   [
+    12174.577144459123,
+    -7610.641217554157,
+    236.3166163141994
+   ],
+   215.0
+  ],
+  [
+   "新体育馆·羽毛球馆",
+   [
+    11723.727408747227,
+    -7554.328972335628,
+    248.76858006042295
+   ],
+   125.0
+  ]
+ ]
+}

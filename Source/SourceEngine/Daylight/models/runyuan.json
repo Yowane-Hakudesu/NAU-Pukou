@@ -1,0 +1,2487 @@
+{
+ "name": "runyuan",
+ "models": [
+  {
+   "name": "sup_ten_000",
+   "verts": 31303,
+   "faces": 11048,
+   "pieces": 0,
+   "hash": "c38c3096bf72091752a117711bedabbaf9bfc2059b6e910b7a066e872837b6d0",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "sup_ten_001",
+   "verts": 31326,
+   "faces": 11047,
+   "pieces": 0,
+   "hash": "5e9b5bbbb4eec6fe08a872a59dd629ef0fcc254eb347e6ca5e251701ec1517aa",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "sup_ten_002",
+   "verts": 31320,
+   "faces": 11024,
+   "pieces": 0,
+   "hash": "a827df6264dc10d6641d0f7dacf32be64d889eda46c25d8dc19a77c7a600d8db",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "sup_ten_003",
+   "verts": 32016,
+   "faces": 11047,
+   "pieces": 0,
+   "hash": "1e7d064e826c80cb48718f252117350e6cf05e1926dc9258088b99e5d3360959",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "sup_ten_004",
+   "verts": 260,
+   "faces": 114,
+   "pieces": 0,
+   "hash": "67894204454ea5fbded892a521c541fe3ed18a04a477c0aa4523f7273d6eeee4",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "624f7fee581d09a7c6619b4fb71a4cc31191abbbe984c7da88f740b7c5ada257",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "7f0f31c42c1d2b0b499068e36631a8bf92ff33451f0c19e70ea1b412a296398f",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "5af2b25589d4cc49cf48916486b76745685af020f7304742b0ab843932f6c4c9",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "35380d6f28478d2cafba855b612727af8eadbb2d37f6cded8d42fb27def9364c",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "b49f1506610ed61e1f9c3ed16f6e3d2bcf22c9fb3c1eced6318a626537f719b4",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "06690b6949a8421b6aba3502f3670052bf3d3ab325de9b56e7ff22835fb86aa0",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "a8022a2647828e6093ee8c36ab12a61286c8fb272a20659dea920514ab641cfd",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 34,
+   "hash": "b992475b28c35aae303ceb8294afe63459cb94d133b1df3d5c22c2d4543f800d",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "200669f7c774d07281a282bff8d7927b1b356d50484c55e1433706fb4d5be7e8",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 21,
+   "hash": "4b58e5f73a7d5ada169f3e7ccc0812e9daa1d44aa00928523244e10910018319",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_base_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "d556f5a9bcdb278f62451d1fbee04abe45e7d38944fb3d02308dbab0f700f67d",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "495f32f54b98211536831dbddd1e4a1d053575ad77b66a6e633c388d56923864",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "59553dbc1922a471a790b05bf339a4f047500c55a1e131d1380effbefe725231",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 37,
+   "hash": "77c1c6b8886d3ca986ec01cd3cfdc9d2c6ab38c25133eda125f6656081cb0bb4",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "e0b54fda5cf425ad622e475a72860470bb622da05466ff6eda73244a50131ad1",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "3d6fe8ab74f4efd4a7547d46da2fcefe1eba648227482866775d91dbd3db92c9",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 14,
+   "hash": "237cdf5b0271a2bf38c6f701b3e1422a9b1e5700c07cbadfd77635d8c66cb99c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_glass_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "85bd397b46a25a7e1a93266cc5a6496a76a84fd9ceb665c4119e975a23eda764",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "23879ed0792ccf503406ea333fe79767086a5c05b54ab1ea01939ea78c093e27",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "3a4757b746d17efe00603c743b668bc449a11d5b06d783dda151bbacd7c1bee4",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8f400f03ed7ccfcf72d2110c593c2f8ad0f59113456cd8ecdf8dafc5f4aee02d",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "4064eca8d262b9fed27ebe5a22ed7b00bb6027cfa781ab1eb82bcf8cee306cd3",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "79ae187f1b240aa2d021e3aead9759bf083130e9c8dc268201142802d66aad5d",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "97830b5777a6ef19c92bd0b41a762675fb7b8a3295c64148aa52e493d71a9eb5",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "fb650e02bf0bdf56ded2ce9436d1e2d7dfddc40a477892110e3b6025561438f8",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "61d2842382f012cdb4ee773f1c4134765e2198e868336629be2b0a3c3375f66c",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "1a18a80a8f9c5193086d183a76d629af45f41a5c8e55d8e5191c0a11bf787a5f",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8ceb0a5f75883a56cefbb2e7c314a6224ab92b9f5ca84e424d8c6772da584001",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0011",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "1de12c265a77d01a75ffcc37fa893eccde4e370fa8bbafdaf61b6fa420dd5ca6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0012",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "9a3a4df99c89897f99f8d5fbfb45cda2aa733c692775866a008b58716f3e0fcb",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0013",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "33c24b1871c12f2409b0d3b01bbb4c2cfb26b9573a93c45a130d47bffdf6ea9e",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0014",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "7b548d1d071db3c9c7485fcdb6e55dc5248638671c4a0b58ed01b4f4fc9f15b4",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0015",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "5b74e600ab9b97db50b337be2e58236dc2ccee1397aff6e2a6d6226c3f9cc3b9",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0016",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "7555191e280ee14aaadf63de67a8ee9961578e8255029b23746565d115297911",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0017",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "7956c82fddefebdbb4a2b58afdd69fa234f078f5fd93af6f933f529f0419edb3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0018",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 22,
+   "hash": "5e67192d1e628e1e8d5a781267698662bc8e763150cd06cb34a8bff5a8d86455",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0019",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "ac68f83a53925525fdac71b8a76ccd592710fb9dc659f368c6d6a486409a3091",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0020",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "fdc07335b86ae8b6f6129a4dd7b3ee691ce47f42e2131e08eeda9a48372ba202",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0021",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "3c4dc919e89cf38a918ad5db5809a84af2858a2ccc84626512a7c56c4da777f5",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_metal_0022",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "81e92cc9da5d2ad35471af474a45bb2ee3687c15729cb78b52219cf3c2ed9d95",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "42f92a38014b692ded6d4346ed6b92a639b32ea1bf5942e595586c9db5d8b9cb",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_ten_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "186232561c7129eac79b016d46ee2b49d4d46d69fff836982ad9d3f3fad95a12",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "sup_nine_000",
+   "verts": 22510,
+   "faces": 8078,
+   "pieces": 0,
+   "hash": "b3b44b59354b6eb8bc3b8531efebd4023b6bb56ddca1dbef2fc7af9e66f7ca76",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_nine_001",
+   "verts": 23041,
+   "faces": 8054,
+   "pieces": 0,
+   "hash": "77464d01b409e17ea337ca18b412170b6726689657420f0398cc585bc25868f6",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "sup_nine_002",
+   "verts": 23002,
+   "faces": 8078,
+   "pieces": 0,
+   "hash": "beb30661b11ab3127bbc4857e30a292d33022035415d2c0ba5605da569c01c70",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "sup_nine_003",
+   "verts": 152,
+   "faces": 88,
+   "pieces": 0,
+   "hash": "4b8dfe565dab1dc64b1dcc9564e94d69439a9256ab90de204cb01f251573a222",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 14,
+   "hash": "7e61f2b28683d5403163f9275c87045dde5658fa702cfdb3e14fd2922a6a8bed",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "7fa4acbf905f6c6097c1b7f02ea8db2b8a5326aabe2564a7b96e919ce7fe9e05",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "86fab04ab5534a6f1f593373ffae2478014ac628260833ce005327c7422b28e1",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "1d9179c9673b0ab84d9e1b0016b17bc4bff19fb4eeeda00dc37b7a16a6a51524",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "15793a5209db674c1f71107e9303850666fa111a3a6ea7d5773580ac221f98c4",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_base_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 25,
+   "hash": "0285bf5eb1f99c1da7cfa22cbfef1dea23c7b8af1db249faeca237281133897b",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_glass_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "e7289fd17f2c7c928cef9f5f043edff55a44ad894866fe853bf37c15e1d61bdd",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_glass_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "8a88d9de53143e1c3fc97c603285a70c0d3a2ba2674bef96a5e60ac907fabd5d",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_glass_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "812521b116e700f83dd5f083dee0db731ac843f5333004c454e5fd55ca8f8768",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_glass_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "477235f73b0ea655e52026d23672df51fce3c19187a2ff7f883bbe7c060f6403",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_glass_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "d7c72e5ef65cfe9e113e322618bab3dfcf87406433a038588e8224cdfd08997c",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_glass_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 34,
+   "hash": "893dde29056a9853487e6dba76caa54510a81bd113e12ce34d10feacc282db91",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "faacc9994b5ef63f7a05255e7c832f83a4f5601bb96e2f53d900f0a6c893b842",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "a796a8f8bd42b458e8af05a1e348a57b28e9ffa13b97aafccfaa13da619b1837",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 35,
+   "hash": "da86e293de3eb0e3b6c47c58b10dc9f51cef8bba4798c5520d24d81b8fa0494a",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "795ebb0367a32421cb199c2d2bdf010e56c94a86b231334b0082b25a159c0ddd",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "8f5a18722cf2eddb7ea750625e2c09cf878a01b9305a19681caca51bff2a6e59",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "d09f17501b3e882101bf2a216fc1caf6125dbf64339762bd6854ec133ae2d832",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "5aec9fe8a1d3176d98f27c027b7e09579241c01be8a477e32dfd63e0096fd0ad",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "a8fe5689199f28da9fc0b7d70b2eeb5a8b48117ed1bd9a981c7baece0e46e649",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0009",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "a6fe74d46ae1ef9289497c886b75dac917c16ae1ad9da3a25fa6dc1acdaf21c0",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_metal_0010",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 40,
+   "hash": "5ef29b308795b0cb65311feb20f624ec9179b9cc72cd36f04d9de773a722765e",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 46,
+   "hash": "34f1336757d0618ca762ab00cd6222e05c28dccf365022c8635113597478d93f",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 10,
+   "hash": "574625e8ba88be0c3fb027195e014751c4fd94b7c20005da36a87f0231e87400",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 23,
+   "hash": "744d8ad4f4d0fccce4a1ac291fb1f13f95f11e1a1af04a953578b492328f6f06",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_wood_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "4bdac3111eb25c42b93a58eb4931a9c05553859066b3ff5ae6f198019172f555",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_wood_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 10,
+   "hash": "950fc5eeac9c438ef07920636a9c7000f2f841d86af2ca35411ff311844968f2",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_nine_wood_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "f0177efe5c719e8cefc96d529f0578a654e34c989ac7a85adfed122f263f0778",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "sup_post_000",
+   "verts": 23337,
+   "faces": 7951,
+   "pieces": 0,
+   "hash": "f5d7ea536e8058e49adbbda50324713b5def9a74e5bd39263ce72fcc08ec6473",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_post_001",
+   "verts": 23272,
+   "faces": 7943,
+   "pieces": 0,
+   "hash": "d32273d7d3722a1a060f305f35dae3a42c8049c2b168f2ebf3ac02c889336002",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "2991521458d00c05f86e54f21ded01acd830c68d557eb9837d4d8f5950b2fb26",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "ec7b78e8a84f2fd6ce00483efbf0289728f470a797cd366d495caf5069875853",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 26,
+   "hash": "5657e82b5a6dfd4f8910d2bff6c6982a98e8b3d96d061cc1554a6f320b4c0901",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 8,
+   "hash": "3bd873eac316d9f123beadcd9a37f43b6ad9b541b1093db508dbe999e12c8605",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_glass_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "80c17da696fe93477d59e6a62ca7c4c79becfdb1cefae92584f1d7bf667fa1ff",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_glass_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "a0447e401d516b54c72eee804e17667b4564511e1b003c5546c28318af1a411f",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_glass_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 9,
+   "hash": "c16adac63a880253e16b53b1dcec569052a0b38c84304e0ebaaea12e98631b88",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_glass_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 7,
+   "hash": "5e1046e8c0847b581cd3f52fe7e736c69895cf281ff7f3eb2748bf295c2ec5c4",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "4b20f221317610c9dbb34f57339fd8f0e7a654f696cbb5eb3c21fed137849eab",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "b17162a2a56afe72acc631d58f2138a95a52a0bda17cc35e9803516dea69d6d3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 32,
+   "hash": "531d80b06a3d0272d94ef948e945766ba3bbdea85f3809bcc313365faa307dbb",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_metal_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "242df2be2bf9cdd9cb5e91a68fcbfe056bd87259b8531754a13830b8989a6f5c",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_metal_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 26,
+   "hash": "b10b729a4a217aa9963be28f55ae901c1b6b75e235a96c8fdd779f7c50c5cc2a",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_metal_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "896791fbf7b07b3bf465936ad0f4badeec730fe361de96d8aedd11f553618913",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 10,
+   "hash": "d1d2fd26766eb55accee2bd62d14c28a0c93a1ab38ead5bd139ff7ae3cf510cc",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "7617415cfcdae3128b26ac679f3324c3377bb59d3c78be70a1cd4c26f74b40d9",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "f3b422cd69c1da34064f809367da3e3d95e7c6b49fb2044910aa5ddae47adecf",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "41dd5568fe6596ae180b6ae4c20389b43130e85d1734b460ee2675e8dcf797d3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "85a1f80232b797e1066efaec0514b55d6a1d4df132c95f0a113634a265eae348",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "65382d3408b3343056df4b4b57e0589b4a24194b9ed4239173b6ad1c6716e23a",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0007",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 12,
+   "hash": "6c99a45c599d9af579a2f84c14f8ead9817e6a28022060b987cd817b366ab083",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_runyuan_sup_post_wood_0008",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "575e84f3935f10d2cb8254fa4b30e1a372f023a80b517d81c2b70b3c687d783a",
+   "err": 0.0,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "sup_ten_000",
+   "origin": [
+    -12877.701,
+    12487.731,
+    622.424
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ten"
+  },
+  {
+   "model": "sup_ten_001",
+   "origin": [
+    -12394.1,
+    12878.959,
+    624.087
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ten"
+  },
+  {
+   "model": "sup_ten_002",
+   "origin": [
+    -12394.1,
+    12878.959,
+    622.734
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ten"
+  },
+  {
+   "model": "sup_ten_003",
+   "origin": [
+    -12394.1,
+    13015.973,
+    622.424
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ten"
+  },
+  {
+   "model": "sup_ten_004",
+   "origin": [
+    -12411.315,
+    12952.256,
+    617.552
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_ten"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0001",
+   "origin": [
+    -12399.353,
+    12882.363,
+    385.218
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0002",
+   "origin": [
+    -12399.353,
+    12882.363,
+    505.484
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0003",
+   "origin": [
+    -12394.1,
+    12878.959,
+    689.17
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0004",
+   "origin": [
+    -12402.474,
+    12716.152,
+    617.455
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0005",
+   "origin": [
+    -12456.407,
+    12914.742,
+    518.671
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0006",
+   "origin": [
+    -12463.359,
+    12954.101,
+    578.146
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0007",
+   "origin": [
+    -12715.602,
+    12615.366,
+    532.235
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0008",
+   "origin": [
+    -12715.602,
+    12615.366,
+    739.046
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0009",
+   "origin": [
+    -11807.001,
+    13484.509,
+    621.651
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0010",
+   "origin": [
+    -11716.244,
+    13003.159,
+    617.455
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_base_0011",
+   "origin": [
+    -11760.612,
+    12766.23,
+    378.141
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_base"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0001",
+   "origin": [
+    -12502.073,
+    12825.023,
+    446.685
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0002",
+   "origin": [
+    -12477.107,
+    12864.85,
+    574.859
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0003",
+   "origin": [
+    -12455.393,
+    12824.703,
+    617.552
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0004",
+   "origin": [
+    -11891.375,
+    12674.669,
+    373.694
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0005",
+   "origin": [
+    -11863.006,
+    13502.36,
+    338.543
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0006",
+   "origin": [
+    -11705.949,
+    12873.551,
+    623.952
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_glass_0007",
+   "origin": [
+    -11760.612,
+    12766.23,
+    373.694
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0001",
+   "origin": [
+    -12846.774,
+    12802.785,
+    340.747
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0002",
+   "origin": [
+    -12279.509,
+    13200.43,
+    340.747
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0003",
+   "origin": [
+    -12479.913,
+    12985.051,
+    353.431
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0004",
+   "origin": [
+    -12399.102,
+    13126.446,
+    415.246
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0005",
+   "origin": [
+    -12479.913,
+    13002.931,
+    471.608
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0006",
+   "origin": [
+    -12399.102,
+    13126.446,
+    533.424
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0007",
+   "origin": [
+    -12479.913,
+    13002.931,
+    589.786
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0008",
+   "origin": [
+    -12451.244,
+    13090.073,
+    651.601
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0009",
+   "origin": [
+    -12479.913,
+    13002.931,
+    707.964
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0010",
+   "origin": [
+    -12477.283,
+    13071.841,
+    769.779
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0011",
+   "origin": [
+    -12479.913,
+    13002.931,
+    826.141
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0012",
+   "origin": [
+    -12503.322,
+    13053.608,
+    887.956
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0013",
+   "origin": [
+    -12478.559,
+    12968.769,
+    622.385
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0014",
+   "origin": [
+    -12698.477,
+    12592.932,
+    656.261
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0015",
+   "origin": [
+    -12327.339,
+    12699.152,
+    618.886
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0016",
+   "origin": [
+    -12298.945,
+    12584.679,
+    469.782
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0017",
+   "origin": [
+    -12653.381,
+    12547.368,
+    705.944
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0018",
+   "origin": [
+    -12329.386,
+    12652.558,
+    586.808
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0019",
+   "origin": [
+    -11847.337,
+    13478.354,
+    588.897
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0020",
+   "origin": [
+    -11797.77,
+    13473.072,
+    884.437
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0021",
+   "origin": [
+    -11726.414,
+    12700.54,
+    328.778
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_metal_0022",
+   "origin": [
+    -11760.612,
+    12766.23,
+    373.482
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_wood_0001",
+   "origin": [
+    -11809.275,
+    12739.992,
+    285.583
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_ten_wood_0002",
+   "origin": [
+    -11766.295,
+    12764.234,
+    323.326
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_ten_wood"
+  },
+  {
+   "model": "n2_prop_car1_1000",
+   "origin": [
+    -12344.8703,
+    12346.5535,
+    265.1562
+   ],
+   "yaw": 123.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "润园院落"
+  },
+  {
+   "model": "n2_prop_car2_1000",
+   "origin": [
+    -12204.7463,
+    12445.3774,
+    265.1595
+   ],
+   "yaw": 127.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "润园院落"
+  },
+  {
+   "model": "n2_prop_bike_1000",
+   "origin": [
+    -13192.6141,
+    12634.4756,
+    266.7972
+   ],
+   "yaw": 103.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "润园院落"
+  },
+  {
+   "model": "n2_prop_bike_1000",
+   "origin": [
+    -13168.2544,
+    12651.5324,
+    266.9182
+   ],
+   "yaw": 101.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "润园院落"
+  },
+  {
+   "model": "n2_prop_bike_1000",
+   "origin": [
+    -13143.8946,
+    12668.5893,
+    266.7657
+   ],
+   "yaw": 99.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "润园院落"
+  },
+  {
+   "model": "sup_nine_000",
+   "origin": [
+    -12763.968,
+    12705.974,
+    597.172
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_nine"
+  },
+  {
+   "model": "sup_nine_001",
+   "origin": [
+    -11587.018,
+    12460.972,
+    597.172
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_nine"
+  },
+  {
+   "model": "sup_nine_002",
+   "origin": [
+    -11587.018,
+    12859.517,
+    597.172
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_nine"
+  },
+  {
+   "model": "sup_nine_003",
+   "origin": [
+    -12432.097,
+    11946.191,
+    618.112
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_nine"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_base_0001",
+   "origin": [
+    -12372.492,
+    12115.314,
+    606.763
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_base"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_base_0002",
+   "origin": [
+    -12485.477,
+    12030.989,
+    677.201
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_base"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_base_0003",
+   "origin": [
+    -12358.335,
+    12600.878,
+    284.79
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_base"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_base_0004",
+   "origin": [
+    -12145.245,
+    12281.826,
+    606.763
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_base"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_base_0005",
+   "origin": [
+    -11587.018,
+    12460.973,
+    597.172
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_base"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_base_0006",
+   "origin": [
+    -11681.829,
+    12639.505,
+    677.201
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_base"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_glass_0001",
+   "origin": [
+    -12453.183,
+    12013.908,
+    605.486
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_glass_0002",
+   "origin": [
+    -12432.097,
+    11946.191,
+    677.201
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_glass_0003",
+   "origin": [
+    -11902.936,
+    12015.729,
+    611.306
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_glass_0004",
+   "origin": [
+    -11520.778,
+    12244.972,
+    913.189
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_glass_0005",
+   "origin": [
+    -11486.999,
+    12753.282,
+    611.306
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_glass_0006",
+   "origin": [
+    -10993.719,
+    12811.332,
+    617.745
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0001",
+   "origin": [
+    -12390.947,
+    12141.326,
+    724.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0002",
+   "origin": [
+    -12390.947,
+    12158.078,
+    631.512
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0003",
+   "origin": [
+    -12169.457,
+    12232.506,
+    613.994
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0004",
+   "origin": [
+    -11598.339,
+    12718.594,
+    618.112
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0005",
+   "origin": [
+    -11794.792,
+    12505.09,
+    724.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0006",
+   "origin": [
+    -11681.168,
+    12618.687,
+    729.639
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0007",
+   "origin": [
+    -11567.545,
+    12715.0,
+    703.613
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0008",
+   "origin": [
+    -11340.297,
+    12857.368,
+    724.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0009",
+   "origin": [
+    -11113.05,
+    13016.488,
+    724.65
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_metal_0010",
+   "origin": [
+    -11534.907,
+    12932.506,
+    607.401
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_wood_0001",
+   "origin": [
+    -12682.135,
+    12073.121,
+    373.322
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_wood_0002",
+   "origin": [
+    -12681.385,
+    12039.231,
+    401.204
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_wood_0003",
+   "origin": [
+    -12985.085,
+    12618.705,
+    382.627
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_wood_0004",
+   "origin": [
+    -12991.166,
+    12595.115,
+    456.895
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_wood_0005",
+   "origin": [
+    -12130.507,
+    13603.357,
+    362.696
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_nine_wood_0006",
+   "origin": [
+    -12130.507,
+    13613.453,
+    435.737
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_nine_wood"
+  },
+  {
+   "model": "sup_post_000",
+   "origin": [
+    -13485.265,
+    13509.074,
+    426.841
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_post"
+  },
+  {
+   "model": "sup_post_001",
+   "origin": [
+    -12857.418,
+    13566.493,
+    486.466
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_post"
+  },
+  {
+   "model": "h2_runyuan_sup_post_base_0001",
+   "origin": [
+    -13703.303,
+    13475.362,
+    446.743
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_base"
+  },
+  {
+   "model": "h2_runyuan_sup_post_base_0002",
+   "origin": [
+    -13647.542,
+    13856.241,
+    327.889
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_base"
+  },
+  {
+   "model": "h2_runyuan_sup_post_base_0003",
+   "origin": [
+    -13386.588,
+    13628.11,
+    375.299
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_base"
+  },
+  {
+   "model": "h2_runyuan_sup_post_base_0004",
+   "origin": [
+    -13387.661,
+    13701.065,
+    399.217
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_base"
+  },
+  {
+   "model": "h2_runyuan_sup_post_glass_0001",
+   "origin": [
+    -13727.197,
+    13556.848,
+    335.546
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_post_glass_0002",
+   "origin": [
+    -13817.172,
+    13685.347,
+    335.546
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_post_glass_0003",
+   "origin": [
+    -13312.702,
+    13528.69,
+    396.529
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_post_glass_0004",
+   "origin": [
+    -13291.196,
+    13895.365,
+    452.602
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_glass"
+  },
+  {
+   "model": "h2_runyuan_sup_post_metal_0001",
+   "origin": [
+    -13690.009,
+    13490.052,
+    389.878
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_post_metal_0002",
+   "origin": [
+    -13674.886,
+    13683.998,
+    444.365
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_post_metal_0003",
+   "origin": [
+    -13289.132,
+    13524.582,
+    433.91
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_post_metal_0004",
+   "origin": [
+    -13492.448,
+    13631.171,
+    565.907
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_post_metal_0005",
+   "origin": [
+    -13272.209,
+    13768.783,
+    433.914
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_post_metal_0006",
+   "origin": [
+    -13092.366,
+    13911.312,
+    565.907
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_metal"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0001",
+   "origin": [
+    -13926.711,
+    13781.566,
+    369.186
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0002",
+   "origin": [
+    -13912.167,
+    13767.022,
+    446.573
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0003",
+   "origin": [
+    -12941.371,
+    13281.477,
+    341.182
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0004",
+   "origin": [
+    -12697.976,
+    13469.288,
+    452.272
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0005",
+   "origin": [
+    -12650.945,
+    13415.572,
+    546.341
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0006",
+   "origin": [
+    -12981.094,
+    13872.631,
+    387.683
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0007",
+   "origin": [
+    -12464.308,
+    13774.899,
+    435.675
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  },
+  {
+   "model": "h2_runyuan_sup_post_wood_0008",
+   "origin": [
+    -12386.162,
+    13745.746,
+    450.572
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_post_wood"
+  }
+ ],
+ "lights": [
+  {
+   "origin": [
+    -11874.1319328147,
+    12747.263533951413,
+    425.1069486404833
+   ],
+   "value": "237 245 254 103",
+   "distance": 278
+  },
+  {
+   "origin": [
+    -13373.738967438363,
+    13698.14700960992,
+    373.7909365558912
+   ],
+   "value": "250 251 251 114",
+   "distance": 397
+  }
+ ],
+ "extra": [],
+ "qa": [
+  [
+   "润园 · 10 站连廊",
+   [
+    -12169.000296770528,
+    13210.112365295194,
+    627.1999999999999
+   ],
+   215.0
+  ],
+  [
+   "菜鸟驿站 · 润园",
+   [
+    -13650.99941143579,
+    13273.678340972652,
+    269.1480362537764
+   ],
+   35.0
+  ]
+ ]
+}

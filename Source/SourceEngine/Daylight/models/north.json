@@ -1,0 +1,911 @@
+{
+ "name": "north",
+ "models": [
+  {
+   "name": "sup_run_000",
+   "verts": 11495,
+   "faces": 4356,
+   "pieces": 0,
+   "hash": "08afa8b7f46730e800474f2e2fd2d3a98256bdc53ff825a3a4c553e2e0a772b1",
+   "err": 0.0029,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "496afc38ce1d10a0ceb5c61673ba77c4db11d73ec154af64823e7c8707da9724",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 4,
+   "hash": "64e3ba12de15e0eb478479d7ba43e7a208e8fbba37ba702e22416ae00c89fe8d",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 48,
+   "hash": "fe6d1015db595f58ff9fd5be4b173cf0d74bab22c4b55a73361d381dc00273b1",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 32,
+   "hash": "955f05209d35626e2db532bd10d765438a6e280927839fea6e6b47a83a04bbd3",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 16,
+   "hash": "afb65d8b467cfcace80907e7d5b8d00bf092c7c1e4c7969376f253cf00d2eb80",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_base_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 16,
+   "hash": "742495138a80221223b26aa33f7d391218f8d41dae7e035ad49e2fbe5d663e3b",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 46,
+   "hash": "f98068912217c86d9c72d7a7741a827d6a52b02ed0463eafb0e6262ffccd0b74",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 6,
+   "hash": "9c46d2c0d65778c77f5a75de4f794f7463c65921235438582b8128ad7b0dc0ce",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 15,
+   "hash": "35ba7392c058316af43677dcf390880ed2562eb0df9a033f21242927e81c7cdd",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_run_wood_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 3,
+   "hash": "df5ba0e8b89d6b5b86efe1a69cccc5ccb35bacc3acc38eaf16295cdb3d9d9a50",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "sup_gate_000",
+   "verts": 27121,
+   "faces": 9758,
+   "pieces": 0,
+   "hash": "eceecf3cc9bd137d1fe46d0feafa5498bc208cdd745f8553b17fd46c6cce0776",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_gate_001",
+   "verts": 27843,
+   "faces": 9766,
+   "pieces": 0,
+   "hash": "b39fe75d64d41c11ed06ebfd546324276205fe411bf382bf15a87e1b839013c6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_gate_002",
+   "verts": 27321,
+   "faces": 9773,
+   "pieces": 0,
+   "hash": "12fd190521f6e63db61b35ee3930e80f74b7fc60fdaf890f5252e6537e405620",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "sup_gate_003",
+   "verts": 64,
+   "faces": 24,
+   "pieces": 0,
+   "hash": "d3be3d5a03efa4fbb4215282c8d5cf396924bf53c22997f3ee279d71555f969f",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_base_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "a936cd03bd0109c415d010f875e7de6fd3078d0c7e70a20341a1b6ca3a1e6419",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_base_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 18,
+   "hash": "a6bba800f836a559575d7e1f207d2e682bd85764abe17ee9cff1347e8a1b8969",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_base_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 1,
+   "hash": "40c751972aa715a889c925f6281fa9751f2b2f1dc04543c18b271a9ddbbc2313",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_base_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 18,
+   "hash": "8b1306257dcfe71ad9c3ad3480709d16fac52a17b27be9bac425afd882c04d7b",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_base_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "91795f3ab3a32b7202852a82af49f26f25c7d8386d6ccc937614eeae3df73deb",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_metal_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "47783d38c0e938ddc53d1ef87f496f975c658de630035c57a74080b8cba63e64",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_metal_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 41,
+   "hash": "8c071c555968a893279d6c0fdfb636646e5da23893404c036835e519ef8e36ec",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_metal_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 5,
+   "hash": "4eea2640dea821e29df422e64ce35ff5e2948317efe3b01ab86ca1f615652286",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_wood_0001",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "775bb97c4d528e992585e35e4552f2eb36e602d1ec79bcf95e17ce89f3824bf3",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_wood_0002",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 36,
+   "hash": "13b3e5011afb88ab63b6fe9087d433ba7bd75db1a9a214eecdd34faefdb58d85",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_wood_0003",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 2,
+   "hash": "482027d96936f7cbd07e10a9b645f0c91f759fd63dd70a8e91c3e5b48de6934e",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_wood_0004",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 54,
+   "hash": "608d98e59a0db3e1543ecb0bd4e5326a81c642cb9784e76dd9b40b0b55d074f6",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_wood_0005",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 51,
+   "hash": "81ccdacec96cc3472ce35ceb1ef03a0a7d9db0fb6e0a3c915e6bbb5cd86ac4ad",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "h2_north_sup_gate_wood_0006",
+   "verts": 24,
+   "faces": 8,
+   "pieces": 13,
+   "hash": "a7b8b84a853e42af898b65ca3f9a068136d314a7337b8737f482f941503d4538",
+   "err": 0.0002,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "n2_prop_car1_1000",
+   "origin": [
+    -14617.6725,
+    13489.0189,
+    271.889
+   ],
+   "yaw": -37.00244,
+   "pitch": -1.3731,
+   "roll": 6.04734,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_car4_1000",
+   "origin": [
+    -14335.2075,
+    13247.304,
+    266.5658
+   ],
+   "yaw": 136.87027,
+   "pitch": -0.1502,
+   "roll": 0.72358,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_car0_1000",
+   "origin": [
+    -14049.0239,
+    12979.3007,
+    266.0506
+   ],
+   "yaw": -43.11376,
+   "pitch": -0.17811,
+   "roll": -0.15049,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_car4_1000",
+   "origin": [
+    -13796.8141,
+    12716.1731,
+    267.4094
+   ],
+   "yaw": 128.78688,
+   "pitch": -0.04484,
+   "roll": -0.00403,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -14855.5541,
+    13419.0099,
+    267.2233
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -14664.7326,
+    13275.1564,
+    267.1949
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -14477.9492,
+    13100.7615,
+    266.5012
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -14221.1049,
+    12860.0871,
+    267.1204
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -13995.679,
+    12631.4013,
+    267.0806
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -13771.5061,
+    12352.1911,
+    266.1786
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -13711.0262,
+    11924.8808,
+    263.8628
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_pathpole_1000",
+   "origin": [
+    -13477.6259,
+    11596.5438,
+    259.0613
+   ],
+   "yaw": -44.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "文心路北段"
+  },
+  {
+   "model": "n2_prop_campusvan_1000",
+   "origin": [
+    -15851.9893,
+    14291.8597,
+    394.8825
+   ],
+   "yaw": 215.21,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "狮山路"
+  },
+  {
+   "model": "n2_prop_car2_1000",
+   "origin": [
+    -15094.3122,
+    14923.8979,
+    386.5605
+   ],
+   "yaw": 215.21,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "狮山路"
+  },
+  {
+   "model": "n2_prop_car3_1000",
+   "origin": [
+    -15403.6712,
+    14703.7897,
+    394.8825
+   ],
+   "yaw": 215.21,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "狮山路"
+  },
+  {
+   "model": "n2_prop_car1_1000",
+   "origin": [
+    -14593.356,
+    14908.3827,
+    376.5516
+   ],
+   "yaw": 35.21,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "狮山路"
+  },
+  {
+   "model": "sup_run_000",
+   "origin": [
+    -10261.93,
+    11837.8,
+    392.157
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_run"
+  },
+  {
+   "model": "h2_north_sup_run_base_0001",
+   "origin": [
+    -13585.8,
+    12608.05,
+    314.317
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_base"
+  },
+  {
+   "model": "h2_north_sup_run_base_0002",
+   "origin": [
+    -14170.368,
+    13237.969,
+    311.898
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_base"
+  },
+  {
+   "model": "h2_north_sup_run_base_0003",
+   "origin": [
+    -9859.476,
+    11964.079,
+    271.565
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_base"
+  },
+  {
+   "model": "h2_north_sup_run_base_0004",
+   "origin": [
+    -7190.128,
+    10538.208,
+    205.245
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_base"
+  },
+  {
+   "model": "h2_north_sup_run_base_0005",
+   "origin": [
+    -8092.444,
+    11298.349,
+    233.668
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_base"
+  },
+  {
+   "model": "h2_north_sup_run_base_0006",
+   "origin": [
+    -5576.16,
+    11314.992,
+    195.77
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_base"
+  },
+  {
+   "model": "h2_north_sup_run_wood_0001",
+   "origin": [
+    -14171.113,
+    12634.024,
+    399.857
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_wood"
+  },
+  {
+   "model": "h2_north_sup_run_wood_0002",
+   "origin": [
+    -13971.484,
+    12473.455,
+    475.165
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_wood"
+  },
+  {
+   "model": "h2_north_sup_run_wood_0003",
+   "origin": [
+    -14731.544,
+    13326.684,
+    383.373
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_wood"
+  },
+  {
+   "model": "h2_north_sup_run_wood_0004",
+   "origin": [
+    -14884.625,
+    13404.368,
+    444.757
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_run_wood"
+  },
+  {
+   "model": "sup_gate_000",
+   "origin": [
+    -15383.34,
+    13729.933,
+    497.462
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_gate"
+  },
+  {
+   "model": "sup_gate_001",
+   "origin": [
+    -15590.085,
+    14444.297,
+    527.249
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_gate"
+  },
+  {
+   "model": "sup_gate_002",
+   "origin": [
+    -14904.274,
+    14716.83,
+    516.137
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_gate"
+  },
+  {
+   "model": "sup_gate_003",
+   "origin": [
+    -15141.55,
+    14116.718,
+    462.405
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "sup_gate"
+  },
+  {
+   "model": "h2_north_sup_gate_base_0001",
+   "origin": [
+    -15448.367,
+    13982.967,
+    386.831
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_base"
+  },
+  {
+   "model": "h2_north_sup_gate_base_0002",
+   "origin": [
+    -15287.083,
+    13978.579,
+    369.808
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_base"
+  },
+  {
+   "model": "h2_north_sup_gate_base_0003",
+   "origin": [
+    -15147.315,
+    13818.044,
+    290.204
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_base"
+  },
+  {
+   "model": "h2_north_sup_gate_base_0004",
+   "origin": [
+    -14654.873,
+    14566.177,
+    321.256
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_base"
+  },
+  {
+   "model": "h2_north_sup_gate_base_0005",
+   "origin": [
+    -14374.177,
+    14764.259,
+    355.69
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_base"
+  },
+  {
+   "model": "h2_north_sup_gate_metal_0001",
+   "origin": [
+    -15249.758,
+    13879.788,
+    354.233
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_metal"
+  },
+  {
+   "model": "h2_north_sup_gate_metal_0002",
+   "origin": [
+    -15443.074,
+    13959.641,
+    403.161
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_metal"
+  },
+  {
+   "model": "h2_north_sup_gate_metal_0003",
+   "origin": [
+    -14654.873,
+    14566.177,
+    375.207
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_metal"
+  },
+  {
+   "model": "h2_north_sup_gate_wood_0001",
+   "origin": [
+    -15500.908,
+    13964.972,
+    472.537
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_wood"
+  },
+  {
+   "model": "h2_north_sup_gate_wood_0002",
+   "origin": [
+    -15469.836,
+    13969.639,
+    470.54
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_wood"
+  },
+  {
+   "model": "h2_north_sup_gate_wood_0003",
+   "origin": [
+    -15471.534,
+    14152.561,
+    534.045
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_wood"
+  },
+  {
+   "model": "h2_north_sup_gate_wood_0004",
+   "origin": [
+    -15396.455,
+    14652.459,
+    522.812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_wood"
+  },
+  {
+   "model": "h2_north_sup_gate_wood_0005",
+   "origin": [
+    -15239.824,
+    14956.566,
+    503.245
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_wood"
+  },
+  {
+   "model": "h2_north_sup_gate_wood_0006",
+   "origin": [
+    -14892.487,
+    15210.829,
+    560.687
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 6,
+   "src": "sup_gate_wood"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": [
+  [
+   "北门",
+   [
+    -15397.209246967144,
+    14159.41662388299,
+    399.0429003021148
+   ],
+   -54.79
+  ]
+ ]
+}

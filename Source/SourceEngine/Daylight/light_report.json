@@ -1,0 +1,22 @@
+{
+ "ldr": {
+  "direct_peak_delta": 0.0,
+  "world_lights": 100,
+  "bytes": 1336320,
+  "nonzero": 334080,
+  "mean_before": 342.5445861816406,
+  "mean_after": 342.6747741699219,
+  "p99_before": 420.6666564941406,
+  "p99_after": 421.3333435058594
+ },
+ "hdr": {
+  "direct_peak_delta": 0.0,
+  "world_lights": 100,
+  "bytes": 1336320,
+  "nonzero": 334080,
+  "mean_before": 342.5445861816406,
+  "mean_after": 342.6747741699219,
+  "p99_before": 420.6666564941406,
+  "p99_after": 421.3333435058594
+ }
+}

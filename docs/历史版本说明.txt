@@ -1,0 +1,38 @@
+以下为历史版本说明。当前 GMod 安装和性能设置以 GMod/安装与游览.txt 为准。
+
+南审漫游　/　南京审计大学浦口校区
+Nanjing Audit University  ·  Pukou Campus
+
+打开 index.html 可以离线看图、选地点、查看材质和查找文件。
+图片下方有四组图集。左右方向键换图，单击大图看原图，Esc 退出。导览图上有 45 个参考点。独立版可按 M 选地点，GMod 里可步行或用原版穿墙飞行前往。
+
+01    Garry’s Mod
+https://steamcommunity.com/sharedfiles/filedetails/?id=3865087867
+订阅后选择 Sandbox 模式，搜索 gm_nau_pukou。按住 Q 打开生成菜单，按 V 切换穿墙飞行。地图按比例调整玩家模型和碰撞，站立视高 1.655 米，蹲下 1.16 米。
+GMod 下有沙盒版 GMA、解包文件、安装说明和工坊封面。GMod/Screens/Sandbox 下有本次实机截图。勿重复安装本地版和工坊版。
+
+02    Windows 独立游戏
+双击 Explorer/NAU_Explorer.exe。整个 Explorer 目录可以拷走。保留旁边的 Campus 和 notices 目录。按 Esc 调整画质和曝光，F6 航拍，F7 调整步行晃动，M 地图，I 室内，J 取景，T 换天光，G 调风力，P 截图。
+独立版 J 的第 46 至 49 号是临湖标语、叠石、双徽旗和白色栏杆。进入得一楼可在五层之间移动。另有教室、球场、典礼和五种宿舍样间。详见 Explorer/开始漫游.txt。
+
+03    Blender
+用 Blender 5.3.1 保存。打开 NAU_Pukou.blend，切到相机视角，输入帧号并按 F12 即可重新渲染。帧号切换取景和灯光预设，不是连续动画。工程引用同级 Textures 下的相对路径。转移时把五个 .blend、Textures 和 Source 放在一起。
+  01  全校鸟瞰       02  润泽湖鸟瞰      03  润泽广场
+  11  湖上斜阳       21  得一楼蓝调     120  校区夜航
+  54  廉园莲桥       62  水上音乐台      64  润园校名石
+  67  润园驿站       70  沁园餐厅        72  泽园餐厅
+  74  润园运动场     76  干教院          79  泽园书院
+  95  夜湖灯带      107  林荫石道       128–133  广场与旗台
+Deyi_Study.blend 用 1–5 帧看剖面，6–10 帧看阅览区。Arena_Hall.blend 用 1–4 帧看比赛场地，5–8 帧看典礼布置。Classroom.blend 是教室样间。Qinyuan_Rooms.blend 是宿舍。完整的 178 个机位见 Game/Metadata/cameras.csv。
+Renders 收录精选的 Cycles 静帧及剖视图。为适应显存容量，部分成图使用了纹理缩略层，地面视角还按距离裁掉远处细部。原始文件保留原分辨率纹理和完整场景。重新渲染的远景、噪点和微细纹理会略有出入。
+
+04    模型、材质和导航
+校园以得一楼附近为原点，X 向东，Y 向北，Z 向上，单位为米。Game 目录下的 Campus、Props、Actors、Trees、Horizon 五个 GLB 使用同一原点。另九个室内场景各自独立加载。树木使用 GPU 实例，导入工具须支持 EXT_mesh_gpu_instancing。游戏版内嵌的贴图限制在 1024，原始 2K、4K 纹理在 Textures 中。玻璃、风、水、天空和室内灯光由引擎单独处理。单看 GLB 与游戏画面会有区别。
+Game/Metadata     场地、相机、碰撞体、实例、灯光和导出检测
+Game/Navigation   带图例的导览图、米制高程网格、通行区、道路和水岸
+Textures          41 组材质及 7 张 HDRI。BaseColor 按 sRGB 读取。NormalGL、Height、ORM 按非颜色数据读取。ORM 的 R、G、B 分别为遮蔽、粗糙度和金属度。
+Source            场景构建脚本、几何归档、检测记录及 SourceEngine 工具。GMod 的 VMF 另需挂载同版模型和材质。发布版的 Lua 以 GMod/nau_pukou/lua 为准。
+Explorer/src      Godot 源工程，运行时资源在邻近的 Campus 目录。
+
+05    精度与署名
+本作是非官方视觉重建。原始工程按 1 米制作，局部尺寸由图像比例与公开数据估算。GMod 以 16 个 Source 单位表示 1 米。详见 资料与精度.md 和 Explorer/notices。

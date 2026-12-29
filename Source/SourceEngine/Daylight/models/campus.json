@@ -1,0 +1,4932 @@
+{
+ "name": "campus",
+ "models": [
+  {
+   "name": "n2_campus_0003",
+   "verts": 21227,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "cfbaa6bf34fef8e8c0f8563dbf5b2acb82703a1227d0b4bf53ec96367fb4a5f8",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0004",
+   "verts": 14235,
+   "faces": 6322,
+   "pieces": 0,
+   "hash": "ffd3bf03a67b27e50d3e44ebd15de641c2aab9c2588ed31979827815cc9a4efe",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0005",
+   "verts": 19451,
+   "faces": 8654,
+   "pieces": 0,
+   "hash": "28aef701cc033a5ef7eee68daa125f1962006e5ee12855a130aab697545aba43",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0007",
+   "verts": 3350,
+   "faces": 1518,
+   "pieces": 0,
+   "hash": "5975af1d34619394d1f5a973c9a53ddeb5c0399b477ff62f2bcb89e97a6bf3ce",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0008",
+   "verts": 21274,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "75949dae5656c645a6b410dd4c17ee399977393deb50091c42fb77d197ffbb8b",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0009",
+   "verts": 17460,
+   "faces": 7196,
+   "pieces": 0,
+   "hash": "d865750693c71674a404cc70db354465af9ff5e6c7ff8cd7d76aefc319ce1ef8",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0010",
+   "verts": 23826,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "c8b309149201c0f602cd234a5b54e821a2b012ebaf1da666da19b68281fd2994",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0011",
+   "verts": 21523,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "4f4d0a666321be59ef2613bfdccf40948b99bd811e3706fa8e5341dedb2b808e",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0012",
+   "verts": 25294,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "564f46967d6d226e0f118a7de0c2dea3ee5b09d9f82b86876f9cc6a09a168be7",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0013",
+   "verts": 20040,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "68cfa92f5eb1f295fa3436e4017ca67588bbb137cbd77a276090cc0b9bc497a9",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0014",
+   "verts": 20980,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "e46c00cb5d07645f139902a513d67f0795b9d60bbf6eab0323c9d1db8b10a528",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0015",
+   "verts": 24956,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "1bdc369445552d79ab753dd3920cfd80aea6481ab37f0d0b16f1b18cf1b0464d",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0016",
+   "verts": 20274,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "74b288d56aa6fb6f33048fe5aa826e5ddc9bd913c3025cc8acf27935ad663111",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0017",
+   "verts": 23811,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "016ae719b8e682931ff50436bd6c97ae3f0e175245f4a9f5d6c3ef4cc7e5ed07",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0018",
+   "verts": 20105,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "a30831ef07fe75adba8053219cf37a9f6484369317f97dd859cd80e7f6e11f2d",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0020",
+   "verts": 8457,
+   "faces": 3692,
+   "pieces": 0,
+   "hash": "6e09adb50a28a08522dd09b8205ba4158542462d746251793074d87340b88fbd",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0021",
+   "verts": 21673,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "c6f456bacf56e130d70e057777f447cfe6b2ade1571637969f8a00b77b80aee1",
+   "err": 0.0015,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0022",
+   "verts": 22200,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "d4e427419c475f502838d356d18eb9e9c8e77b04ef5ec3f36b3d0998e331ff6a",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0023",
+   "verts": 22141,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "fb75d5705bfd8e0a2c1183287a8d59b0c29b25ba53188b13406e818756442ec3",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0024",
+   "verts": 22046,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "b95b8d84533790c92f941e5cda9fdc3f297b239eedd5e8442250a7e3e3990c8e",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0025",
+   "verts": 21880,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "e1b278e799dcc16948a276c91cc2910d0a1491a4775510737beb71f403875467",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0026",
+   "verts": 21055,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "56adcb2a82ba4f5c942d0adca5828e735ae2e3100d4d97a6ae163d6fd4d8936c",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0027",
+   "verts": 20972,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "9f625feb7ef0bb5ae80616e54559ab9d333e20c214fa4bcc56bf1584488b0b2a",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0028",
+   "verts": 15997,
+   "faces": 6688,
+   "pieces": 0,
+   "hash": "9d6e9294b7142c6a161323dc605406ce49a26119dbd6431fda80f738e40f4ab4",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0029",
+   "verts": 21696,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "e0c68d55e03d46aa40e7068095863f41fcb6a81c4d12c477d20f90b5d91e8094",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0030",
+   "verts": 17257,
+   "faces": 7625,
+   "pieces": 0,
+   "hash": "cb0c26b601de531e941b1aaa68522e85c2349c9b19d1253ae71e068470b7d31c",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0032",
+   "verts": 7116,
+   "faces": 2900,
+   "pieces": 0,
+   "hash": "f542d3935eaec4a62b3f29dbfbc62c3258b66306317c76c3123e06361985e701",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0033",
+   "verts": 22010,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "2e853983fd5f9d6f982783e536fb02b759e24c4bf522c1b46c894b6a3a7123a3",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0034",
+   "verts": 22557,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "8b790bf02f5dcb284a2145e7aaf66b9a45f46cc91a8ea753299f8cb5ea089894",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0035",
+   "verts": 21587,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "f0238fff3021e7d1c2de8f0c884f2897c69941578a345543b09cd129965841b7",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0036",
+   "verts": 20933,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "0ba5c93836316853e5f810487217be95cc471dcb3291643aef09fbd5b0f554b5",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0037",
+   "verts": 19137,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "6326222b75575732c5037db906ae360cf07eb419a6a09e8fcb0c6a9047177c6f",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0038",
+   "verts": 22934,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "9e72830dacc0a4234e0e9f868589f18d81ec9008bc191c6499d6bac4b5280496",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0039",
+   "verts": 23411,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "764128e02f9e2a6f560d6ee84954627a3b165f2452ba4379e128979b8b77479d",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0040",
+   "verts": 23471,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "25a86c7a3dd2823f3a43f93f308f3dc54b15583c41d338043274589dd2313e00",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0041",
+   "verts": 26048,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "8324850b1284745487c571468285eecb2588628ffa80e08104e0ccd15a97b805",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0042",
+   "verts": 19684,
+   "faces": 8764,
+   "pieces": 0,
+   "hash": "1016596a6b1ee24e4acfeed7f325f343592b46aaddd4bd563d307d141cf1c48d",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0043",
+   "verts": 20841,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "a438915da4c426052c7175c4870f38af5e80779f6a3c11e04478c7cb3e8c078f",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0044",
+   "verts": 21100,
+   "faces": 9384,
+   "pieces": 0,
+   "hash": "61616753eac232b952aaf02696a89f5d3ec058be85f0c83e248ec390ab6e9c27",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0045",
+   "verts": 23369,
+   "faces": 9224,
+   "pieces": 0,
+   "hash": "bb9732b71f18fd6124ac0200ed5aac330c3be5eb2ad2b3e3c511ef5ae74f0eea",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0046",
+   "verts": 23702,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "7e092cb7f2208ff61457c48d032287afa51c76d6d3032a22b5f204ebcdf0c454",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0047",
+   "verts": 24601,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "3fdaa3d5fb0bcfb8349e5652085bb8809cd16b8108e26150222a6b2392babba8",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0048",
+   "verts": 23782,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "f27b361b168297c9f062dbe6c3dc9823d0fa5ff41bcd601b6f267cb754aecd22",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0049",
+   "verts": 21630,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "e747654588d26c63e186e94a1dc7d33d3ea3f901a6bdb08f9580657f9996e1f0",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0050",
+   "verts": 21325,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "3161318e87ea544d9d9254f6d87b4d170a980bfe2eab423bc89c2e9fe086cf04",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0051",
+   "verts": 15651,
+   "faces": 9580,
+   "pieces": 0,
+   "hash": "b9837336c0b2380cca2694ad6f8f72c21d5a3c096f73d9d01fcc9c10485cc064",
+   "err": 0.002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0052",
+   "verts": 16602,
+   "faces": 9398,
+   "pieces": 0,
+   "hash": "f49f641adc5349189b09de875fb0d610f6a3cc5aa910e96c5081746b062c3302",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0053",
+   "verts": 12675,
+   "faces": 9456,
+   "pieces": 0,
+   "hash": "3814bdfa65c6e7f99bf731467c22d34f03f735b28279e4f41785052d236f2f3f",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0054",
+   "verts": 18365,
+   "faces": 9456,
+   "pieces": 0,
+   "hash": "5438901deb9b5151e62fef9068d8409e12dde017fa70cc7df443156b0a005a92",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0055",
+   "verts": 21425,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "61de30ba5f1f02fe856814f9dea37c54942ce341208423c3349b88d731d5e24e",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0056",
+   "verts": 20764,
+   "faces": 9128,
+   "pieces": 0,
+   "hash": "223e5c66f444b0e1262c0412e85fc6175492d972d5c019c833f1ebef67372af2",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0057",
+   "verts": 21228,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "5a71102e9798d92bd7dabca2338d6ed1cbbc7918c3ca1a0357ab41f96e05f176",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0058",
+   "verts": 22579,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "cfc61ef0ef389f3ea08eb36eeb9d029925dc3da0eb4fc995a7bddd47742a1b19",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0059",
+   "verts": 24529,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "abd80bda7d7b96df70799cfc1abeeeed6c3476c45f42aeb8111062b8a0748111",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0060",
+   "verts": 298,
+   "faces": 135,
+   "pieces": 0,
+   "hash": "9a4f9caafdf7d1b5d028c30d643c23f7b6e6840a2aba6491145233dccfa8f185",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0061",
+   "verts": 17802,
+   "faces": 8074,
+   "pieces": 0,
+   "hash": "d6db3bfa0dcec265efbc09c507ec50a80779848082b795ce98f67b4dfd6ea85b",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0064",
+   "verts": 13941,
+   "faces": 7328,
+   "pieces": 0,
+   "hash": "34432a2793084739dde4c038301076edc011542b0b8ebe7d40a149055d3b0700",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0065",
+   "verts": 21679,
+   "faces": 9268,
+   "pieces": 0,
+   "hash": "e5a422bb1f15312f60b71f3353552c68c2bf5c258c7bbf3b48113befa7874ab4",
+   "err": 0.0008,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0066",
+   "verts": 12395,
+   "faces": 4644,
+   "pieces": 0,
+   "hash": "58de658a80f0ef02b393b9ba01d94f0210370345b10e63b1d3d2af0c39e77164",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0067",
+   "verts": 17003,
+   "faces": 6729,
+   "pieces": 0,
+   "hash": "74a0ba325bc98cea2595a014005759ddc39986ec9fef7855c3b8e3250932197b",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0068",
+   "verts": 9665,
+   "faces": 4956,
+   "pieces": 0,
+   "hash": "2da65f5d10a271a97f588576f6df1b9429f3b4d81e89e99525b89d07fcec024a",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0069",
+   "verts": 21476,
+   "faces": 9378,
+   "pieces": 0,
+   "hash": "ea8b63dc3a95c33490b1cd2bf0d95ab1ab85090517dd1aefa4db14a1f58af453",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0070",
+   "verts": 20830,
+   "faces": 9390,
+   "pieces": 0,
+   "hash": "4b4e29f25add746330fe40fd80d16f113d1badc7c4dde23084e7f0fa8258ab9d",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0071",
+   "verts": 26294,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "7d42f43fc86421f0a516693083007d6840753c253c9184b40e64f12d7980aae8",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0072",
+   "verts": 26217,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "c145117260f78655f512095509ca09ade2499d0a985aec3bf8ac52ee5c67e1bf",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0073",
+   "verts": 25090,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "e53d3e9226f3e1d3e3afcd4edbf5c19ec7b3984108bfec3a0dd4dec5313a17b3",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0074",
+   "verts": 25375,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "b57941d29264857306ae065250547de356b5d6aa93915047c3e40e931bb4de7c",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0075",
+   "verts": 25514,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "71bd06e5a2cd205c1892c4c770e1cd4dadf4cbf89dec755e48dfc7da842b43b6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0076",
+   "verts": 25678,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "dc8573601d92fbc8d9cd51a32ff93df15494631092f41ec031092f2e8c415008",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0077",
+   "verts": 25577,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "b5d95f1f7b7fb05229200b7fc54dc6bf9f76592d1138b6d85771c58b9e98d103",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0078",
+   "verts": 311,
+   "faces": 104,
+   "pieces": 0,
+   "hash": "359e11d9adc981df27f52b724958c07854ba3e291167e0383b094a18c93e5a0d",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0079",
+   "verts": 24994,
+   "faces": 9133,
+   "pieces": 0,
+   "hash": "57f82b31daefa4186f3671b4f08a9864a4a27f72e55e83887460c70bc4afc517",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0080",
+   "verts": 4567,
+   "faces": 2045,
+   "pieces": 0,
+   "hash": "a11f98b0a4eaf7f930ebbf1d08f0697cb2defc4dfeb66d9a3088779be7912d3c",
+   "err": 0.0011,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0081",
+   "verts": 21723,
+   "faces": 8090,
+   "pieces": 0,
+   "hash": "3dc64eca5df04d68af5adeb3f6de532b4a431b4919eced75f1b545b33ea04232",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0085",
+   "verts": 25508,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "34f8fcbdb0d3442edb1d5e80edde221199f975edd1c2eef0ecc0b51b50fabfdb",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0086",
+   "verts": 14306,
+   "faces": 6917,
+   "pieces": 0,
+   "hash": "74b224575d967e18051dda432a60d2cefa79190b5149f8d2cdebdb6b54d24a3d",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0087",
+   "verts": 17507,
+   "faces": 7529,
+   "pieces": 0,
+   "hash": "34a33e729d8946e9e076fd1bfa154faf47244af68d4d1b3936958fd59f4dad48",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0088",
+   "verts": 23099,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "7c5707b9fc6cb99a8d3746f4e57e80afc9b5c55f30435b179fccae5953884065",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0089",
+   "verts": 23245,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "499b22b918951d47c1a9ab0d3fd3169eca962728f67874fd64294d37a8bff911",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0090",
+   "verts": 15446,
+   "faces": 6701,
+   "pieces": 0,
+   "hash": "e238eeb6689895f108e11f9c74ea8a6dbd41a8f0608cea588dff790eb27ada26",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0091",
+   "verts": 424,
+   "faces": 192,
+   "pieces": 0,
+   "hash": "becc1876d8d192d12733cf796575d618773e6a1aadbdc4d08b1b182668082c99",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0092",
+   "verts": 16150,
+   "faces": 5691,
+   "pieces": 0,
+   "hash": "4e22517524299455ea14f19e647be1137cc98af176cec44a39538039c6b1fdae",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0093",
+   "verts": 26292,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "a06b458a14c0ed51254a0fdd93dd9fd861fd1c16aa63ea29b54d7d226875e06f",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0094",
+   "verts": 26556,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "d83f1a1733e0acbb74afb7017bebcb35a215f6848569a8082bd6723e6201f055",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0095",
+   "verts": 26674,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "886e7fa78307118e2b01d3e80767d4634a09a0961c91be3b05937c52a7175fef",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0096",
+   "verts": 26804,
+   "faces": 9408,
+   "pieces": 0,
+   "hash": "b6feff6c13d48493f97de97f03089d2c6ecc3f5767f27be8a65efa538773a8f2",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0097",
+   "verts": 8349,
+   "faces": 4087,
+   "pieces": 0,
+   "hash": "48434a954dfbc978a54b118c96c0a0de1e6e2895b4d078d898943157f20dd848",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0098",
+   "verts": 6276,
+   "faces": 2092,
+   "pieces": 0,
+   "hash": "16bbddc329f7f68956d37afe5fbeb9a2c5c7b697be0612adc10d4e51f3e33b96",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0099",
+   "verts": 4721,
+   "faces": 2085,
+   "pieces": 0,
+   "hash": "1b1d5479b1c12af50089b0f5eef62127a115a5e13d2aec9a89d218fcbb7d7b4d",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0100",
+   "verts": 6589,
+   "faces": 2412,
+   "pieces": 0,
+   "hash": "e7ee3ab7855341914bd2b6623bc1815783e30da01aefc1bcc5150d19272e01e8",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0104",
+   "verts": 3615,
+   "faces": 1206,
+   "pieces": 0,
+   "hash": "f53a103c081b72d0a9d1c96e756508cd687ab750c97b489486a19d1c15f24c31",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0105",
+   "verts": 17687,
+   "faces": 7858,
+   "pieces": 0,
+   "hash": "4b2229bcbf23b1c67451d8052c523ba3e018eadc6a92b0b23ff28c9c2af377e0",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0106",
+   "verts": 3078,
+   "faces": 1268,
+   "pieces": 0,
+   "hash": "905751e2616765f8f6e5ecd6534fdea8bf088800bbfee7276dbc2b862ef41be7",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0107",
+   "verts": 9931,
+   "faces": 3501,
+   "pieces": 0,
+   "hash": "551c939f4ee4cff89268c14d03185b36f95869cb8625ed6eb6327b1af292f19c",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0108",
+   "verts": 1986,
+   "faces": 1027,
+   "pieces": 0,
+   "hash": "9e6e4c4737785fbb03d9fde75974f820974774f030dd663c341a3cddbbd0496b",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0109",
+   "verts": 13565,
+   "faces": 6206,
+   "pieces": 0,
+   "hash": "e635e91482738cd883c9cfec0757e52dcd2094cfa212ecac82130155f490cf70",
+   "err": 0.0008,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0110",
+   "verts": 17748,
+   "faces": 6678,
+   "pieces": 0,
+   "hash": "ef0c01ffadd18cc51a8849face634af1adc00e83ef606df09b6a13f169d4d234",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0111",
+   "verts": 9117,
+   "faces": 6853,
+   "pieces": 0,
+   "hash": "cc83930b614c7ea0e20ffef6228d2386744000d482a4b67cb1314f40fab0700e",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0114",
+   "verts": 3998,
+   "faces": 1727,
+   "pieces": 0,
+   "hash": "70473e41af53fb00e436bfe292a33d56cebee966bbb264abca3b600fa7fe133e",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0115",
+   "verts": 10873,
+   "faces": 4309,
+   "pieces": 0,
+   "hash": "03dea805300e7f821f830f3fdc8797bc2a10911521b8639f9e3da267f9bb8480",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0116",
+   "verts": 2633,
+   "faces": 1035,
+   "pieces": 0,
+   "hash": "522301c144dea5cdd90cfb0ab9cce27a3818878b2dcdddbe3ba00519fb8267ea",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0117",
+   "verts": 758,
+   "faces": 282,
+   "pieces": 0,
+   "hash": "3c1670201e045089657596c3a44f3042e4f53ce954566cac9974a10c9c46a5d4",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0118",
+   "verts": 18038,
+   "faces": 7920,
+   "pieces": 0,
+   "hash": "ae9cdb028801999355335ff4ef63b7aa87893dcd9d2576c000c36c240016c884",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0119",
+   "verts": 8328,
+   "faces": 3166,
+   "pieces": 0,
+   "hash": "a718b86c1dc46fac91689e9e06a6e9372fabeef4cbcb9b46d7a72644665353d0",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0120",
+   "verts": 19269,
+   "faces": 8560,
+   "pieces": 0,
+   "hash": "b2c69487536d5a792b7e494a0db37c3b110e257c73de40fd8920032e9fc7a327",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0121",
+   "verts": 4336,
+   "faces": 1736,
+   "pieces": 0,
+   "hash": "dec70ebe227cd68f553dd11479ff73994c4a1b10a39475fea82af8541feaf260",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0122",
+   "verts": 15505,
+   "faces": 6774,
+   "pieces": 0,
+   "hash": "8020b1ed7924601c175f3f6e94304998eff55f5a8db1fd7e42121c491a76ae56",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0123",
+   "verts": 9232,
+   "faces": 3910,
+   "pieces": 0,
+   "hash": "30cb5d0d2b25cab15341174cae8b20f63fcf0a0db41c433d5e923be1689ff8ec",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0124",
+   "verts": 5913,
+   "faces": 2652,
+   "pieces": 0,
+   "hash": "b30bc22723beb99429e11b02138de308a8679b82b891a590ed869a1bbe108b61",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0125",
+   "verts": 8818,
+   "faces": 3530,
+   "pieces": 0,
+   "hash": "70c119bca81fb5613824ff198597f572bbc3b59789195bd7001e1661db0ba21a",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0126",
+   "verts": 12105,
+   "faces": 5446,
+   "pieces": 0,
+   "hash": "3fbf020d689eb67951d364c0600b957b146028411bd3127b1f2f83f6fa7d056e",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0127",
+   "verts": 9453,
+   "faces": 3672,
+   "pieces": 0,
+   "hash": "9bb128c714d0a7c8ab15885fdcf45ecfa0480e4964a16bea67bc3a845f04299a",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0128",
+   "verts": 12351,
+   "faces": 5414,
+   "pieces": 0,
+   "hash": "79e4c9379d1649e66964f2837b3f92144cf72f73b25edcc8399d66b38d763e67",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0129",
+   "verts": 17349,
+   "faces": 6916,
+   "pieces": 0,
+   "hash": "d428bc44c6e0e61543a4bdb9367a66a60ab51c8ba97f150feba07acfc7ac0ac7",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0130",
+   "verts": 15903,
+   "faces": 7001,
+   "pieces": 0,
+   "hash": "344cf25751fa1ea0ce716ac0a9a3353bc366acbfbfd14c0b379d85757ec61a5f",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0131",
+   "verts": 11096,
+   "faces": 4306,
+   "pieces": 0,
+   "hash": "db3aeb00a54afb82acf653e4b94f53543324462853dd79adcc0cebb57bae38d5",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0132",
+   "verts": 3193,
+   "faces": 1372,
+   "pieces": 0,
+   "hash": "04ab2b5f7a44b62de2bca7cf17cc33296bb241b3c236367f969996b1db4f3a86",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0133",
+   "verts": 19921,
+   "faces": 7199,
+   "pieces": 0,
+   "hash": "2c739327c7c7dadc8f57833f383689bc1bb2e97bb561412baeee7f464462b880",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0134",
+   "verts": 2499,
+   "faces": 1285,
+   "pieces": 0,
+   "hash": "d5004dc3394618577e0c35b57ca235af857fad587c1f911ed79572b13b68e954",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0135",
+   "verts": 1350,
+   "faces": 501,
+   "pieces": 0,
+   "hash": "e457cca7245581c2542986ee95faffab6fb9e646b14d94fa380b049f9a4f35cf",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0136",
+   "verts": 17061,
+   "faces": 7482,
+   "pieces": 0,
+   "hash": "965d8e2c63cc0663088e53631e111c847c31da9a6d9f22cf138b52e714b28bdb",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0137",
+   "verts": 3077,
+   "faces": 1332,
+   "pieces": 0,
+   "hash": "5383db54776d9076410c9fbe6bf6c14ba6ccae6ee9d75ae29ce5737508ed132e",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0138",
+   "verts": 1231,
+   "faces": 553,
+   "pieces": 0,
+   "hash": "08be467c5f0f1e51dc4c8d2b65c8d2662f34c8c0bcce05509a5c1e10b2c6cf1b",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0139",
+   "verts": 465,
+   "faces": 162,
+   "pieces": 0,
+   "hash": "ec488e9db34915021061ac779f0abc09befeef1f5a49a7ab2153af6c5222ea2f",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0140",
+   "verts": 8006,
+   "faces": 3430,
+   "pieces": 0,
+   "hash": "ea6a89b1d3ca5b9f327dfa3da6c8bf3991813833a5e866a8effcb55ea933f94e",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0141",
+   "verts": 6630,
+   "faces": 2918,
+   "pieces": 0,
+   "hash": "32325360b1103e22e2034eb0d930430f9ec07b34fca1f3bf8d0266f1ec0f357c",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0142",
+   "verts": 5301,
+   "faces": 2324,
+   "pieces": 0,
+   "hash": "b65dc433551636c8f3f6c573fc36c5e569bf6a013b99f3e67fbe453d189844a0",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0143",
+   "verts": 467,
+   "faces": 176,
+   "pieces": 0,
+   "hash": "c3a5972eabdab9cc73d22a591baa283ed0b23c01730263a2afc16a654cfc7503",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0144",
+   "verts": 3601,
+   "faces": 1500,
+   "pieces": 0,
+   "hash": "2a361f12460e139592963db425e5de7cbf2e511d21889a0b91cdc61ff520b25e",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0145",
+   "verts": 1335,
+   "faces": 602,
+   "pieces": 0,
+   "hash": "85550111b31053097686a3e1a028a38cc7b15e3a11a6d6ff3b41bd6060a63db8",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0146",
+   "verts": 10037,
+   "faces": 4350,
+   "pieces": 0,
+   "hash": "57438d00af1b717b33f5cd255f248e7dfa2985165979e6ab1c29d8577a2662b3",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0147",
+   "verts": 4467,
+   "faces": 1954,
+   "pieces": 0,
+   "hash": "4ea320f980e7e6e4e65351a6401c835481f6c4468980b2dbfc7071f01c93c66b",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0148",
+   "verts": 7486,
+   "faces": 3302,
+   "pieces": 0,
+   "hash": "4f0ce7d9264b0fe4ad522e715e39a7b30f76c9bb19f997bf50cd0558d6770535",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0149",
+   "verts": 12030,
+   "faces": 5282,
+   "pieces": 0,
+   "hash": "b0140cc89aa94631caa2d2b2e46020f7227356b6caa23b3e55f2e14c78391b0e",
+   "err": 0.0012,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0150",
+   "verts": 2254,
+   "faces": 956,
+   "pieces": 0,
+   "hash": "51650d9bdbd02b1e23e1c904f9673e2abc5f9abd1747bdca739041f02dd7bbdf",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0151",
+   "verts": 12196,
+   "faces": 5514,
+   "pieces": 0,
+   "hash": "b75e3d96260105b22b89570efce01419c3635886d0ba2680fc4a6e2e9d5c53eb",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0152",
+   "verts": 19581,
+   "faces": 8528,
+   "pieces": 0,
+   "hash": "477b681b6d915a107214dc5fd84b48c163320ca40f7a6d93331624bdd1ae095d",
+   "err": 0.0007,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0153",
+   "verts": 8200,
+   "faces": 3614,
+   "pieces": 0,
+   "hash": "deabfeed109cb01b50b217a64d0b81fcb6e9f85513c70a2480f4f6784674d1dc",
+   "err": 0.0011,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0154",
+   "verts": 4305,
+   "faces": 1857,
+   "pieces": 0,
+   "hash": "7bb0d326f546da2df75ade72779ebf14f299c97bc30525a4f3f47c732d396d62",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0155",
+   "verts": 2266,
+   "faces": 1034,
+   "pieces": 0,
+   "hash": "91648659a1d865b1b4830db01ac93feb4ad043a4a046de21ea5a051e4514d291",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0156",
+   "verts": 2799,
+   "faces": 2009,
+   "pieces": 0,
+   "hash": "f2cbe7f296ae4d6eaf9390e83d4b111b58ea4d1770fac70d2d7b30d2b26d128a",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0157",
+   "verts": 3535,
+   "faces": 1230,
+   "pieces": 0,
+   "hash": "cb8b65883ce0ac4644f8e0b23b728440e85b3929d84d5a6d7372c9cdf02d0354",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0158",
+   "verts": 17313,
+   "faces": 7478,
+   "pieces": 0,
+   "hash": "7190d5467cad27b598748745ee9818537d4fdecfe52528fe91156d68f0058f09",
+   "err": 0.0013,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0159",
+   "verts": 6008,
+   "faces": 2411,
+   "pieces": 0,
+   "hash": "22a5692bd1cc5641774674871263af85e14ba53e63ef4e87182203ebf3a07ae7",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0160",
+   "verts": 8648,
+   "faces": 3633,
+   "pieces": 0,
+   "hash": "de28f316eb4119f41912411a53f097b6809a0f3c5425d074c8a9f7e91e358b8a",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0161",
+   "verts": 4409,
+   "faces": 2016,
+   "pieces": 0,
+   "hash": "9dbb49e1bbed32dc45049865227fa925ab0506b400b58604ea69cffd8ddd4825",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0162",
+   "verts": 14966,
+   "faces": 6590,
+   "pieces": 0,
+   "hash": "c7678e5c6cb1a28a5dc646e44a2f3fdec5fdcf02893a3b7a5b778826f076872c",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0163",
+   "verts": 557,
+   "faces": 218,
+   "pieces": 0,
+   "hash": "fb15dce0d43920de2517cc7e320db1827039da9ed73ddaec6dafba402fe18930",
+   "err": 0.0,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0164",
+   "verts": 4892,
+   "faces": 1996,
+   "pieces": 0,
+   "hash": "f916e88bd06b6745e72cf14249dda2aa029e5496b433438c1a5973328f4cd8ec",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0165",
+   "verts": 2802,
+   "faces": 1230,
+   "pieces": 0,
+   "hash": "0e975adb0806877bdb1852876b94257e07dc46499f050738384be8d725f26621",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0166",
+   "verts": 12792,
+   "faces": 5777,
+   "pieces": 0,
+   "hash": "494362521762fe4c32b6c9e6eab7654fe020f6015e73f1506512005c9aa637fa",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0167",
+   "verts": 5609,
+   "faces": 2286,
+   "pieces": 0,
+   "hash": "17c2ce3e74b71616758045c51b6011e19dd18bc96dcd16965f479b4d8fbe9bae",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0168",
+   "verts": 5850,
+   "faces": 2445,
+   "pieces": 0,
+   "hash": "106e4f4fb9324aaec89286951d12490854e26940f05792547ad5e36af2ea1d9a",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0169",
+   "verts": 3121,
+   "faces": 1366,
+   "pieces": 0,
+   "hash": "e28dbe3ae60deed384056e1445f79188716954663655942b7cac409faa26f3ab",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0170",
+   "verts": 14661,
+   "faces": 6263,
+   "pieces": 0,
+   "hash": "d20593ebece8ddf959171304729fa498df3852e9f1c6d9c0c344e28c8196531e",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0171",
+   "verts": 8914,
+   "faces": 3736,
+   "pieces": 0,
+   "hash": "d2ce2d17a1cb96e0a542913e1b9363ad6c56a67dafde6b3eae0300f1a551a52c",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0172",
+   "verts": 902,
+   "faces": 363,
+   "pieces": 0,
+   "hash": "062c4e41fd7bbf7c78cf893d0ebef625b592a4ee9729475deb37f67ebee210a4",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0173",
+   "verts": 343,
+   "faces": 154,
+   "pieces": 0,
+   "hash": "2b9eafda79a82e5ff3f826457cfbf5eff89c42310efa1093f9fc1ac79b985010",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0174",
+   "verts": 15869,
+   "faces": 6755,
+   "pieces": 0,
+   "hash": "cef5ce0b2406fc03c1cf781b5567572bae6011852df3cad0793aed980553eb8f",
+   "err": 0.0015,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0175",
+   "verts": 9595,
+   "faces": 4384,
+   "pieces": 0,
+   "hash": "5c2eee0f08638d20e7408ef604dc50c50066b5b2490904140aaf7f9e4a455c59",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0176",
+   "verts": 12811,
+   "faces": 5590,
+   "pieces": 0,
+   "hash": "ce6c9fc6b976738265a81190730d0f7f133fd1884f89b068a743b74a597ce211",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0177",
+   "verts": 7096,
+   "faces": 3096,
+   "pieces": 0,
+   "hash": "da87f8a7c2a726ff32556398deb9a563fec0d69a5e574d86e353a1ba479c15ac",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0178",
+   "verts": 2619,
+   "faces": 1098,
+   "pieces": 0,
+   "hash": "b303e8a8d4982fa7d136d598f542fa5703dc5b57900d61e8423b2f8dfd457dac",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0179",
+   "verts": 1698,
+   "faces": 796,
+   "pieces": 0,
+   "hash": "f9ea2df99a935410ea67f7537de2cb22659bbe4852090e0952a3766cdbffa4c3",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0180",
+   "verts": 3373,
+   "faces": 1439,
+   "pieces": 0,
+   "hash": "6d4ff1317011af441ef192322755a6260662c155aecdea2dabacd0cd6c4f64a7",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0181",
+   "verts": 1974,
+   "faces": 855,
+   "pieces": 0,
+   "hash": "2df0f4e2cf3caca155aef94e541e511937c9d3888e6cec6be5962b360a0357a9",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0182",
+   "verts": 6773,
+   "faces": 2490,
+   "pieces": 0,
+   "hash": "517fed9b09ec0ece05e026efeebc45ba01a7760656f5b11db2afb801f30af769",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0183",
+   "verts": 21858,
+   "faces": 8082,
+   "pieces": 0,
+   "hash": "6f61e268e2f1e59d546dcc9cc46c95a04116b2fcfb2226af37b4003b40c83be6",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0184",
+   "verts": 855,
+   "faces": 407,
+   "pieces": 0,
+   "hash": "4bff894deaa369f7764189b92b12c5f469444d44b5424867212e2c011ba2ec2e",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0185",
+   "verts": 678,
+   "faces": 344,
+   "pieces": 0,
+   "hash": "ae61978911842f95a7dd22e3b312af163593da67b928695bac6900775f81e1be",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0186",
+   "verts": 5972,
+   "faces": 2670,
+   "pieces": 0,
+   "hash": "fabba5cbc9de9577aaaaa7d60d9a4e1476b061f98cfcab6a0c0618d40674b8b2",
+   "err": 0.0011,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0187",
+   "verts": 3931,
+   "faces": 1568,
+   "pieces": 0,
+   "hash": "1c86b8ad69cada725c62ed02513c0bfd492c775371013ad19b55b78594ef158d",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0188",
+   "verts": 5056,
+   "faces": 2092,
+   "pieces": 0,
+   "hash": "bb26ad0bcc8959fad5d5906141af934c0640fa515f88221cc88748086805faf5",
+   "err": 0.001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0189",
+   "verts": 3324,
+   "faces": 1457,
+   "pieces": 0,
+   "hash": "8a1292c085a64327c778127298b6075b34047ae14b204be19ab6df74c3236f20",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0190",
+   "verts": 1201,
+   "faces": 418,
+   "pieces": 0,
+   "hash": "051ecf636fe42d2c4f674573c2a08a9362243edd212397cb0497f9a5121a0543",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0191",
+   "verts": 1928,
+   "faces": 860,
+   "pieces": 0,
+   "hash": "ecc9edb47e9e33167bbc8013639a284dd3a447cbff5f1e9f50b02e825e2e9d46",
+   "err": 0.0011,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0192",
+   "verts": 845,
+   "faces": 404,
+   "pieces": 0,
+   "hash": "0b5826e54275fbc95d66b9f931a6523504d7fc9823e6518b2c13f973b177f009",
+   "err": 0.0012,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0193",
+   "verts": 999,
+   "faces": 431,
+   "pieces": 0,
+   "hash": "e1bf3fd07882ca7baee95639bcbeabfef1ef6e683f610af37dda78a6cd79a194",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0194",
+   "verts": 224,
+   "faces": 78,
+   "pieces": 0,
+   "hash": "12c970ed532b1694af57bd94dee9d0112f04e6085b858c60adccb6afa7ea5d7e",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0195",
+   "verts": 1297,
+   "faces": 570,
+   "pieces": 0,
+   "hash": "302775e115d1c3698152d1e9f88da2ba1095708ad6f8385372c654959bf5dd97",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0196",
+   "verts": 306,
+   "faces": 104,
+   "pieces": 0,
+   "hash": "00309c951a7c757ae509abcc2f22e7967dc6f05d0657c42173be67059641b17f",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0197",
+   "verts": 9557,
+   "faces": 4192,
+   "pieces": 0,
+   "hash": "e2cf21be835a757fc48b2c71117f0195c71e747a79505337731db918e7d6501f",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0198",
+   "verts": 12246,
+   "faces": 4672,
+   "pieces": 0,
+   "hash": "410df0614c694755da05d129d6844f883fc94b99f0b419db86809a0247ecf8b9",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0199",
+   "verts": 6255,
+   "faces": 2396,
+   "pieces": 0,
+   "hash": "708d5c57e648c2de6339e15b17ed0b786e9aaa5289cfd7bada66afdf0036335e",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0200",
+   "verts": 6345,
+   "faces": 2834,
+   "pieces": 0,
+   "hash": "cf27e24be24b34bbb1b0cc26476b0c5015a492f5aa7066cd308d03870075126e",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0201",
+   "verts": 8137,
+   "faces": 3064,
+   "pieces": 0,
+   "hash": "4176ab29736650a3b1ba1cd0585db3a5ddc1a38c27b99c047ca8cdb99bfe8970",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0202",
+   "verts": 15497,
+   "faces": 6781,
+   "pieces": 0,
+   "hash": "ebf1fa47312aaee63555035bb875c591445c372de38132feb1dbb92145435603",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0203",
+   "verts": 5416,
+   "faces": 1996,
+   "pieces": 0,
+   "hash": "a840e7a8d8987bead8c85045212355ce36a5431c3abfc53f443193ffd02e8c23",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0204",
+   "verts": 14668,
+   "faces": 6416,
+   "pieces": 0,
+   "hash": "5a5dc5da686b0ca02a5eb0f0cc42097cd1b57b42af9b4073feb86c939e86851f",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0205",
+   "verts": 5964,
+   "faces": 2240,
+   "pieces": 0,
+   "hash": "6e36b08fc9e4779341cf26b6a3f1c82aaa35af8259805107589c76155a3872c6",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0206",
+   "verts": 830,
+   "faces": 362,
+   "pieces": 0,
+   "hash": "547c3e88694566d67dd9c7a4171e07125e758268a545d356c9451705f2f163f7",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0207",
+   "verts": 105,
+   "faces": 40,
+   "pieces": 0,
+   "hash": "1263b2478bd20fd03843c53cc51aa22a70c1193c8a2594067739033305022316",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0208",
+   "verts": 3953,
+   "faces": 1818,
+   "pieces": 0,
+   "hash": "1b49892844187e6246fcc954f0bb2fdd7ff9c873193b7e6df735a4ebe5a29c29",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0209",
+   "verts": 7334,
+   "faces": 2914,
+   "pieces": 0,
+   "hash": "be9df9b872643aa1819d8ff25928e24a86aea51931aa9be265b6d1292f2f025b",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0210",
+   "verts": 1014,
+   "faces": 490,
+   "pieces": 0,
+   "hash": "07b180a04a4f6ac2f500e355ecd1f9a1a547e5d9be7c417ebb01166ab5996c81",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0211",
+   "verts": 931,
+   "faces": 475,
+   "pieces": 0,
+   "hash": "27f54b587b0a4d66023c95b5eade7e3f7c9458d7f905f1581043749762a7cb27",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0216",
+   "verts": 54,
+   "faces": 20,
+   "pieces": 0,
+   "hash": "270b2850f3bb07e22db0d9c21d0aa40f880e8e97562c104fcc73dd6123a24016",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0217",
+   "verts": 422,
+   "faces": 199,
+   "pieces": 0,
+   "hash": "b3d7c2370daed2a6f4b70bfea818eed7d832dccb2f82a835c884a8ee56e17ee6",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0218",
+   "verts": 4931,
+   "faces": 2064,
+   "pieces": 0,
+   "hash": "2dea400e2fa9220cd883277b51013b3ef9d2ff37c038688bc65a63db28d833c1",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0219",
+   "verts": 1227,
+   "faces": 513,
+   "pieces": 0,
+   "hash": "11674f258d3a86bca5755670dbb64b639783764495ecf1acf4d0d920fe9508aa",
+   "err": 0.0009,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0220",
+   "verts": 1665,
+   "faces": 741,
+   "pieces": 0,
+   "hash": "b156c8384cd9f6967ad5784656ca0c429075ac83d64eb701df043bb2219a18bf",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0221",
+   "verts": 1970,
+   "faces": 873,
+   "pieces": 0,
+   "hash": "89c29e853c9c4e3893d423af62f30893ea98fb83c06559b75cc1d9831727c92b",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0234",
+   "verts": 5247,
+   "faces": 2074,
+   "pieces": 0,
+   "hash": "9acd4ddd809ccff3cfb54cd0e81b94e6a1bd47b5ad6614e3f64b769ac529e3a6",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0235",
+   "verts": 7898,
+   "faces": 3091,
+   "pieces": 0,
+   "hash": "4d8e87e9c5e4c30fc37c778b62c2f616b1a6a652eca127696a4e80a3409411b9",
+   "err": 0.0006,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0236",
+   "verts": 17457,
+   "faces": 6648,
+   "pieces": 0,
+   "hash": "de8bb6d72c85df39362bfb700087e676eda1f1c90decfb012e7f109297e0f1fa",
+   "err": 0.0005,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0237",
+   "verts": 3959,
+   "faces": 1476,
+   "pieces": 0,
+   "hash": "84b06c49984b8ef1b3baf780e346f2eb9920bce5c8c9d9185c3d6662e3a6de9e",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0238",
+   "verts": 3773,
+   "faces": 1393,
+   "pieces": 0,
+   "hash": "5bf4bdecc263a03bc1e052a930616d91475e9e6e293377a73c432898cf8cae81",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0239",
+   "verts": 30,
+   "faces": 10,
+   "pieces": 0,
+   "hash": "b3141c847abfdcc5d5fdf376863f9bc0fa327b59ab91221d4b6820a4f65fc2a5",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0240",
+   "verts": 19093,
+   "faces": 6970,
+   "pieces": 0,
+   "hash": "4f72c057b3f3dcfa30e5b7c51ce1e3f6ee283e2d28e838ee2d8f3cda5c9e3da6",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0241",
+   "verts": 3350,
+   "faces": 1542,
+   "pieces": 0,
+   "hash": "3f319f701b99df11c71fbeaec09768b338921cb18fe5b71297d61819da60aade",
+   "err": 0.0002,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0242",
+   "verts": 19347,
+   "faces": 7536,
+   "pieces": 0,
+   "hash": "8ce98618e085f39176657e10ef92f44c8cc77f93c6c88c499cecce650d202b31",
+   "err": 0.0003,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0243",
+   "verts": 5939,
+   "faces": 2727,
+   "pieces": 0,
+   "hash": "17c66127b23589618fc3653cc4f67acc012e644e00bec10716ea62eecb3e3220",
+   "err": 0.0004,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0244",
+   "verts": 10774,
+   "faces": 4065,
+   "pieces": 0,
+   "hash": "87bd41b6fa32898f594c7618e10772db2010c2001bf1491ed67f3a9b596f3853",
+   "err": 0.0001,
+   "flags": []
+  },
+  {
+   "name": "n2_campus_0245",
+   "verts": 54,
+   "faces": 18,
+   "pieces": 0,
+   "hash": "9fd54543ca94bbd7b67d492de7ec7868abd5a06c253c75b57aad61bfa1eb208c",
+   "err": 0.0,
+   "flags": []
+  }
+ ],
+ "instances": [
+  {
+   "model": "n2_campus_0003",
+   "origin": [
+    -3676.68798828125,
+    5774.7412109375,
+    447.01300048828125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 文心楼 · T-05"
+  },
+  {
+   "model": "n2_campus_0004",
+   "origin": [
+    259.1050109863281,
+    4175.98876953125,
+    443.3760070800781
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 竞慧西楼 · T-06"
+  },
+  {
+   "model": "n2_campus_0005",
+   "origin": [
+    1789.3380126953125,
+    5262.90087890625,
+    445.2409973144531
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞慧西楼 · T-06 竞慧东楼 · T-07 竞秀北楼 · T-08"
+  },
+  {
+   "model": "n2_campus_0007",
+   "origin": [
+    7657.13818359375,
+    5250.5,
+    832.4710083007812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 中和楼 · A-01"
+  },
+  {
+   "model": "n2_campus_0008",
+   "origin": [
+    7632.341796875,
+    5427.90087890625,
+    784.4080200195312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 中和楼 · A-01"
+  },
+  {
+   "model": "n2_campus_0009",
+   "origin": [
+    7573.978515625,
+    5658.0322265625,
+    699.6090087890625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 中和楼 · A-01"
+  },
+  {
+   "model": "n2_campus_0010",
+   "origin": [
+    7935.22216796875,
+    5198.13916015625,
+    804.3159790039062
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 中和楼 · A-01 位育楼 · A-02"
+  },
+  {
+   "model": "n2_campus_0011",
+   "origin": [
+    9385.95703125,
+    5345.64599609375,
+    699.9210205078125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "位育楼 · A-02"
+  },
+  {
+   "model": "n2_campus_0012",
+   "origin": [
+    9527.369140625,
+    5450.69580078125,
+    718.9749755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "位育楼 · A-02"
+  },
+  {
+   "model": "n2_campus_0013",
+   "origin": [
+    10213.90234375,
+    6236.18310546875,
+    666.1539916992188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "位育楼 · A-02 致明楼 · 浦电组团 · A-03"
+  },
+  {
+   "model": "n2_campus_0014",
+   "origin": [
+    10472.4140625,
+    6869.142578125,
+    716.4119873046875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "位育楼 · A-02 致明楼 · 浦电组团 · A-03"
+  },
+  {
+   "model": "n2_campus_0015",
+   "origin": [
+    10187.177734375,
+    6312.2978515625,
+    709.051025390625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "位育楼 · A-02 致明楼 · 浦电组团 · A-03"
+  },
+  {
+   "model": "n2_campus_0016",
+   "origin": [
+    11002.603515625,
+    7549.5,
+    676.5800170898438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "致明楼 · 浦电组团 · A-03"
+  },
+  {
+   "model": "n2_campus_0017",
+   "origin": [
+    10622.9306640625,
+    6023.06591796875,
+    691.2420043945312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "位育楼 · A-02 致明楼 · 浦电组团 · A-03 东区教学附楼 · A-05 先锋润泽书局 · A-06"
+  },
+  {
+   "model": "n2_campus_0018",
+   "origin": [
+    5916.51806640625,
+    11075.2578125,
+    570.9169921875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "金培中心 · A-07"
+  },
+  {
+   "model": "n2_campus_0020",
+   "origin": [
+    -10052.849609375,
+    12009.7109375,
+    545.2239990234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 01 · D-R01 润园 · 宿舍 02 · D-R02 润园 · 宿舍 03 · D-R03 润园 · 宿舍 04 · D-R04"
+  },
+  {
+   "model": "n2_campus_0021",
+   "origin": [
+    -7407.41259765625,
+    10824.75390625,
+    488.37799072265625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 05 · D-R05 润园 · 宿舍 06 · D-R06 润园 · 宿舍 07 · D-R07 润园 · 宿舍 08 · D-R08 润园 · 宿舍 09 · D-R09"
+  },
+  {
+   "model": "n2_campus_0022",
+   "origin": [
+    -12004.6552734375,
+    2543.384033203125,
+    1208.5770263671875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 01 · D-Z01 泽园 · 宿舍 02 · D-Z02 泽园 · 宿舍 03 · D-Z03 泽园 · 宿舍 04 · D-Z04"
+  },
+  {
+   "model": "n2_campus_0023",
+   "origin": [
+    -9319.9189453125,
+    1467.8599853515625,
+    1070.135986328125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09"
+  },
+  {
+   "model": "n2_campus_0024",
+   "origin": [
+    -6817.62255859375,
+    -721.3920288085938,
+    918.35400390625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 11 · D-Z11 泽园 · 宿舍 13 · D-Z13 泽园 · 宿舍 14 · D-Z14 泽园 · 宿舍 15 · D-Z15"
+  },
+  {
+   "model": "n2_campus_0025",
+   "origin": [
+    7804.4013671875,
+    12891.2626953125,
+    407.7099914550781
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园 · 宿舍 01 · D-Q01 沁园 · 宿舍 02 · D-Q02 沁园 · 宿舍 03 · D-Q03 沁园 · 宿舍 04 · D-Q04 沁园 · 宿舍 05 · D-"
+  },
+  {
+   "model": "n2_campus_0026",
+   "origin": [
+    8293.9248046875,
+    12934.47265625,
+    425.3110046386719
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园 · 宿舍 01 · D-Q01 沁园 · 宿舍 02 · D-Q02 沁园 · 宿舍 03 · D-Q03 沁园 · 宿舍 04 · D-Q04 沁园 · 宿舍 05 · D-"
+  },
+  {
+   "model": "n2_campus_0027",
+   "origin": [
+    -6148.630859375,
+    -1106.23095703125,
+    902.927978515625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 11 · D-Z11 泽园 · 宿舍 13 · D-Z13 泽园 · 宿舍 14 · D-Z14 泽园 · 宿舍 15 · D-Z15 泽园 · 宿舍 16 · D-Z16 泽园 · 宿舍 17 · D-"
+  },
+  {
+   "model": "n2_campus_0028",
+   "origin": [
+    10408.828125,
+    11529.02734375,
+    448.5069885253906
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "致远楼 · 沁园教学组团 · A-09 沁园 · 临时配套用房 · A-23 沁园 · 宿舍 09 · D-Q09 沁园 · 宿舍 10 · D-Q10 沁园 · 宿舍 11 · D-Q11 沁园 · 圆门与绿色院牌"
+  },
+  {
+   "model": "n2_campus_0029",
+   "origin": [
+    4097.8017578125,
+    9549.076171875,
+    599.2369995117188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "新建学生宿舍 · 1号楼 · D-N01 新建学生宿舍 · 2号楼 · D-N02 新建学生宿舍 · 3号楼 · D-N03"
+  },
+  {
+   "model": "n2_campus_0030",
+   "origin": [
+    -4918.86376953125,
+    8277.17578125,
+    461.8320007324219
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 润园 · 宿舍 10 · D-R10 润园食堂 · F-01"
+  },
+  {
+   "model": "n2_campus_0032",
+   "origin": [
+    -5099.97216796875,
+    8569.8583984375,
+    479.4330139160156
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "文济楼 · T-04 润园 · 宿舍 10 · D-R10 润园食堂 · F-01"
+  },
+  {
+   "model": "n2_campus_0033",
+   "origin": [
+    -7384.193359375,
+    -6573.08203125,
+    991.2479858398438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 01 · D-C01 澄园 · 宿舍 02 · D-C02 澄园 · 宿舍 03 · D-C03 澄园 · 宿舍 04 · D-C04 澄园 · 宿舍 05 · D-C05 澄园 · 宿舍 07 · D-"
+  },
+  {
+   "model": "n2_campus_0034",
+   "origin": [
+    -7373.7578125,
+    -6447.8271484375,
+    1010.427978515625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 01 · D-C01 澄园 · 宿舍 02 · D-C02 澄园 · 宿舍 03 · D-C03 澄园 · 宿舍 04 · D-C04 澄园 · 宿舍 05 · D-C05 澄园 · 宿舍 07 · D-"
+  },
+  {
+   "model": "n2_campus_0035",
+   "origin": [
+    -5205.72802734375,
+    -3533.8720703125,
+    786.9810180664062
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0036",
+   "origin": [
+    -5901.45703125,
+    -4480.81982421875,
+    855.666015625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0037",
+   "origin": [
+    -5944.7861328125,
+    -4485.06494140625,
+    855.6279907226562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0038",
+   "origin": [
+    -5076.1328125,
+    -3580.451904296875,
+    806.864013671875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0039",
+   "origin": [
+    -5892.5478515625,
+    -4520.18798828125,
+    877.4569702148438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0040",
+   "origin": [
+    -5477.44580078125,
+    -4569.31201171875,
+    750.5490112304688
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0041",
+   "origin": [
+    -5372.09814453125,
+    -5018.17822265625,
+    749.7670288085938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02"
+  },
+  {
+   "model": "n2_campus_0042",
+   "origin": [
+    5858.8720703125,
+    6703.1201171875,
+    569.7869873046875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0043",
+   "origin": [
+    6769.10302734375,
+    6684.44580078125,
+    737.06298828125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0044",
+   "origin": [
+    6638.091796875,
+    6689.77392578125,
+    750.5399780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0045",
+   "origin": [
+    5794.93212890625,
+    6778.22216796875,
+    555.5479736328125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0046",
+   "origin": [
+    6752.5927734375,
+    6712.98486328125,
+    763.3790283203125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0047",
+   "origin": [
+    6697.06982421875,
+    6845.16943359375,
+    776.5850219726562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0048",
+   "origin": [
+    6611.91796875,
+    6487.35595703125,
+    775.8690185546875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03"
+  },
+  {
+   "model": "n2_campus_0049",
+   "origin": [
+    5972.625,
+    7253.6005859375,
+    663.1829833984375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03 沁园 · 超市与服务 · F-05"
+  },
+  {
+   "model": "n2_campus_0050",
+   "origin": [
+    -4687.83984375,
+    -4449.42822265625,
+    733.7379760742188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02 泽园超市 · F-06"
+  },
+  {
+   "model": "n2_campus_0051",
+   "origin": [
+    -7958.3134765625,
+    6324.34814453125,
+    673.1840209960938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 大学生活动中心 · CUL-02 水上音乐台 · CUL-03"
+  },
+  {
+   "model": "n2_campus_0052",
+   "origin": [
+    -8649.6611328125,
+    6430.884765625,
+    885.6300048828125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "大学生活动中心 · CUL-02 水上音乐台 · CUL-03"
+  },
+  {
+   "model": "n2_campus_0053",
+   "origin": [
+    -8304.9150390625,
+    5989.673828125,
+    678.6510009765625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "大学生活动中心 · CUL-02 水上音乐台 · CUL-03"
+  },
+  {
+   "model": "n2_campus_0054",
+   "origin": [
+    -8344.7998046875,
+    5971.44189453125,
+    679.56201171875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "大学生活动中心 · CUL-02 水上音乐台 · CUL-03"
+  },
+  {
+   "model": "n2_campus_0055",
+   "origin": [
+    8513.501953125,
+    -11053.775390625,
+    665.5449829101562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "审计干部教育学院 · 双庭 · A-12"
+  },
+  {
+   "model": "n2_campus_0056",
+   "origin": [
+    7347.3173828125,
+    -9078.482421875,
+    601.8389892578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "研修中轴 · 北庭 · A-11 干教院 · 入口、台阶和绿篱 审计干部教育学院 · 双庭 · A-12"
+  },
+  {
+   "model": "n2_campus_0057",
+   "origin": [
+    2435.05908203125,
+    9611.2275390625,
+    575.4439697265625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "新建学生宿舍 · 1号楼 · D-N01 新建学生宿舍 · 2号楼 · D-N02 新建学生宿舍 · 3号楼 · D-N03 公寓附属用房 · D-N04 园区配楼 3 · X-03 润园田径场 · 田径场地 润园 · "
+  },
+  {
+   "model": "n2_campus_0058",
+   "origin": [
+    3299.162109375,
+    9257.51171875,
+    591.4920043945312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "新建学生宿舍 · 1号楼 · D-N01 新建学生宿舍 · 2号楼 · D-N02 新建学生宿舍 · 3号楼 · D-N03 公寓附属用房 · D-N04 园区配楼 3 · X-03 润园田径场 · 田径场地 润园 · "
+  },
+  {
+   "model": "n2_campus_0059",
+   "origin": [
+    1919.0040283203125,
+    9763.99609375,
+    476.75201416015625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "新建学生宿舍 · 1号楼 · D-N01 新建学生宿舍 · 2号楼 · D-N02 新建学生宿舍 · 3号楼 · D-N03 公寓附属用房 · D-N04 园区配楼 3 · X-03 润园田径场 · 田径场地 润园 · "
+  },
+  {
+   "model": "n2_campus_0060",
+   "origin": [
+    7981.1181640625,
+    8785.333984375,
+    287.7099914550781
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园食堂 · F-03 沁园田径场 · 田径场地 沁园西看台"
+  },
+  {
+   "model": "n2_campus_0061",
+   "origin": [
+    10485.0,
+    11017.900390625,
+    437.9849853515625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "致远楼 · 沁园教学组团 · A-09 沁园 · 临时配套用房 · A-23 沁园 · 宿舍 09 · D-Q09 沁园 · 宿舍 10 · D-Q10 沁园 · 宿舍 11 · D-Q11 沁园 · 圆门与绿色院牌 沁"
+  },
+  {
+   "model": "n2_campus_0064",
+   "origin": [
+    2543.0859375,
+    1746.9620361328125,
+    87.87899780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 润泽湖 · 主水面 得一 · 环路与入口铺地 东岸 · 下沉栈道及驳岸"
+  },
+  {
+   "model": "n2_campus_0065",
+   "origin": [
+    3017.162109375,
+    635.2459716796875,
+    108.66500091552734
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 得一 · 环路与入口铺地 东岸 · 下沉栈道及驳岸 情人坡 · 自然岸线"
+  },
+  {
+   "model": "n2_campus_0066",
+   "origin": [
+    3836.529296875,
+    927.7260131835938,
+    35.40299987792969
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 东岸 · 下沉栈道及驳岸 情人坡 · 自然岸线"
+  },
+  {
+   "model": "n2_campus_0067",
+   "origin": [
+    7552.7431640625,
+    -1320.406005859375,
+    4.639999866485596
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水"
+  },
+  {
+   "model": "n2_campus_0068",
+   "origin": [
+    3956.114013671875,
+    1943.3709716796875,
+    31.861000061035156
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 润泽湖 · 主水面 东岸 · 下沉栈道及驳岸 湖桥 · 铺板、桩与边梁 竞秀 · 亲水木台"
+  },
+  {
+   "model": "n2_campus_0069",
+   "origin": [
+    -7875.44140625,
+    597.0819702148438,
+    991.8280029296875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0070",
+   "origin": [
+    -8666.04296875,
+    715.0460205078125,
+    1051.386962890625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0071",
+   "origin": [
+    -7338.8505859375,
+    2050.14794921875,
+    787.9349975585938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0072",
+   "origin": [
+    -7338.84228515625,
+    2050.1708984375,
+    805.2670288085938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0073",
+   "origin": [
+    -7393.0517578125,
+    1948.3740234375,
+    984.3629760742188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0074",
+   "origin": [
+    -3779.51611328125,
+    2694.471923828125,
+    120.4469985961914
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0075",
+   "origin": [
+    -4532.81982421875,
+    4102.505859375,
+    148.83799743652344
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0076",
+   "origin": [
+    -5816.82177734375,
+    5805.15478515625,
+    198.61399841308594
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0077",
+   "origin": [
+    -5847.0869140625,
+    5782.6591796875,
+    201.906005859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0078",
+   "origin": [
+    -5806.42822265625,
+    7314.09423828125,
+    280.16900634765625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "文济楼 · T-04 润园 · 宿舍 10 · D-R10 润园食堂 · F-01 润园 · 旧校名石岩体"
+  },
+  {
+   "model": "n2_campus_0079",
+   "origin": [
+    8710.9951171875,
+    10362.58984375,
+    173.0959930419922
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园食堂 · F-03 沁园田径场 · 田径场地 沁园西看台 诚信亭 · 方亭与石台 莲桥 · 拱圈及石栏 莲池 · 石岸、林下石阶 廉园 · 水边的石坎"
+  },
+  {
+   "model": "n2_campus_0080",
+   "origin": [
+    -3801.885986328125,
+    8920.7109375,
+    213.1719970703125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 润园 · 宿舍 10 · D-R10 润园食堂 · F-01 润园西侧水塘 润园 · 旧校名石岩体 润园 · 雨蚀立面 润园 · 睡莲池与登阶 晚归 · 窗框与窗台 润园餐厅前 · 香樟树池与排水沟"
+  },
+  {
+   "model": "n2_campus_0081",
+   "origin": [
+    -5261.6611328125,
+    8959.0888671875,
+    253.26300048828125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "文济楼 · T-04 润园 · 宿舍 10 · D-R10 润园食堂 · F-01 润园 · 旧校名石岩体 润园 · 雨蚀立面 南京审计学院 · 原题字 润园 · 睡莲池与登阶 晚归 · 窗框与窗台 窗边的小黄鸟 润园餐"
+  },
+  {
+   "model": "n2_campus_0085",
+   "origin": [
+    4568.9091796875,
+    1732.9300537109375,
+    3.4140000343322754
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 东岸 · 下沉栈道及驳岸 情人坡 · 自然岸线 湖桥 · 铺板、桩与边梁 竞秀 · 亲水木台 竞秀 · 湖岸挡墙及压顶"
+  },
+  {
+   "model": "n2_campus_0086",
+   "origin": [
+    7845.2998046875,
+    -449.4620056152344,
+    317.21600341796875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0087",
+   "origin": [
+    7873.05029296875,
+    -904.2949829101562,
+    278.67999267578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "敏知楼 · T-03 润泽湖 · 主水面 润泽东路 · 朗溪段 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 ·"
+  },
+  {
+   "model": "n2_campus_0088",
+   "origin": [
+    6314.16796875,
+    -991.656005859375,
+    76.0510025024414
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0089",
+   "origin": [
+    6990.79345703125,
+    -1151.0909423828125,
+    80.46399688720703
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0090",
+   "origin": [
+    7844.37255859375,
+    -1318.4639892578125,
+    54.847999572753906
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0091",
+   "origin": [
+    9582.6171875,
+    -1699.93701171875,
+    546.6099853515625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0092",
+   "origin": [
+    8629.814453125,
+    -1268.1190185546875,
+    316.7959899902344
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0093",
+   "origin": [
+    7691.77685546875,
+    -1261.9599609375,
+    95.49400329589844
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0094",
+   "origin": [
+    7710.37255859375,
+    -1210.0889892578125,
+    98.33200073242188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0095",
+   "origin": [
+    7724.14013671875,
+    -1283.1500244140625,
+    84.53600311279297
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0096",
+   "origin": [
+    7744.490234375,
+    -1196.2449951171875,
+    88.59400177001953
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0097",
+   "origin": [
+    2669.73388671875,
+    1510.7860107421875,
+    126.84500122070312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 润泽湖 · 主水面 得一 · 环路与入口铺地 东岸 · 下沉栈道及驳岸 图书馆后路 · 细部"
+  },
+  {
+   "model": "n2_campus_0098",
+   "origin": [
+    4597.68212890625,
+    -784.4439697265625,
+    0.3440000116825104
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 得一 · 环路与入口铺地 东岸 · 下沉栈道及驳岸 情人坡 · 自然岸线 图书馆后路 · 细部"
+  },
+  {
+   "model": "n2_campus_0099",
+   "origin": [
+    -152.593994140625,
+    3741.21875,
+    399.83099365234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 竞慧西楼 · T-06 润泽湖 · 主水面 点曦池 · 竞慧楼西侧 东岸 · 下沉栈道及驳岸 图书馆后路 · 细部"
+  },
+  {
+   "model": "n2_campus_0100",
+   "origin": [
+    402.0660095214844,
+    3853.909912109375,
+    411.8190002441406
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "审计博物馆 · 西北附馆 竞慧西楼 · T-06 东岸 · 下沉栈道及驳岸 图书馆后路 · 细部"
+  },
+  {
+   "model": "n2_campus_0104",
+   "origin": [
+    4310.291015625,
+    -1672.074951171875,
+    0.210999995470047
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏达楼 · T-01 敏行楼 · T-02 敏知楼 · T-03 情人坡 · 自然岸线"
+  },
+  {
+   "model": "n2_campus_0105",
+   "origin": [
+    5939.09619140625,
+    -7029.57421875,
+    714.0780029296875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "敏知楼 · T-03 研修中轴 · 北庭 · A-11"
+  },
+  {
+   "model": "n2_campus_0106",
+   "origin": [
+    6913.14013671875,
+    -991.5659790039062,
+    73.66799926757812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "敏知楼 · T-03 润泽湖 · 主水面 润泽东路 · 朗溪段 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 ·"
+  },
+  {
+   "model": "n2_campus_0107",
+   "origin": [
+    7712.63623046875,
+    -1271.3909912109375,
+    101.7750015258789
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "敏知楼 · T-03 观景台 · 防滑石铺与压顶 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 竞秀 · 湖岸挡墙及压顶 亲水木台 · 西 · 白钢双立柱及横索 亲水木台 · "
+  },
+  {
+   "model": "n2_campus_0108",
+   "origin": [
+    -4811.5419921875,
+    4787.7890625,
+    74.5250015258789
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 半霞池 半霞池 · 石梁曲桥、桥栏和小灯"
+  },
+  {
+   "model": "n2_campus_0109",
+   "origin": [
+    -3067.4619140625,
+    5611.64013671875,
+    390.99200439453125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 文心楼 · T-05 文心小剧场 · T-11 半霞池 润园西侧水塘 半霞池 · 石梁曲桥、桥栏和小灯"
+  },
+  {
+   "model": "n2_campus_0110",
+   "origin": [
+    -3258.239013671875,
+    5607.384765625,
+    390.99200439453125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "文济楼 · T-04 文心楼 · T-05 文心小剧场 · T-11 半霞池 · 石梁曲桥、桥栏和小灯"
+  },
+  {
+   "model": "n2_campus_0111",
+   "origin": [
+    -6832.759765625,
+    6033.09619140625,
+    403.6470031738281
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "文济楼 · T-04 大学生活动中心 · CUL-02 水上音乐台 · CUL-03 半霞池 半霞池 · 石梁曲桥、桥栏和小灯"
+  },
+  {
+   "model": "n2_campus_0114",
+   "origin": [
+    2358.741943359375,
+    5195.498046875,
+    316.5360107421875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞慧西楼 · T-06 竞慧东楼 · T-07 竞秀北楼 · T-08 竞秀北楼 · 阶梯教室 · T-12 竞慧楼 · 连廊 · T-14 润泽湖 · 主水面 竞慧东侧水塘"
+  },
+  {
+   "model": "n2_campus_0115",
+   "origin": [
+    1642.114013671875,
+    5161.49609375,
+    461.6709899902344
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞慧西楼 · T-06 竞慧东楼 · T-07 竞秀北楼 · T-08 竞秀北楼 · 阶梯教室 · T-12 竞慧楼 · 连廊 · T-14 竞慧路 · 细部 栈桥东侧步道 · 细部"
+  },
+  {
+   "model": "n2_campus_0116",
+   "origin": [
+    5118.22314453125,
+    2043.4659423828125,
+    -7.685999870300293
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 润泽湖 · 主水面 东岸 · 下沉栈道及驳岸 湖桥 · 铺板、桩与边梁 竞秀 · 亲水木台 竞秀 · 湖岸挡墙及压顶"
+  },
+  {
+   "model": "n2_campus_0117",
+   "origin": [
+    5712.787109375,
+    1459.239013671875,
+    43.27299880981445
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 东岸 · 下沉栈道及驳岸 情人坡 · 自然岸线 湖桥 · 铺板、桩与边梁 竞秀 · 亲水木台 竞秀 · 湖岸挡墙及压顶 栈桥东侧步道 · 细"
+  },
+  {
+   "model": "n2_campus_0118",
+   "origin": [
+    7939.48583984375,
+    3844.68994140625,
+    630.2550048828125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 中和楼 · A-01 位育楼 · A-02 润泽东路 · 朗溪段"
+  },
+  {
+   "model": "n2_campus_0119",
+   "origin": [
+    8857.076171875,
+    4508.99609375,
+    703.5859985351562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 竞秀南楼 · T-09 竞秀楼 · 中厅 · T-13 中和楼 · A-01 位育楼 · A-02"
+  },
+  {
+   "model": "n2_campus_0120",
+   "origin": [
+    5563.4619140625,
+    7884.64501953125,
+    391.55999755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03 沁园 · 超市与服务 · F-05"
+  },
+  {
+   "model": "n2_campus_0121",
+   "origin": [
+    5734.7841796875,
+    7748.5009765625,
+    330.65399169921875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "竞秀北楼 · T-08 校内服务楼 · A-10 沁园 · 迎新合影墙 沁园食堂 · F-03 沁园 · 超市与服务 · F-05"
+  },
+  {
+   "model": "n2_campus_0122",
+   "origin": [
+    -2161.193115234375,
+    -3050.446044921875,
+    663.5969848632812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "学术报告厅 · T-10 泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园超市 · F-06"
+  },
+  {
+   "model": "n2_campus_0123",
+   "origin": [
+    -2205.833984375,
+    -3069.06396484375,
+    683.8800048828125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "学术报告厅 · T-10 泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 20 · D-Z20 泽园超市 · F-06"
+  },
+  {
+   "model": "n2_campus_0124",
+   "origin": [
+    11326.1552734375,
+    5697.56982421875,
+    627.4140014648438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "位育楼 · A-02 致明楼 · 浦电组团 · A-03 先锋润泽书局 · A-06 东区配套楼 · A-08"
+  },
+  {
+   "model": "n2_campus_0125",
+   "origin": [
+    11400.27734375,
+    4621.72998046875,
+    461.61199951171875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "位育楼 · A-02 致明楼 · 浦电组团 · A-03 东区教学附楼 · A-05 先锋润泽书局 · A-06 东区配套楼 · A-08"
+  },
+  {
+   "model": "n2_campus_0126",
+   "origin": [
+    11707.5244140625,
+    6858.85205078125,
+    638.7849731445312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "致明楼 · 浦电组团 · A-03 东区教学附楼 · A-05 东区配楼 · A-04 东区配套楼 · A-08"
+  },
+  {
+   "model": "n2_campus_0127",
+   "origin": [
+    11779.158203125,
+    6881.39599609375,
+    655.3590087890625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "致明楼 · 浦电组团 · A-03 东区教学附楼 · A-05 东区配楼 · A-04 东区配套楼 · A-08"
+  },
+  {
+   "model": "n2_campus_0128",
+   "origin": [
+    11571.8642578125,
+    3388.64404296875,
+    419.0270080566406
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "先锋润泽书局 · A-06 东区配套楼 · A-08 园区配楼 1 · X-01 园区配楼 2 · X-02 进湖 · 浚园双湖之一 退湖 · 浚园双湖之二"
+  },
+  {
+   "model": "n2_campus_0129",
+   "origin": [
+    11656.271484375,
+    4079.665283203125,
+    485.6180114746094
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "先锋润泽书局 · A-06 东区配套楼 · A-08 园区配楼 1 · X-01 园区配楼 2 · X-02"
+  },
+  {
+   "model": "n2_campus_0130",
+   "origin": [
+    6348.31201171875,
+    11639.875,
+    488.54400634765625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "金培中心 · A-07 沁园 · 宿舍 01 · D-Q01 沁园 · 宿舍 03 · D-Q03 新建学生宿舍 · 1号楼 · D-N01 园区配楼 4 · X-04 沁园田径场 · 田径场地 沁园体育馆 · S-13"
+  },
+  {
+   "model": "n2_campus_0131",
+   "origin": [
+    5929.86376953125,
+    11559.0,
+    508.9100036621094
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "金培中心 · A-07 沁园 · 宿舍 01 · D-Q01 沁园 · 宿舍 03 · D-Q03 新建学生宿舍 · 1号楼 · D-N01 园区配楼 4 · X-04 沁园体育馆 · S-13"
+  },
+  {
+   "model": "n2_campus_0132",
+   "origin": [
+    9676.05859375,
+    9878.1357421875,
+    255.20700073242188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "致远楼 · 沁园教学组团 · A-09 沁园 · 临时配套用房 · A-23 沁园 · 宿舍 09 · D-Q09 沁园 · 宿舍 10 · D-Q10 沁园 · 宿舍 11 · D-Q11 沁园 · 圆门与绿色院牌 沁"
+  },
+  {
+   "model": "n2_campus_0133",
+   "origin": [
+    9738.888671875,
+    10225.8720703125,
+    289.3380126953125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "致远楼 · 沁园教学组团 · A-09 沁园 · 临时配套用房 · A-23 沁园 · 宿舍 09 · D-Q09 沁园 · 宿舍 10 · D-Q10 沁园 · 宿舍 11 · D-Q11 沁园 · 圆门与绿色院牌 沁"
+  },
+  {
+   "model": "n2_campus_0134",
+   "origin": [
+    8031.73291015625,
+    8707.0673828125,
+    224.56100463867188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园食堂 · F-03 沁园田径场 · 田径场地 沁园西看台 莲池 · 沁园廉园 诚信亭 · 方亭与石台 莲桥 · 拱圈及石栏 莲池 · 石岸、林下石阶 廉园 · 水边的石坎"
+  },
+  {
+   "model": "n2_campus_0135",
+   "origin": [
+    8504.1953125,
+    10518.7109375,
+    93.84500122070312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园食堂 · F-03 沁园田径场 · 田径场地 沁园西看台 诚信亭 · 方亭与石台 莲桥 · 拱圈及石栏 莲池 · 石岸、林下石阶 廉园 · 水边的石坎"
+  },
+  {
+   "model": "n2_campus_0136",
+   "origin": [
+    9656.115234375,
+    12985.0078125,
+    416.71600341796875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园 · 宿舍 01 · D-Q01 沁园 · 宿舍 02 · D-Q02 沁园 · 宿舍 03 · D-Q03 沁园 · 宿舍 04 · D-Q04 沁园 · 宿舍 05 · D-"
+  },
+  {
+   "model": "n2_campus_0137",
+   "origin": [
+    10323.25,
+    12532.6669921875,
+    438.89801025390625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 临时配套用房 · A-23 沁园 · 宿舍 01 · D-Q01 沁园 · 宿舍 02 · D-Q02 沁园 · 宿舍 03 · D-Q03 沁园 · 宿舍 04 · D-Q04 沁园 · 宿舍 05 · D-"
+  },
+  {
+   "model": "n2_campus_0138",
+   "origin": [
+    12428.400390625,
+    5238.15283203125,
+    484.9410095214844
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "东区配套楼 · A-08"
+  },
+  {
+   "model": "n2_campus_0139",
+   "origin": [
+    12707.39453125,
+    5226.27001953125,
+    508.47698974609375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "东区配套楼 · A-08"
+  },
+  {
+   "model": "n2_campus_0140",
+   "origin": [
+    -9443.279296875,
+    11716.080078125,
+    526.2760009765625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 01 · D-R01 润园 · 宿舍 02 · D-R02 润园 · 宿舍 03 · D-R03 润园 · 宿舍 04 · D-R04 润园 · 宿舍 05 · D-R05 润园 · 院间小楼 01 · "
+  },
+  {
+   "model": "n2_campus_0141",
+   "origin": [
+    -10167.4091796875,
+    11939.462890625,
+    559.0709838867188
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园 · 宿舍 01 · D-R01 润园 · 宿舍 02 · D-R02 润园 · 宿舍 03 · D-R03 润园 · 宿舍 04 · D-R04 润园 · 宿舍 05 · D-R05 润园 · 院间小楼 01 · "
+  },
+  {
+   "model": "n2_campus_0142",
+   "origin": [
+    -14167.087890625,
+    13862.0380859375,
+    364.97198486328125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 01 · D-R01 润园快递服务中心 · F-07 润园北 · 沿街商铺 · F-08"
+  },
+  {
+   "model": "n2_campus_0143",
+   "origin": [
+    -14070.2060546875,
+    13919.7998046875,
+    370.5329895019531
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园 · 宿舍 01 · D-R01 润园快递服务中心 · F-07 润园北 · 沿街商铺 · F-08"
+  },
+  {
+   "model": "n2_campus_0144",
+   "origin": [
+    -9086.435546875,
+    11823.1474609375,
+    526.2760009765625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 04 · D-R04 润园 · 宿舍 05 · D-R05"
+  },
+  {
+   "model": "n2_campus_0145",
+   "origin": [
+    -8797.517578125,
+    12128.908203125,
+    549.5960083007812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园 · 宿舍 04 · D-R04 润园 · 宿舍 05 · D-R05"
+  },
+  {
+   "model": "n2_campus_0146",
+   "origin": [
+    -9130.173828125,
+    9081.431640625,
+    626.1929931640625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 05 · D-R05 润园 · 宿舍 06 · D-R06 润园 · 宿舍 07 · D-R07 润园 · 院间小楼 03 · R-H3 大学生活动中心 · CUL-02"
+  },
+  {
+   "model": "n2_campus_0147",
+   "origin": [
+    -8858.333984375,
+    9058.966796875,
+    629.2960205078125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园 · 宿舍 05 · D-R05 润园 · 宿舍 06 · D-R06 润园 · 宿舍 07 · D-R07 润园 · 院间小楼 03 · R-H3 大学生活动中心 · CUL-02"
+  },
+  {
+   "model": "n2_campus_0148",
+   "origin": [
+    -6652.94384765625,
+    10746.24609375,
+    454.9280090332031
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园 · 宿舍 05 · D-R05 润园 · 宿舍 06 · D-R06 润园 · 宿舍 07 · D-R07 润园 · 宿舍 08 · D-R08 润园 · 宿舍 09 · D-R09 润园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0149",
+   "origin": [
+    -6708.841796875,
+    10812.54296875,
+    502.2250061035156
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园 · 宿舍 05 · D-R05 润园 · 宿舍 06 · D-R06 润园 · 宿舍 07 · D-R07 润园 · 宿舍 08 · D-R08 润园 · 宿舍 09 · D-R09 润园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0150",
+   "origin": [
+    -12165.841796875,
+    2911.636962890625,
+    1164.5760498046875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 01 · D-Z01 泽园 · 宿舍 02 · D-Z02 泽园 · 宿舍 03 · D-Z03 泽园 · 宿舍 04 · D-Z04 园区配楼 5 · X-05"
+  },
+  {
+   "model": "n2_campus_0151",
+   "origin": [
+    -12053.2216796875,
+    2658.884033203125,
+    1226.177978515625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 01 · D-Z01 泽园 · 宿舍 02 · D-Z02 泽园 · 宿舍 03 · D-Z03 泽园 · 宿舍 04 · D-Z04 园区配楼 5 · X-05"
+  },
+  {
+   "model": "n2_campus_0152",
+   "origin": [
+    -10317.8134765625,
+    4268.75,
+    1384.699951171875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 02 · D-Z02 泽园 · 宿舍 03 · D-Z03 泽园 · 宿舍 04 · D-Z04 泽园 · 宿舍 05 · D-Z05 大学生活动中心 · CUL-02"
+  },
+  {
+   "model": "n2_campus_0153",
+   "origin": [
+    -10503.97265625,
+    4261.27783203125,
+    1425.2640380859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 02 · D-Z02 泽园 · 宿舍 03 · D-Z03 泽园 · 宿舍 05 · D-Z05 大学生活动中心 · CUL-02"
+  },
+  {
+   "model": "n2_campus_0154",
+   "origin": [
+    -9982.287109375,
+    -233.93699645996094,
+    1060.3780517578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 04 · D-Z04 泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 北篮球场"
+  },
+  {
+   "model": "n2_campus_0155",
+   "origin": [
+    -10135.033203125,
+    -219.39599609375,
+    1050.6710205078125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 04 · D-Z04 泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 北篮球场"
+  },
+  {
+   "model": "n2_campus_0156",
+   "origin": [
+    -7379.72802734375,
+    2027.875,
+    981.0759887695312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0157",
+   "origin": [
+    -7330.9345703125,
+    2066.385986328125,
+    1079.822998046875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 05 · D-Z05 泽园 · 宿舍 06 · D-Z06 泽园 · 宿舍 07 · D-Z07 泽园 · 宿舍 08 · D-Z08 泽园 · 宿舍 09 · D-Z09 泽园 · 宿舍 10 · D-"
+  },
+  {
+   "model": "n2_campus_0158",
+   "origin": [
+    -6161.81396484375,
+    -2152.945068359375,
+    837.3380126953125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 11 · D-Z11 泽园 · 宿舍 13 · D-Z13 泽园 · 宿舍 14 · D-Z14 泽园 · 宿舍 15 · D-Z15 泽园 · 宿舍 16 · D-Z16 泽园 · 宿舍 17 · D-"
+  },
+  {
+   "model": "n2_campus_0159",
+   "origin": [
+    -7660.93994140625,
+    -2127.825927734375,
+    774.7670288085938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 11 · D-Z11 泽园 · 宿舍 13 · D-Z13 泽园 · 宿舍 14 · D-Z14 泽园 · 宿舍 15 · D-Z15 泽园 · 宿舍 16 · D-Z16 泽园 · 宿舍 17 · D-"
+  },
+  {
+   "model": "n2_campus_0160",
+   "origin": [
+    -4620.3837890625,
+    -1517.8780517578125,
+    822.6439819335938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 17 · D-Z17 泽园 · 宿舍 18 · D-Z18"
+  },
+  {
+   "model": "n2_campus_0161",
+   "origin": [
+    -4458.0068359375,
+    -1168.416015625,
+    844.9219970703125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 17 · D-Z17 泽园 · 宿舍 18 · D-Z18"
+  },
+  {
+   "model": "n2_campus_0162",
+   "origin": [
+    -4601.53515625,
+    -4474.0009765625,
+    713.4550170898438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02 泽园超市 · F-06"
+  },
+  {
+   "model": "n2_campus_0163",
+   "origin": [
+    -2961.5830078125,
+    -4098.55810546875,
+    546.14599609375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 宿舍 18 · D-Z18 泽园 · 宿舍 19 · D-Z19 泽园 · 宿舍 20 · D-Z20 泽园食堂 · F-02 泽园超市 · F-06"
+  },
+  {
+   "model": "n2_campus_0164",
+   "origin": [
+    -8049.091796875,
+    -7807.9560546875,
+    1055.0179443359375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 01 · D-C01 澄园 · 宿舍 03 · D-C03 澄园 · 宿舍 04 · D-C04 澄园 · 宿舍 06 · D-C06"
+  },
+  {
+   "model": "n2_campus_0165",
+   "origin": [
+    -8230.0263671875,
+    -7987.06787109375,
+    1067.406982421875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 01 · D-C01 澄园 · 宿舍 03 · D-C03 澄园 · 宿舍 04 · D-C04 澄园 · 宿舍 06 · D-C06"
+  },
+  {
+   "model": "n2_campus_0166",
+   "origin": [
+    -6386.9169921875,
+    -4786.44384765625,
+    854.2440185546875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 01 · D-C01 澄园 · 宿舍 02 · D-C02 澄园 · 宿舍 03 · D-C03 澄园 · 宿舍 04 · D-C04 澄园 · 宿舍 05 · D-C05 澄园 · 宿舍 07 · D-"
+  },
+  {
+   "model": "n2_campus_0167",
+   "origin": [
+    -6616.4619140625,
+    -4546.75390625,
+    797.1580200195312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 01 · D-C01 澄园 · 宿舍 02 · D-C02 澄园 · 宿舍 03 · D-C03 澄园 · 宿舍 04 · D-C04 澄园 · 宿舍 05 · D-C05 澄园 · 宿舍 07 · D-"
+  },
+  {
+   "model": "n2_campus_0168",
+   "origin": [
+    -7069.00537109375,
+    -9537.126953125,
+    1016.5130004882812
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 06 · D-C06 澄园 · 宿舍 08 · D-C08"
+  },
+  {
+   "model": "n2_campus_0169",
+   "origin": [
+    -7179.978515625,
+    -9594.84765625,
+    1034.114013671875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 06 · D-C06 澄园 · 宿舍 08 · D-C08"
+  },
+  {
+   "model": "n2_campus_0170",
+   "origin": [
+    -5299.10205078125,
+    -9823.033203125,
+    1009.22998046875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 06 · D-C06 澄园 · 宿舍 07 · D-C07 澄园 · 宿舍 08 · D-C08 澄园食堂 · 美食街 · F-04 澄园 · 篮球场 澄园 · 南球场 澄园北池"
+  },
+  {
+   "model": "n2_campus_0171",
+   "origin": [
+    -5450.4267578125,
+    -9689.16796875,
+    1027.405029296875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 06 · D-C06 澄园 · 宿舍 07 · D-C07 澄园 · 宿舍 08 · D-C08 澄园食堂 · 美食街 · F-04 澄园 · 篮球场 澄园 · 南球场"
+  },
+  {
+   "model": "n2_campus_0172",
+   "origin": [
+    -67.5479965209961,
+    -13228.8291015625,
+    849.7540283203125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 09 · D-C09 西南林池"
+  },
+  {
+   "model": "n2_campus_0173",
+   "origin": [
+    526.3099975585938,
+    -13989.75,
+    932.8740234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 09 · D-C09"
+  },
+  {
+   "model": "n2_campus_0174",
+   "origin": [
+    1529.0159912109375,
+    -13392.466796875,
+    849.7540283203125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 09 · D-C09 澄园 · 宿舍 10 · D-C10 澄园 · 宿舍 11 · D-C11 澄园 · 宿舍 12 · D-C12 西南林池"
+  },
+  {
+   "model": "n2_campus_0175",
+   "origin": [
+    2132.589111328125,
+    -13598.5419921875,
+    923.364013671875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 09 · D-C09 澄园 · 宿舍 10 · D-C10 澄园 · 宿舍 11 · D-C11 澄园 · 宿舍 12 · D-C12"
+  },
+  {
+   "model": "n2_campus_0176",
+   "origin": [
+    3827.01708984375,
+    -14312.4140625,
+    794.3159790039062
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园 · 宿舍 11 · D-C11 澄园 · 宿舍 12 · D-C12 澄园书院 · 石廊 南区 · 研修楼南座 · A-16 西南组团 E · A-21 西南组团 F · A-22"
+  },
+  {
+   "model": "n2_campus_0177",
+   "origin": [
+    3885.429931640625,
+    -14367.1884765625,
+    815.7319946289062
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园 · 宿舍 11 · D-C11 澄园 · 宿舍 12 · D-C12 澄园书院 · 石廊 南区 · 研修楼南座 · A-16 西南组团 E · A-21 西南组团 F · A-22"
+  },
+  {
+   "model": "n2_campus_0178",
+   "origin": [
+    7313.68017578125,
+    14424.064453125,
+    397.6549987792969
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "沁园 · 宿舍 02 · D-Q02"
+  },
+  {
+   "model": "n2_campus_0179",
+   "origin": [
+    7313.68017578125,
+    14490.798828125,
+    418.02099609375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 宿舍 02 · D-Q02"
+  },
+  {
+   "model": "n2_campus_0180",
+   "origin": [
+    11922.185546875,
+    11735.271484375,
+    444.75201416015625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "沁园 · 宿舍 10 · D-Q10 沁园 · 宿舍 11 · D-Q11"
+  },
+  {
+   "model": "n2_campus_0181",
+   "origin": [
+    11930.6201171875,
+    12052.912109375,
+    458.0400085449219
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "沁园 · 宿舍 10 · D-Q10 沁园 · 宿舍 11 · D-Q11"
+  },
+  {
+   "model": "n2_campus_0182",
+   "origin": [
+    1767.509033203125,
+    10086.65234375,
+    416.3299865722656
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "新建学生宿舍 · 1号楼 · D-N01 新建学生宿舍 · 2号楼 · D-N02 新建学生宿舍 · 3号楼 · D-N03 公寓附属用房 · D-N04 园区配楼 3 · X-03 润园田径场 · 田径场地 润园 · "
+  },
+  {
+   "model": "n2_campus_0183",
+   "origin": [
+    1714.9530029296875,
+    10071.6259765625,
+    416.36700439453125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "新建学生宿舍 · 1号楼 · D-N01 新建学生宿舍 · 2号楼 · D-N02 新建学生宿舍 · 3号楼 · D-N03 公寓附属用房 · D-N04 园区配楼 3 · X-03 润园田径场 · 田径场地 润园 · "
+  },
+  {
+   "model": "n2_campus_0184",
+   "origin": [
+    -1340.970947265625,
+    11071.0400390625,
+    420.92999267578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园食堂 · F-01 润园田径场 · 田径场地 润园篮球场"
+  },
+  {
+   "model": "n2_campus_0185",
+   "origin": [
+    -1201.2769775390625,
+    11285.55859375,
+    431.56500244140625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园食堂 · F-01 润园田径场 · 田径场地 润园篮球场"
+  },
+  {
+   "model": "n2_campus_0186",
+   "origin": [
+    -3343.367919921875,
+    -11316.4609375,
+    739.1900024414062
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园食堂 · 美食街 · F-04 澄园 · 南球场 澄园南池"
+  },
+  {
+   "model": "n2_campus_0187",
+   "origin": [
+    -3993.648681640625,
+    -11150.5986328125,
+    820.5919799804688
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "澄园食堂 · 美食街 · F-04 澄园 · 南球场"
+  },
+  {
+   "model": "n2_campus_0188",
+   "origin": [
+    -6906.81201171875,
+    6041.35009765625,
+    468.4989929199219
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "大学生活动中心 · CUL-02 水上音乐台 · CUL-03 半霞池 · 石梁曲桥、桥栏和小灯"
+  },
+  {
+   "model": "n2_campus_0189",
+   "origin": [
+    -10112.330078125,
+    6434.43017578125,
+    951.5999755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "大学生活动中心 · CUL-02"
+  },
+  {
+   "model": "n2_campus_0190",
+   "origin": [
+    -10561.453125,
+    6253.830078125,
+    998.2650146484375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "大学生活动中心 · CUL-02"
+  },
+  {
+   "model": "n2_campus_0191",
+   "origin": [
+    901.6580200195312,
+    7970.44384765625,
+    420.92999267578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "园区配楼 3 · X-03 润园田径场 · 田径场地 润园网球场"
+  },
+  {
+   "model": "n2_campus_0192",
+   "origin": [
+    820.1829833984375,
+    7794.45703125,
+    431.56500244140625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "园区配楼 3 · X-03 润园田径场 · 田径场地 润园网球场"
+  },
+  {
+   "model": "n2_campus_0193",
+   "origin": [
+    -13179.12890625,
+    4325.68212890625,
+    1022.8590087890625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "园区配楼 5 · X-05"
+  },
+  {
+   "model": "n2_campus_0194",
+   "origin": [
+    -13179.1298828125,
+    4381.59814453125,
+    1050.2960205078125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "园区配楼 5 · X-05"
+  },
+  {
+   "model": "n2_campus_0195",
+   "origin": [
+    13806.435546875,
+    -7502.91259765625,
+    293.7229919433594
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "园区配楼 6 · X-06"
+  },
+  {
+   "model": "n2_campus_0196",
+   "origin": [
+    13806.435546875,
+    -7502.91455078125,
+    321.1600036621094
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "园区配楼 6 · X-06"
+  },
+  {
+   "model": "n2_campus_0197",
+   "origin": [
+    7581.39599609375,
+    -10526.333984375,
+    615.8259887695312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "研修中轴 · 北庭 · A-11 干教院 · 入口、台阶和绿篱 审计干部教育学院 · 双庭 · A-12 南区 · 研修楼东座 · A-13 体育健身中心 · S-12"
+  },
+  {
+   "model": "n2_campus_0198",
+   "origin": [
+    7496.58251953125,
+    -9268.767578125,
+    614.4760131835938
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "研修中轴 · 北庭 · A-11 干教院 · 入口、台阶和绿篱 审计干部教育学院 · 双庭 · A-12 南区 · 研修楼东座 · A-13"
+  },
+  {
+   "model": "n2_campus_0199",
+   "origin": [
+    5925.7841796875,
+    -6969.12939453125,
+    736.6400146484375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "研修中轴 · 北庭 · A-11"
+  },
+  {
+   "model": "n2_campus_0200",
+   "origin": [
+    9086.94140625,
+    -10867.8505859375,
+    570.3280029296875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "审计干部教育学院 · 双庭 · A-12 体育健身中心 · S-12"
+  },
+  {
+   "model": "n2_campus_0201",
+   "origin": [
+    8513.814453125,
+    -11058.69921875,
+    682.2239990234375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "审计干部教育学院 · 双庭 · A-12"
+  },
+  {
+   "model": "n2_campus_0202",
+   "origin": [
+    5276.94287109375,
+    -10839.853515625,
+    760.4219970703125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "南区 · 研修楼东座 · A-13 南区 · 研修楼西座 · A-14 研修区北池 · 雁度塘位置推定"
+  },
+  {
+   "model": "n2_campus_0203",
+   "origin": [
+    5172.7861328125,
+    -11348.123046875,
+    804.4010009765625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "南区 · 研修楼东座 · A-13 南区 · 研修楼西座 · A-14"
+  },
+  {
+   "model": "n2_campus_0204",
+   "origin": [
+    6678.837890625,
+    -13349.546875,
+    772.7860107421875
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "南区 · 研修楼中座 · A-15 南区 · 研修楼南座 · A-16"
+  },
+  {
+   "model": "n2_campus_0205",
+   "origin": [
+    6696.2841796875,
+    -13336.23046875,
+    784.7899780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "南区 · 研修楼中座 · A-15 南区 · 研修楼南座 · A-16"
+  },
+  {
+   "model": "n2_campus_0206",
+   "origin": [
+    -14529.763671875,
+    13621.390625,
+    363.8110046386719
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园北 · 沿街商铺 · F-08"
+  },
+  {
+   "model": "n2_campus_0207",
+   "origin": [
+    -14521.8271484375,
+    13608.21875,
+    370.5329895019531
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园北 · 沿街商铺 · F-08"
+  },
+  {
+   "model": "n2_campus_0208",
+   "origin": [
+    886.0399780273438,
+    11080.990234375,
+    420.92999267578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "润园田径场 · 田径场地 润园 · 蓝座看台与张弦钢架"
+  },
+  {
+   "model": "n2_campus_0209",
+   "origin": [
+    1021.1270141601562,
+    11003.052734375,
+    431.56500244140625
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润园田径场 · 田径场地 润园 · 蓝座看台与张弦钢架"
+  },
+  {
+   "model": "n2_campus_0210",
+   "origin": [
+    -8736.609375,
+    -2707.221923828125,
+    779.2139892578125
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "泽园 · 北篮球场 泽园 · 网球场 泽园 · 南篮球场 泽园五人制"
+  },
+  {
+   "model": "n2_campus_0211",
+   "origin": [
+    -8729.12890625,
+    -3025.49609375,
+    797.3900146484375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "泽园 · 北篮球场 泽园 · 网球场 泽园 · 南篮球场 泽园五人制"
+  },
+  {
+   "model": "n2_campus_0216",
+   "origin": [
+    -3940.960693359375,
+    -8194.5,
+    649.6680297851562
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "澄园北池"
+  },
+  {
+   "model": "n2_campus_0217",
+   "origin": [
+    9503.3671875,
+    -2916.22412109375,
+    75.05999755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "门前水系 · 西北 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带"
+  },
+  {
+   "model": "n2_campus_0218",
+   "origin": [
+    11774.5107421875,
+    -1976.905029296875,
+    118.50299835205078
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "门前水系 · 西北 门前水系 · 西南 门前水系 · 东南 南门 · 三旗台与中央绿带 东侧 · 门房及柱廊 西侧 · 门房及柱廊 校名石 · 原岩 镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0219",
+   "origin": [
+    9708.2490234375,
+    162.44400024414062,
+    75.05999755859375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "门前水系 · 东北 退湖 · 浚园双湖之二 润泽东路 · 朗溪段 润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 门前池塘 · 浅草沟"
+  },
+  {
+   "model": "n2_campus_0220",
+   "origin": [
+    12661.625,
+    -3722.668701171875,
+    119.87899780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "门前水系 · 西南 西侧 · 门房及柱廊 镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0221",
+   "origin": [
+    12928.5390625,
+    -1187.56201171875,
+    119.87899780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "门前水系 · 东南 东侧 · 门房及柱廊 镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0234",
+   "origin": [
+    9238.875,
+    -2371.7099609375,
+    105.62899780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带"
+  },
+  {
+   "model": "n2_campus_0235",
+   "origin": [
+    10195.3740234375,
+    -489.1510009765625,
+    105.62899780273438
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "润泽广场 · 广场台基与花圃 润泽广场 · 弧石、路口与排水 南门 · 三旗台与中央绿带 门前池塘 · 浅草沟"
+  },
+  {
+   "model": "n2_campus_0236",
+   "origin": [
+    12441.2421875,
+    -2235.001953125,
+    116.94999694824219
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "南门 · 三旗台与中央绿带 东侧 · 门房及柱廊 西侧 · 门房及柱廊 校名石 · 原岩 南京审计大学 · 鎏金题字 镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0237",
+   "origin": [
+    13532.71484375,
+    -1645.8809814453125,
+    139.02099609375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "东侧 · 门房及柱廊 镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0238",
+   "origin": [
+    13327.275390625,
+    -2837.8720703125,
+    139.02099609375
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "西侧 · 门房及柱廊 镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0239",
+   "origin": [
+    13775.55859375,
+    -2301.613037109375,
+    -0.7730000019073486
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 0,
+   "solid": 0,
+   "src": "镜池 · 黑石水庭"
+  },
+  {
+   "model": "n2_campus_0240",
+   "origin": [
+    -4792.505859375,
+    5468.31298828125,
+    90.28199768066406
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 8550,
+   "solid": 0,
+   "src": "半霞池 · 石梁曲桥、桥栏和小灯"
+  },
+  {
+   "model": "n2_campus_0241",
+   "origin": [
+    -3779.51611328125,
+    2690.325927734375,
+    120.47000122070312
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0242",
+   "origin": [
+    -4564.74609375,
+    4103.60791015625,
+    148.83900451660156
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0243",
+   "origin": [
+    -5874.72802734375,
+    5782.6572265625,
+    198.6479949951172
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0244",
+   "origin": [
+    -6608.51708984375,
+    6764.84814453125,
+    319.8680114746094
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 4403,
+   "solid": 0,
+   "src": "竹篱步道 · 剖竹片交叉编织"
+  },
+  {
+   "model": "n2_campus_0245",
+   "origin": [
+    8511.98828125,
+    10552.830078125,
+    103.88300323486328
+   ],
+   "yaw": 0.0,
+   "pitch": 0.0,
+   "roll": 0.0,
+   "fade": 1741,
+   "solid": 0,
+   "src": "荷塘边 · 小白猫"
+  }
+ ],
+ "lights": [],
+ "extra": [],
+ "qa": []
+}
