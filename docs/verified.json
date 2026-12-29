@@ -1,0 +1,141 @@
+{
+ "map_crc32": "1540315210",
+ "screen": [
+  1920,
+  1080
+ ],
+ "safe_starts": 10,
+ "scale": 1,
+ "walk": 200,
+ "run": 400,
+ "legacy_hooks": 0,
+ "vehicle_drives": [
+  "jeep_north",
+  "jeep_south"
+ ],
+ "hulls_sampled": 232998,
+ "trace_checks": 33319,
+ "failed": 0,
+ "walk_segments": 51,
+ "captures": 105,
+ "water": [
+  "on",
+  "off",
+  "back"
+ ],
+ "temporal": {
+  "road0stat1": {
+   "pixels": 552323,
+   "align": 0,
+   "mean": 0.042,
+   "p95": 0.0,
+   "fraction_gt_22": 0.0
+  },
+  "road1": {
+   "pixels": 552323,
+   "align": 780,
+   "mean": 0.887,
+   "p95": 1.87,
+   "fraction_gt_22": 0.0
+  },
+  "road0stat2": {
+   "pixels": 552323,
+   "align": 0,
+   "mean": 0.021,
+   "p95": 0.0,
+   "fraction_gt_22": 0.0
+  },
+  "road2": {
+   "pixels": 552323,
+   "align": 759,
+   "mean": 0.554,
+   "p95": 1.51,
+   "fraction_gt_22": 0.0
+  },
+  "shade0stat1": {
+   "pixels": 739707,
+   "align": 0,
+   "mean": 0.002,
+   "p95": 0.0,
+   "fraction_gt_22": 0.0
+  },
+  "shade1": {
+   "pixels": 739707,
+   "align": 780,
+   "mean": 0.434,
+   "p95": 1.21,
+   "fraction_gt_22": 0.0
+  },
+  "shade0stat2": {
+   "pixels": 739707,
+   "align": 0,
+   "mean": 0.0,
+   "p95": 0.0,
+   "fraction_gt_22": 0.0
+  },
+  "shade2": {
+   "pixels": 739707,
+   "align": 780,
+   "mean": 0.422,
+   "p95": 1.18,
+   "fraction_gt_22": 0.0
+  },
+  "fieldstat1": {
+   "pixels": 156356,
+   "align": 0,
+   "mean": 0.007,
+   "p95": 0.0,
+   "fraction_gt_22": 0.0
+  },
+  "fieldpan1": {
+   "pixels": 156356,
+   "align": 766,
+   "mean": 0.436,
+   "p95": 1.77,
+   "fraction_gt_22": 0.0
+  },
+  "fieldstat2": {
+   "pixels": 156356,
+   "align": 0,
+   "mean": 0.002,
+   "p95": 0.0,
+   "fraction_gt_22": 0.0
+  },
+  "fieldpan2": {
+   "pixels": 156356,
+   "align": 766,
+   "mean": 0.641,
+   "p95": 2.84,
+   "fraction_gt_22": 0.000288
+  },
+  "jx_streetstat1": {
+   "pixels": 333940,
+   "align": 0,
+   "mean": 0.403,
+   "p95": 1.0,
+   "fraction_gt_22": 0.0
+  },
+  "jx_streetpan1": {
+   "pixels": 333940,
+   "align": 780,
+   "mean": 0.314,
+   "p95": 0.74,
+   "fraction_gt_22": 0.0
+  },
+  "jx_streetstat2": {
+   "pixels": 333940,
+   "align": 0,
+   "mean": 0.403,
+   "p95": 1.0,
+   "fraction_gt_22": 0.0
+  },
+  "jx_streetpan2": {
+   "pixels": 333940,
+   "align": 780,
+   "mean": 0.315,
+   "p95": 0.74,
+   "fraction_gt_22": 0.0
+  }
+ },
+ "sha256": "9cea9a12eb046b8113006d08b1765c0cc8152ed549396eb452094d9702a7cb8a"
+}

@@ -17,6 +17,8 @@ An unofficial campus reconstruction for Godot, Blender and Garry’s Mod. Walk t
 
 [地图与 Hammer 工程下载](https://github.com/Yowane-Hakudesu/NAU-Pukou/releases/tag/v2.1.0) · [性能与回归测试](docs/PERFORMANCE.md)
 
+1080p 实测中，20 个固定机位的帧率中位数从 37.5 提升到 58.2 FPS。体育馆与北门两处有所回落，详见[各机位对照](docs/PERFORMANCE.md)。
+
 ### 独立版按键
 
 | 操作 | 独立版 |

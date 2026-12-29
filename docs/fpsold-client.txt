@@ -1,0 +1,87 @@
+65.32 fps_max 300
+65.32 mat_queue_mode -1
+65.32 mat_antialias 8
+65.33 r_WaterDrawReflection 1
+65.33 r_waterforceexpensive 1
+65.33 r_waterforcereflectentities 1
+65.33 r_lod -1
+65.33 r_rootlod 0
+65.33 r_occlusion 1
+65.33 r_drawstaticprops 1
+65.33 mat_hdr_level 2
+65.33 r_3dsky 1
+65.33 r_farz -1
+65.33 viewport 1920 x 1080 focus true
+78.31 timing spawn 72 frames 24.691 fps 35.539 mid 60.680 p90
+78.55 focus spawn true
+79.43 timing fired 10 frames 29.728 fps 24.746 mid 41.011 p90
+79.65 focus fired true
+80.44 timing crouch 4 frames 15.986 fps 59.007 mid 77.673 p90
+80.71 focus crouch true
+82.27 timing tool 26 frames 25.775 fps 32.922 mid 59.835 p90
+82.54 focus tool true
+83.78 timing physgun 112 frames 152.602 fps 5.854 mid 9.231 p90
+84.01 focus physgun true
+85.33 timing crate 113 frames 134.522 fps 6.245 mid 9.586 p90
+85.56 focus crate true
+86.92 timing walking 30 frames 35.440 fps 25.463 mid 34.293 p90
+87.20 focus walking true
+90.89 timing jx_street 87 frames 29.573 fps 27.904 mid 47.347 p90
+91.15 focus jx_street true
+94.80 timing outside1 130 frames 41.427 fps 22.213 mid 29.599 p90
+95.02 focus outside1 true
+98.66 timing front 94 frames 30.538 fps 25.230 mid 52.549 p90
+98.89 focus front true
+102.55 timing shade0 78 frames 26.413 fps 32.376 mid 58.039 p90
+102.79 focus shade0 true
+106.43 timing bridge 107 frames 34.117 fps 25.109 mid 41.423 p90
+106.65 focus bridge true
+110.30 timing js_lake 97 frames 30.860 fps 23.888 mid 59.372 p90
+110.54 focus js_lake true
+114.19 timing js_rail 88 frames 28.653 fps 30.264 mid 54.488 p90
+114.41 focus js_rail true
+118.05 timing js_bend 96 frames 31.018 fps 27.434 mid 50.221 p90
+118.27 focus js_bend true
+121.93 timing overview 68 frames 21.707 fps 39.433 mid 67.438 p90
+122.14 focus overview true
+125.80 timing jx_whole 97 frames 30.863 fps 26.021 mid 49.846 p90
+126.01 focus jx_whole true
+129.68 timing arc 95 frames 30.271 fps 25.211 mid 63.009 p90
+129.89 focus arc true
+133.54 timing jx_courtyard 129 frames 40.971 fps 19.705 mid 40.383 p90
+133.76 focus jx_courtyard true
+137.42 timing jx_cafe 186 frames 58.811 fps 12.147 mid 37.905 p90
+137.65 focus jx_cafe true
+141.27 timing counter 253 frames 80.554 fps 9.795 mid 20.161 p90
+141.38 focus counter true
+145.02 timing s2_hero 140 frames 44.202 fps 18.881 mid 34.730 p90
+145.30 focus s2_hero true
+148.98 timing g_player 219 frames 69.351 fps 10.499 mid 29.034 p90
+149.23 focus g_player true
+152.87 timing ng_01 161 frames 51.447 fps 16.493 mid 27.264 p90
+153.12 focus ng_01 true
+156.77 timing field 311 frames 98.837 fps 6.991 mid 20.530 p90
+157.00 focus field true
+160.63 timing road0 270 frames 85.945 fps 8.766 mid 22.453 p90
+160.87 focus road0 true
+164.50 timing lobby 215 frames 68.326 fps 11.762 mid 24.608 p90
+164.64 focus lobby true
+165.34 reflect_on_0 primary 0 hdr true multiplier 0.713000 0.827000 0.878000
+168.06 timing reflect_on_0 201 frames 68.354 fps 12.718 mid 21.855 p90
+168.24 focus reflect_on_0 true
+168.94 reflect_on_1 primary 0 hdr true multiplier 0.713000 0.827000 0.878000
+171.66 timing reflect_on_1 87 frames 29.723 fps 27.247 mid 57.118 p90
+171.90 focus reflect_on_1 true
+172.62 reflect_on_2 primary 0 hdr true multiplier 0.713000 0.827000 0.878000
+175.36 timing reflect_on_2 103 frames 35.677 fps 23.200 mid 44.137 p90
+175.57 focus reflect_on_2 true
+176.27 reflect_off_0 primary 1 hdr true multiplier 0.021800 0.025700 0.027400
+179.00 timing reflect_off_0 292 frames 99.411 fps 7.537 mid 18.985 p90
+179.21 focus reflect_off_0 true
+179.94 reflect_off_1 primary 1 hdr true multiplier 0.021800 0.025700 0.027400
+182.63 timing reflect_off_1 166 frames 56.677 fps 14.049 mid 28.310 p90
+182.83 focus reflect_off_1 true
+183.54 reflect_off_2 primary 1 hdr true multiplier 0.021800 0.025700 0.027400
+186.32 timing reflect_off_2 157 frames 53.647 fps 12.462 mid 38.583 p90
+186.54 focus reflect_off_2 true
+186.54 COMPLETE

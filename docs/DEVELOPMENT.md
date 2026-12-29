@@ -16,7 +16,7 @@ python tools/restore_daylight.py hammer foundation inputs gallery
 python tools/check_project.py
 ```
 
-将 `GMOD` 改为本机游戏目录。`hammer` 会调用游戏的 `bin/win64/gmad.exe`，在干净目录解开地图和模型，逐个比对文件与 CRC。还原工具不会写入游戏安装目录。只想玩地图时可以订阅[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3865087867)，也可以单独运行 `python tools/restore_daylight.py game`，把 `GMod/gm_nau_pukou.gma` 放进 `garrysmod/addons`。避免重复挂载。
+将 `GMOD` 改为本机游戏目录。重新生成布局需要上一步从 Scenes 还原的 `Source/geometry.nau` 和 glTF 包中的导航数据。`hammer` 会调用游戏的 `bin/win64/gmad.exe`，在干净目录解开地图和模型，逐个比对文件与 CRC。还原工具不会写入游戏安装目录。只想玩地图时可以订阅[创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3865087867)，也可以单独运行 `python tools/restore_daylight.py game`，把 `GMod/gm_nau_pukou.gma` 放进 `garrysmod/addons`。避免重复挂载。
 
 | 发布附件 | 内容 |
 | --- | --- |
